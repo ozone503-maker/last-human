@@ -85,6 +85,7 @@ const btn = document.querySelector('.add');
 if (sel && btn) sel.addEventListener('change', () => { btn.dataset.addSku = sel.value; });
 </script>
 <script src="/news.js"></script>
+<script src="/ransom.js" defer></script>
 <script src="/cart.js" defer></script>
 </body></html>`;
 

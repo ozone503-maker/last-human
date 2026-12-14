@@ -104,7 +104,15 @@ table.stories h3 { font-size: 17px; margin: 0 0 4px; }
   body { font-size: 16px; }
   h1 { font-size: 26px; }
   table.shelf td img { max-height: 150px; }
+  .logo, .logo:visited { font-size: 34px; }
   table.stories td.thumb { width: 108px; }
   table.stories td.thumb img { width: 100px; height: 70px; }
   table.stories h3 { font-size: 16px; }
 }
+
+/* Ransom note lettering (public/ransom.js) for the name and the headings. */
+.rn { display: inline-block; padding: 0 .08em; margin: 0 .03em .12em; line-height: 1.1; font-weight: bold;
+  font-style: normal; box-shadow: 1px 1px 0 rgba(0, 0, 0, .35); vertical-align: middle; }
+.rn-gap { display: inline-block; width: .35em; overflow: hidden; }
+.logo .rn { padding: 0 .1em; }
+h1, h2, .ransom { line-height: 1.5; }

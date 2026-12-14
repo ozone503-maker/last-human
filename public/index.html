@@ -28,6 +28,7 @@
 <hr>
 <footer class="foot"><p id="footer-line">&copy; LASTHUMAN</p></footer>
 <script src="/news.js"></script>
+<script src="/ransom.js" defer></script>
 <script>
 // Words on this page come from store/config.json ("page"). Products come from store/catalog.json.
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -53,7 +54,7 @@ fetch('/api/catalog').then(r => r.json()).then(data => {
   const rest = data.products.filter(p => !SHELVES.includes(p.category));
   if (rest.length) shelves.push({ name: 'More gear', items: rest });
   document.getElementById('shelves').innerHTML = shelves.filter(s => s.items.length)
-    .map(s => `<h3 class="center">${esc(s.name)}</h3>${gearTable(s.items)}`).join('');
+    .map(s => `<h3 class="center ransom">${esc(s.name)}</h3>${gearTable(s.items)}`).join('');
   document.getElementById('clipart').innerHTML = (pg.clipart || [])
     .map(u => `<img src="${esc(imgSrc(u))}" alt="" loading="lazy">`).join('');
 }).catch(() => { document.getElementById('shelves').textContent = 'The shop did not load. Refresh the page to try again.'; });
