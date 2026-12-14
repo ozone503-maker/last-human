@@ -1,7 +1,7 @@
 {
   "max_age_days": 14,
   "limit": 60,
-  "google_news_searches": [
+  "searches": [
     "AI warning danger",
     "AI chatbot lawsuit",
     "robot attack OR robot injured"

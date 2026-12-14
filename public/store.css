@@ -17,7 +17,7 @@ hr { border: 0; border-top: 2px groove #fff; margin: 14px 0; }
 
 /* header */
 .head { text-align: center; padding: 6px 0 0; }
-.logo img { max-height: 110px; width: auto; border: 0; }
+.logo, .logo:visited { color: #000; text-decoration: none; font: bold 44px "Times New Roman", Times, serif; }
 .head nav { margin-top: 6px; font-size: 18px; }
 .head nav a { margin: 0 4px; }
 .uc { display: inline-block; margin: 8px auto 0; padding: 3px 10px; font: bold 14px Arial, Helvetica, sans-serif;
@@ -74,12 +74,18 @@ button[disabled] { color: #777; cursor: default; }
 .foot { margin-top: 20px; text-align: center; font-size: 14px; }
 .foot p { margin: 0 0 4px; }
 
-/* news: a plain list of headlines */
+/* news: headlines with the article photos */
 .news ul { padding-left: 22px; margin: 6px 0; }
 .news li { margin: 0 0 9px; }
 .story-top { text-align: center; background: #fff; border: 2px outset #ddd; padding: 8px; margin: 6px 0 10px; }
-.story-top img { display: block; margin: 0 auto 6px; max-height: 260px; width: auto; border: 1px solid #000; }
+.story-top img { display: block; margin: 0 auto 6px; width: 100%; max-width: 560px; max-height: 320px; object-fit: cover; border: 1px solid #000; }
 .story-top h3 { font-size: 22px; }
+table.stories { width: 100%; border-collapse: separate; border-spacing: 0 6px; }
+table.stories td { vertical-align: top; background: #fff; border: 2px outset #ddd; padding: 6px; }
+table.stories td.thumb { width: 150px; border-right: 0; padding-right: 0; }
+table.stories td.thumb img { display: block; width: 140px; height: 95px; object-fit: cover; border: 1px solid #000; }
+table.stories td + td { border-left: 0; }
+table.stories h3 { font-size: 17px; margin: 0 0 4px; }
 .byline { font-size: 14px; color: #333; margin: 0; }
 .more-news { text-align: center; margin: 10px 0; }
 
@@ -98,4 +104,7 @@ button[disabled] { color: #777; cursor: default; }
   body { font-size: 16px; }
   h1 { font-size: 26px; }
   table.shelf td img { max-height: 150px; }
+  table.stories td.thumb { width: 108px; }
+  table.stories td.thumb img { width: 100px; height: 70px; }
+  table.stories h3 { font-size: 16px; }
 }

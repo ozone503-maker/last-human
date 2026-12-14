@@ -117,7 +117,7 @@
       "type": "Apparel",
       "category": "Hats",
       "description": "Snapback trucker hat with the LASTHUMAN logo.",
-      "images": ["art/logo.png"],
+      "images": [],
       "pairs": ["resistance-issue-hoodie"],
       "fulfiller": "printify",
       "coming_soon": true,

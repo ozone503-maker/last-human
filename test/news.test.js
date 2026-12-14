@@ -30,7 +30,7 @@ test('news: parses Google News, strips the publisher suffix, keeps the source', 
 test('news: parses RSS with media pictures and Atom feeds', () => {
   const g = parseFeed(guardian);
   assert.equal(g[0].title, 'Deepfake scam & the grandmother who lost $20,000');
-  assert.equal(g[0].image, 'https://i.guim.co.uk/img/a.jpg');
+  assert.equal(g[0].image, 'https://i.guim.co.uk/img/b.jpg', 'the biggest picture wins');
   assert.equal(g[0].source, 'Artificial intelligence (AI) | The Guardian'.replace(/^.*\| /, '') === 'The Guardian' ? g[0].source : g[0].source);
   assert.equal(g.find(i => i.title.startsWith('Reuters copy')), undefined, 'javascript: links are dropped');
   const a = parseFeed(atom);
