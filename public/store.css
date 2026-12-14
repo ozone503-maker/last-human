@@ -1,0 +1,92 @@
+/* LASTHUMAN. Plain on purpose: black ink, white paper, one red. No gradients, no shadows, no animation. */
+:root { --ink: #000; --paper: #fff; --red: #d00000; --grey: #666; }
+* { box-sizing: border-box; }
+html { background: var(--paper); }
+body { margin: 0 auto; max-width: 900px; padding: 0 12px 40px; color: var(--ink); background: var(--paper);
+  font: 16px/1.45 "Courier New", Courier, monospace; }
+a { color: var(--ink); }
+a:hover { color: var(--red); }
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3 { font-family: Impact, "Arial Black", "Helvetica Neue", Arial, sans-serif; font-weight: normal;
+  text-transform: uppercase; letter-spacing: .5px; margin: 0 0 8px; }
+h1 { font-size: 40px; line-height: 1.05; }
+h2 { font-size: 28px; border-bottom: 3px solid var(--ink); padding-bottom: 2px; margin-top: 36px; }
+h3 { font-size: 20px; }
+hr { border: 0; border-top: 3px solid var(--ink); margin: 18px 0; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 8px; top: 8px; background: var(--paper); padding: 4px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* top strip and header */
+.strip { margin: 0 -12px; background: var(--ink); color: var(--paper); text-align: center; padding: 4px 8px;
+  font-size: 13px; text-transform: uppercase; letter-spacing: 2px; }
+.head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0 10px;
+  border-bottom: 3px solid var(--ink); }
+.logo { text-decoration: none; font: 34px Impact, "Arial Black", Arial, sans-serif; letter-spacing: 1px; }
+.logo img { max-height: 70px; width: auto; }
+.head nav a { margin-left: 14px; text-transform: uppercase; font-weight: bold; }
+
+/* home */
+.intro { max-width: 640px; }
+.notice { border: 3px solid var(--red); color: var(--red); padding: 8px 12px; font-weight: bold;
+  text-transform: uppercase; display: inline-block; margin: 6px 0 4px; }
+.banner { margin: 18px 0; border: 3px solid var(--ink); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin-top: 12px; }
+.item { border: 2px solid var(--ink); padding: 10px; display: flex; flex-direction: column; }
+.item .pic { display: block; aspect-ratio: 1 / 1; border-bottom: 2px solid var(--ink); margin: -10px -10px 10px;
+  background: var(--paper); display: flex; align-items: center; justify-content: center; text-decoration: none; }
+.item .pic img { max-height: 100%; object-fit: contain; }
+.slot { border: 2px dashed var(--grey); color: var(--grey); width: 82%; height: 82%; display: flex;
+  align-items: center; justify-content: center; text-align: center; font-size: 13px; text-transform: uppercase; padding: 6px; }
+.item p { margin: 0 0 8px; font-size: 14px; }
+.price { font-weight: bold; font-size: 18px; }
+.item .buy, .item .soon { margin-top: auto; }
+button, .btn { font: bold 15px "Courier New", Courier, monospace; text-transform: uppercase; background: var(--ink);
+  color: var(--paper); border: 2px solid var(--ink); padding: 9px 14px; cursor: pointer; text-decoration: none;
+  display: inline-block; text-align: center; border-radius: 0; }
+button:hover, .btn:hover { background: var(--red); border-color: var(--red); color: var(--paper); }
+button[disabled] { background: var(--paper); color: var(--grey); border: 2px dashed var(--grey); cursor: default; }
+.soon { display: block; border: 2px dashed var(--ink); text-align: center; padding: 8px; font-weight: bold; text-transform: uppercase; }
+.manifesto { background: var(--ink); color: var(--paper); padding: 16px 18px; margin: 36px 0 0; }
+.manifesto p { margin: 0 0 6px; font-size: 18px; }
+.manifesto p:last-child { color: #ff3b3b; margin: 0; }
+.clipart { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: center; margin: 24px 0; }
+.clipart img { max-height: 160px; width: auto; }
+
+/* product page */
+.product { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 18px; }
+.product .pics { border: 2px solid var(--ink); }
+.product .pics .slot { width: 100%; height: auto; aspect-ratio: 1 / 1; border: 0; }
+.product select { font: 16px "Courier New", Courier, monospace; padding: 6px; border: 2px solid var(--ink); border-radius: 0;
+  background: var(--paper); margin: 0 0 12px; display: block; }
+.fine { font-size: 13px; color: var(--grey); }
+
+/* cart */
+#cart-badge { position: fixed; right: 10px; bottom: 10px; z-index: 5; background: var(--red); color: var(--paper);
+  border: 2px solid var(--ink); padding: 8px 12px; font-weight: bold; text-transform: uppercase; text-decoration: none; }
+#cart-drawer { position: fixed; right: 10px; bottom: 56px; z-index: 6; width: min(380px, calc(100% - 20px));
+  max-height: 75vh; overflow: auto; background: var(--paper); border: 3px solid var(--ink); padding: 12px; }
+.cart-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--ink);
+  padding-bottom: 6px; margin-bottom: 8px; }
+.cart-line { display: flex; justify-content: space-between; gap: 10px; border-bottom: 1px dashed var(--ink); padding: 8px 0; font-size: 14px; }
+.qty button { padding: 2px 8px; font-size: 13px; }
+.cart-foot { margin-top: 10px; display: flex; flex-direction: column; gap: 8px; }
+.stock-out { color: var(--red); font-weight: bold; }
+.suggest { font-size: 14px; margin: 4px 0; }
+.suggest button { padding: 2px 8px; font-size: 13px; }
+.promo-field { font-size: 13px; }
+
+/* signup + footer */
+.signup { border: 2px solid var(--ink); padding: 12px; margin: 36px 0 0; }
+.signup input[type=email] { font: 16px "Courier New", Courier, monospace; padding: 8px; border: 2px solid var(--ink);
+  border-radius: 0; width: min(320px, 100%); }
+.signup .hp { position: absolute; left: -9999px; }
+.signup small { display: block; margin-top: 6px; color: var(--grey); }
+.foot { margin-top: 40px; border-top: 3px solid var(--ink); padding-top: 10px; font-size: 13px; }
+.foot p { margin: 0 0 4px; }
+
+@media (max-width: 640px) {
+  h1 { font-size: 30px; }
+  .product { grid-template-columns: 1fr; }
+  .logo img { max-height: 48px; }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "lasthuman-shop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node tools/dev.js",
+    "check": "node tools/check-store.js",
+    "test": "STORE_DIR=test/fixtures/fp-store/ ORDER_PREFIX=FP STORE_KEY_PREFIX=fps: node --test test/*.test.js",
+    "factory": "node tools/merch-factory.js"
+  },
+  "description": "LASTHUMAN store: plain storefront, Stripe checkout, order book, Printify fulfillment. Built on Store Kit.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ozone503-maker/last-human"
+  }
+}

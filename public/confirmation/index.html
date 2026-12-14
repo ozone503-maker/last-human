@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thank you · LASTHUMAN</title>
+<link rel="stylesheet" href="/store.css">
+</head>
+<body>
+<div class="strip">Humans only. Robots keep out.</div>
+<header class="head">
+  <a class="logo" href="/"><img src="/art/logo.png" alt="LASTHUMAN"></a>
+  <nav><a href="/#shop">Shop</a><a href="/cart/">Cart</a></nav>
+</header>
+<main class="confirm">
+  <h1 id="confirm-title">Thank you.</h1>
+  <p id="confirm-copy">Checking your payment...</p>
+  <p id="session" class="fine"></p>
+  <ul id="items" hidden></ul>
+  <p id="total" hidden></p>
+  <a class="btn" href="/">Back to the shop</a>
+</main>
+<footer class="foot"><p>LASTHUMAN. Gear for humans who hate robots.</p></footer>
+<script>
+const params = new URLSearchParams(location.search);
+localStorage.removeItem('store-cart-default');
+const id = params.get('session_id');
+const title = document.getElementById('confirm-title');
+const copy = document.getElementById('confirm-copy');
+const MSG = {
+  paid: ['Order confirmed.', 'We got your payment. Your gear gets printed and shipped. A confirmation email is on its way.'],
+  pending: ['Payment processing.', 'Your payment is still processing. We will email you once it clears.'],
+  failed: ['Payment did not go through.', 'Your order was not placed. Go back to the shop and try again.'],
+  expired: ['Checkout expired.', 'Your order was not placed. Go back to the shop and try again.'],
+  refunded: ['Order refunded.', 'This order has been refunded to your card.'],
+  none: ['Thank you.', 'Thanks for stopping by, human.'],
+  fallback: ['Payment received.', 'Thank you. Your confirmation email is on its way.'],
+};
+function show(k) { const m = MSG[k] || MSG.fallback; title.textContent = m[0]; copy.textContent = m[1]; }
+const fmt = (c, cur) => new Intl.NumberFormat('en-US', { style: 'currency', currency: (cur || 'usd').toUpperCase() }).format(c / 100);
+function details(d) {
+  if (d.order_number) document.getElementById('session').textContent = 'Order ' + d.order_number;
+  const ul = document.getElementById('items');
+  if (Array.isArray(d.items) && d.items.length) {
+    ul.textContent = '';
+    d.items.forEach(i => {
+      const li = document.createElement('li');
+      li.textContent = i.quantity + ' x ' + i.title + (i.amount_total_cents != null ? '  ' + fmt(i.amount_total_cents, d.currency) : '');
+      ul.appendChild(li);
+    });
+    ul.hidden = false;
+  }
+  if (d.total_cents != null) { const t = document.getElementById('total'); t.textContent = 'Total paid: ' + fmt(d.total_cents, d.currency); t.hidden = false; }
+}
+if (id && id !== '{CHECKOUT_SESSION_ID}') {
+  document.getElementById('session').textContent = 'Order ' + id.slice(0, 18);
+  let tries = 0;
+  const poll = () => fetch('/api/order-status?session_id=' + encodeURIComponent(id))
+    .then(r => r.json()).then(d => {
+      if (d.status === 'processing' && ++tries < 6) return setTimeout(poll, 2000);
+      show(d.status === 'processing' ? 'fallback' : d.status);
+      if (d.status === 'paid' || d.status === 'refunded') details(d);
+    }).catch(() => show('fallback'));
+  poll();
+} else { show('none'); }
+</script>
+</body></html>

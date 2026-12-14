@@ -1,0 +1,45 @@
+# LASTHUMAN
+
+Gear for humans who hate robots. Store for lasthuman.shop.
+
+Plain HTML and CSS on Vercel, Stripe Checkout, Printify print on demand. Built from Store Kit.
+
+## Add your art
+
+- Drop images in `public/art/`. Keep the same names to replace the placeholders: `logo.png`, `skull-fist.png`, `fuck-ai.png`, `i-hate-ai.png`.
+- Point a product at a picture with `"image": "art/your-file.png"` in `store/catalog.json`.
+- Extra clip art on the home page: add `"banner": "art/banner.png"` or `"clipart": ["art/a.png", "art/b.png"]` under `page` in `store/config.json`.
+- Words on the home page (headline, manifesto, footer) are all in `store/config.json` under `page`.
+
+## Products
+
+Every product in `store/catalog.json` starts as "Coming soon". To make one sellable:
+
+1. Make the product in Printify: `node tools/merch-factory.js` (needs PRINTIFY_TOKEN and PRINTIFY_SHOP_ID). It writes `printify_product_id` and `printify_variant_id` into the catalog.
+2. Remove `"coming_soon": true` and set each variant to `"active": true`.
+3. Set your prices.
+4. Run `node tools/check-store.js` and `npm test`.
+
+Human gear only: hoodies, sweatsuits, jackets, hats, jerseys.
+
+## Vercel env vars
+
+Set these in Vercel. Never commit them.
+
+- STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET
+- PRINTIFY_TOKEN, PRINTIFY_SHOP_ID, PRINTIFY_WEBHOOK_SECRET
+- KV_REST_API_URL, KV_REST_API_TOKEN (Upstash Redis, add the Upstash integration)
+- ADMIN_TOKEN, UNSUBSCRIBE_SECRET
+- RESEND_API_KEY, ORDER_EMAIL_FROM, ORDER_EMAIL_REPLY_TO, ORDER_EMAILS_ENABLED
+- STORE_PUBLIC_BASE (https://lasthuman.shop)
+- Optional: ORDER_PREFIX (default LH), STORE_KEY_PREFIX (default lh:)
+
+Stripe webhook: `https://lasthuman.shop/api/stripe-webhook`
+
+Printify orders are made as drafts. Nothing goes to production until you send it.
+
+## Rules
+
+- Never commit or paste a secret.
+- Don't finish a checkout to test. Stripe is live.
+- DNS for lasthuman.shop is pointed at Vercel only when Jessie says so.

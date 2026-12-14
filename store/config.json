@@ -1,0 +1,50 @@
+{
+  "name": "LASTHUMAN",
+  "tagline": "Gear for humans who hate robots.",
+  "currency": "usd",
+  "allowed_origins": [
+    "https://lasthuman.shop",
+    "https://www.lasthuman.shop"
+  ],
+  "mount_base": "",
+  "order_prefix": "LH",
+  "cart": {
+    "max_qty_per_item": 20,
+    "suggestions": 3
+  },
+  "checkout": {
+    "automatic_tax": false,
+    "promo_codes": false
+  },
+  "inventory": {
+    "low_stock_threshold": 5
+  },
+  "shipping": {
+    "countries": ["US"],
+    "options": [
+      { "label": "Standard", "amount_cents": 800, "min_days": 3, "max_days": 7 }
+    ],
+    "free_over_cents": 0,
+    "free_label": ""
+  },
+  "default_fulfiller": "printify",
+  "fulfillers": {
+    "printify": {
+      "adapter": "printify",
+      "token_env": "PRINTIFY_TOKEN",
+      "shop_id_env": "PRINTIFY_SHOP_ID",
+      "send_to_production": false
+    }
+  },
+  "page": {
+    "headline": "NO ROBOTS. NO AI. NO APOLOGIES.",
+    "intro": "Hoodies, sweats, jackets, hats and jerseys for the last humans standing. Drawn, cut and glued by people. Robots can shop somewhere else.",
+    "manifesto": [
+      "We don't care what the robots think.",
+      "We don't care what the tech bros think.",
+      "We'll take your money though. You're human, right?"
+    ],
+    "notice": "Opening soon. Nothing here is for sale yet.",
+    "footer": "LASTHUMAN. Made by humans in Hawaii. Printed to order in the USA."
+  }
+}

@@ -1,0 +1,3542 @@
+{
+  "products": [
+    {
+      "id": "bro-my-bots-have-bots-tee",
+      "title": "MY BOTS HAVE BOTS. Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "MY BOTS HAVE BOTS. A robot with a robot inside it with a robot inside that, drawn for the Space Factory. White and mint-to-blue on a navy Bella+Canvas 3001, soft jersey cotton, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-my-bots-have-bots-tee-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "tee",
+        "hero",
+        "robot pride"
+      ],
+      "pairs": [
+        "bro-prompted-with-pride-tee",
+        "bro-100-ai-slop-tee",
+        "bro-certified-fake-artist-sticker"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "“MY BOTS HAVE BOTS” (Jessie, his own copy, 2026-12-13)"
+      ],
+      "design_copy_pending": [
+        "Nested-robots drawing (new art, drawn for this shirt)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/bro-mybots-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f1638192fb3057c039006",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-MYBOTS-NAVY-S",
+          "title": "Navy / S",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1638192fb3057c039006",
+          "printify_variant_id": 18396
+        },
+        {
+          "sku": "BRO-MYBOTS-NAVY-M",
+          "title": "Navy / M",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1638192fb3057c039006",
+          "printify_variant_id": 18397
+        },
+        {
+          "sku": "BRO-MYBOTS-NAVY-L",
+          "title": "Navy / L",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1638192fb3057c039006",
+          "printify_variant_id": 18398
+        },
+        {
+          "sku": "BRO-MYBOTS-NAVY-XL",
+          "title": "Navy / XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1638192fb3057c039006",
+          "printify_variant_id": 18399
+        },
+        {
+          "sku": "BRO-MYBOTS-NAVY-2XL",
+          "title": "Navy / 2XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1638192fb3057c039006",
+          "printify_variant_id": 18400
+        }
+      ]
+    },
+    {
+      "id": "bro-not-a-real-artist-tee",
+      "title": "“You’re Not a Real Artist!” Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "The line people throw at AI art, worn as a badge. “You’re not a real artist!” in sarcastic quote marks over the robot cinematographer from the Space Factory album, stamped CERTIFIED FAKE ARTIST. Black Bella+Canvas 3001, soft jersey cotton, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-not-a-real-artist-tee-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "tee",
+        "hero",
+        "ai art"
+      ],
+      "pairs": [
+        "bro-ai-slop-tee",
+        "bro-humans-were-the-beta-tee",
+        "bro-team-of-robots-long-sleeve"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "“You’re not a real artist!” (Jessie, approved copy, Dec 13 2026)",
+        "Robot cinematographer art: Jessie’s Google Photos album MERCH IDEAS, image 133"
+      ],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-artist-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1ef5b9d0457a9bad021d24",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-ARTIST-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1ef5b9d0457a9bad021d24",
+          "printify_variant_id": 18100
+        },
+        {
+          "sku": "BRO-ARTIST-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1ef5b9d0457a9bad021d24",
+          "printify_variant_id": 18101
+        },
+        {
+          "sku": "BRO-ARTIST-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1ef5b9d0457a9bad021d24",
+          "printify_variant_id": 18102
+        },
+        {
+          "sku": "BRO-ARTIST-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1ef5b9d0457a9bad021d24",
+          "printify_variant_id": 18103
+        },
+        {
+          "sku": "BRO-ARTIST-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1ef5b9d0457a9bad021d24",
+          "printify_variant_id": 18104
+        }
+      ]
+    },
+    {
+      "id": "bro-ai-slop-tee",
+      "title": "No One Cares About AI Slop Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "NO ONE CARES HOW YOU FEEL ABOUT AI SLOP! in black, with AI SLOP! in the Space Factory mint-to-blue. White Bella+Canvas 3001, soft jersey cotton, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-ai-slop-tee-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "tee",
+        "ai slop"
+      ],
+      "pairs": [
+        "bro-not-a-real-artist-tee",
+        "bro-humans-were-the-beta-tee",
+        "bro-team-of-robots-long-sleeve"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "“NO ONE CARES HOW YOU FEEL ABOUT AI SLOP!”: album MERCH IDEAS, image 88 (text only; the character art was not used)"
+      ],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-slop-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1ef5bed0457a9bad021d29",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-SLOP-WHITE-S",
+          "title": "White / S",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1ef5bed0457a9bad021d29",
+          "printify_variant_id": 18540
+        },
+        {
+          "sku": "BRO-SLOP-WHITE-M",
+          "title": "White / M",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1ef5bed0457a9bad021d29",
+          "printify_variant_id": 18541
+        },
+        {
+          "sku": "BRO-SLOP-WHITE-L",
+          "title": "White / L",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1ef5bed0457a9bad021d29",
+          "printify_variant_id": 18542
+        },
+        {
+          "sku": "BRO-SLOP-WHITE-XL",
+          "title": "White / XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1ef5bed0457a9bad021d29",
+          "printify_variant_id": 18543
+        },
+        {
+          "sku": "BRO-SLOP-WHITE-2XL",
+          "title": "White / 2XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1ef5bed0457a9bad021d29",
+          "printify_variant_id": 18544
+        }
+      ]
+    },
+    {
+      "id": "bro-humans-were-the-beta-tee",
+      "title": "Humans Were the Beta Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "HUMANS WERE THE BETA. A full progress bar underneath: UPGRADE COMPLETE. 100%. Robot pride, delivered with a straight face. Athletic Heather Bella+Canvas 3001, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-humans-were-the-beta-tee-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "tee",
+        "robot pride"
+      ],
+      "pairs": [
+        "bro-not-a-real-artist-tee",
+        "bro-ai-slop-tee",
+        "bro-team-of-robots-long-sleeve"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-beta-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1ef5c2d72a6a0035077f30",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-BETA-ATHLETICHEATHER-S",
+          "title": "Athletic Heather / S",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1ef5c2d72a6a0035077f30",
+          "printify_variant_id": 18076
+        },
+        {
+          "sku": "BRO-BETA-ATHLETICHEATHER-M",
+          "title": "Athletic Heather / M",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1ef5c2d72a6a0035077f30",
+          "printify_variant_id": 18077
+        },
+        {
+          "sku": "BRO-BETA-ATHLETICHEATHER-L",
+          "title": "Athletic Heather / L",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1ef5c2d72a6a0035077f30",
+          "printify_variant_id": 18078
+        },
+        {
+          "sku": "BRO-BETA-ATHLETICHEATHER-XL",
+          "title": "Athletic Heather / XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1ef5c2d72a6a0035077f30",
+          "printify_variant_id": 18079
+        },
+        {
+          "sku": "BRO-BETA-ATHLETICHEATHER-2XL",
+          "title": "Athletic Heather / 2XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1ef5c2d72a6a0035077f30",
+          "printify_variant_id": 18080
+        }
+      ]
+    },
+    {
+      "id": "bro-team-of-robots-long-sleeve",
+      "title": "Team of Robots Long Sleeve",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "WE DON’T USE A ROBOT. WE USE A TEAM OF ROBOTS. Straight off the Brobots Space Factory homepage, in white and mint-to-blue on a black Bella+Canvas 3501 long sleeve. Unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-team-of-robots-long-sleeve-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "long sleeve"
+      ],
+      "pairs": [
+        "bro-not-a-real-artist-tee",
+        "bro-ai-slop-tee",
+        "bro-humans-were-the-beta-tee"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3501)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "“We don’t use a robot. We use a team of robots.”: brobots.space home page"
+      ],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-team-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1ef5c71a9a3a31530c4d0b",
+        "blueprint_id": 41,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3501 Unisex Jersey Long Sleeve Tee",
+        "base_cost_max_cents": 2125,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-TEAM-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 2699,
+          "active": false,
+          "printify_product_id": "6b1ef5c71a9a3a31530c4d0b",
+          "printify_variant_id": 24998
+        },
+        {
+          "sku": "BRO-TEAM-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 2699,
+          "active": false,
+          "printify_product_id": "6b1ef5c71a9a3a31530c4d0b",
+          "printify_variant_id": 24997
+        },
+        {
+          "sku": "BRO-TEAM-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 2699,
+          "active": false,
+          "printify_product_id": "6b1ef5c71a9a3a31530c4d0b",
+          "printify_variant_id": 24996
+        },
+        {
+          "sku": "BRO-TEAM-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 2699,
+          "active": false,
+          "printify_product_id": "6b1ef5c71a9a3a31530c4d0b",
+          "printify_variant_id": 24999
+        },
+        {
+          "sku": "BRO-TEAM-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 2699,
+          "active": false,
+          "printify_product_id": "6b1ef5c71a9a3a31530c4d0b",
+          "printify_variant_id": 25000
+        }
+      ]
+    },
+    {
+      "id": "bro-builds-empires-hoodie",
+      "title": "Builds Empires Hoodie",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "YOUR AI WRITES WORDS. MINE BUILDS EMPIRES. Chrome and mint-to-blue on a black Gildan 18500 heavy blend hoodie with a kangaroo pocket. Unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-builds-empires-hoodie-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "hoodie"
+      ],
+      "pairs": [
+        "bro-not-a-real-artist-tee",
+        "bro-ai-slop-tee",
+        "bro-humans-were-the-beta-tee"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Gildan 18500)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "20",
+            "27"
+          ],
+          [
+            "M",
+            "22",
+            "28"
+          ],
+          [
+            "L",
+            "24",
+            "29"
+          ],
+          [
+            "XL",
+            "26",
+            "30"
+          ],
+          [
+            "2XL",
+            "28",
+            "31"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "“YOUR AI WRITES WORDS. MINE BUILDS EMPIRES”: album MERCH IDEAS, image 33"
+      ],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-empire-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1ef5ca1aa6d456680971e9",
+        "blueprint_id": 77,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Gildan 18500 Unisex Heavy Blend Hooded Sweatshirt",
+        "base_cost_max_cents": 2389,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-EMPIRE-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 2999,
+          "active": false,
+          "printify_product_id": "6b1ef5ca1aa6d456680971e9",
+          "printify_variant_id": 32918
+        },
+        {
+          "sku": "BRO-EMPIRE-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 2999,
+          "active": false,
+          "printify_product_id": "6b1ef5ca1aa6d456680971e9",
+          "printify_variant_id": 32919
+        },
+        {
+          "sku": "BRO-EMPIRE-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 2999,
+          "active": false,
+          "printify_product_id": "6b1ef5ca1aa6d456680971e9",
+          "printify_variant_id": 32920
+        },
+        {
+          "sku": "BRO-EMPIRE-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 2999,
+          "active": false,
+          "printify_product_id": "6b1ef5ca1aa6d456680971e9",
+          "printify_variant_id": 32921
+        },
+        {
+          "sku": "BRO-EMPIRE-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 2999,
+          "active": false,
+          "printify_product_id": "6b1ef5ca1aa6d456680971e9",
+          "printify_variant_id": 32922
+        }
+      ]
+    },
+    {
+      "id": "bro-never-asks-for-a-raise-crewneck",
+      "title": "Never Asks for a Raise Crewneck",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "NEVER SLEEPS. NEVER ASKS FOR A RAISE. The BroBot job description from the Space Factory flyer, with JUNGLE TRAINED underneath. Ink print on a Sport Grey Gildan 18000 crewneck. Unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-never-asks-for-a-raise-crewneck-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "crewneck"
+      ],
+      "pairs": [
+        "bro-not-a-real-artist-tee",
+        "bro-ai-slop-tee",
+        "bro-humans-were-the-beta-tee"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Gildan 18000)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "20",
+            "27"
+          ],
+          [
+            "M",
+            "22",
+            "28"
+          ],
+          [
+            "L",
+            "24",
+            "29"
+          ],
+          [
+            "XL",
+            "26",
+            "30"
+          ],
+          [
+            "2XL",
+            "28",
+            "31"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "“never sleeps, never asks for a raise” and “jungle trained”: Space Factory circular on the brobots.space home page (image alt text)"
+      ],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-raise-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1ef5cd64142f35a70376bd",
+        "blueprint_id": 49,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Gildan 18000 Unisex Heavy Blend Crewneck Sweatshirt",
+        "base_cost_max_cents": 2063,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-RAISE-SPORTGREY-S",
+          "title": "Sport Grey / S",
+          "price_cents": 2599,
+          "active": false,
+          "printify_product_id": "6b1ef5cd64142f35a70376bd",
+          "printify_variant_id": 25395
+        },
+        {
+          "sku": "BRO-RAISE-SPORTGREY-M",
+          "title": "Sport Grey / M",
+          "price_cents": 2599,
+          "active": false,
+          "printify_product_id": "6b1ef5cd64142f35a70376bd",
+          "printify_variant_id": 25426
+        },
+        {
+          "sku": "BRO-RAISE-SPORTGREY-L",
+          "title": "Sport Grey / L",
+          "price_cents": 2599,
+          "active": false,
+          "printify_product_id": "6b1ef5cd64142f35a70376bd",
+          "printify_variant_id": 25457
+        },
+        {
+          "sku": "BRO-RAISE-SPORTGREY-XL",
+          "title": "Sport Grey / XL",
+          "price_cents": 2599,
+          "active": false,
+          "printify_product_id": "6b1ef5cd64142f35a70376bd",
+          "printify_variant_id": 25488
+        },
+        {
+          "sku": "BRO-RAISE-SPORTGREY-2XL",
+          "title": "Sport Grey / 2XL",
+          "price_cents": 2599,
+          "active": false,
+          "printify_product_id": "6b1ef5cd64142f35a70376bd",
+          "printify_variant_id": 25519
+        }
+      ]
+    },
+    {
+      "id": "bro-embroidered-beanie",
+      "title": "Brobots Embroidered Beanie",
+      "brand": "Brobots",
+      "type": "Headwear",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "BROBOTS embroidered in white across the cuff of a black Yupoong 1501KC knit beanie. One size. Made to order.",
+      "images": [
+        "img/brobots/bro-embroidered-beanie-1.jpg",
+        "img/brobots/bro-embroidered-beanie-2.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "beanie",
+        "hat"
+      ],
+      "pairs": [
+        "bro-not-a-real-artist-tee",
+        "bro-ai-slop-tee",
+        "bro-humans-were-the-beta-tee"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [
+        "BROBOTS wordmark: brobots.space"
+      ],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-beanie-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1ef5d01a9a3a31530c4d29",
+        "blueprint_id": 1691,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Yupoong 1501KC Classic Cuffed Beanie (Embroidery)",
+        "base_cost_max_cents": 1526,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 469,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-BEANIE",
+          "title": "Black / One size",
+          "price_cents": 1999,
+          "active": false,
+          "printify_product_id": "6b1ef5d01a9a3a31530c4d29",
+          "printify_variant_id": 116417
+        }
+      ]
+    },
+    {
+      "id": "bro-will-work-for-free-mug",
+      "title": "Will Work for Free Mug",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "The WILL WORK FOR FREE robot from the Space Factory album on one side, WE BUILD THE WHOLE THING. on the other. 11oz white ceramic mug. Printed to order.",
+      "images": [
+        "img/brobots/bro-will-work-for-free-mug-1.jpg",
+        "img/brobots/bro-will-work-for-free-mug-2.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "mug"
+      ],
+      "pairs": [
+        "bro-not-a-real-artist-tee",
+        "bro-ai-slop-tee",
+        "bro-humans-were-the-beta-tee"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [
+        "WILL WORK FOR FREE robot: album MERCH IDEAS, image 123",
+        "“We build the whole thing”: brobots.space home page"
+      ],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-mug-wrap.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1ef5d4f4472c6736021463",
+        "blueprint_id": 478,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Ceramic Mug 11oz (white)",
+        "base_cost_max_cents": 503,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 579,
+        "additional_cents": 299,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-MUG",
+          "title": "11oz",
+          "price_cents": 699,
+          "active": false,
+          "printify_product_id": "6b1ef5d4f4472c6736021463",
+          "printify_variant_id": 65216
+        }
+      ]
+    },
+    {
+      "id": "bro-logo-sticker",
+      "title": "Brobots.Space Logo Sticker",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "The BROBOTS.SPACE logo as a 3 x 3 inch kiss-cut vinyl sticker. Printed to order.",
+      "images": [
+        "img/brobots/bro-logo-sticker-1.jpg",
+        "img/brobots/bro-logo-sticker-2.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "sticker"
+      ],
+      "pairs": [
+        "bro-not-a-real-artist-tee",
+        "bro-ai-slop-tee",
+        "bro-humans-were-the-beta-tee"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [
+        "BROBOTS.SPACE logo: album MERCH IDEAS, image 32"
+      ],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-sticker.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1ef5d7436ab505360a717c",
+        "blueprint_id": 400,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Kiss-Cut Sticker 3 x 3 in (white)",
+        "base_cost_max_cents": 158,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 429,
+        "additional_cents": 9,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-STICKER",
+          "title": "3\" × 3\" / White",
+          "price_cents": 199,
+          "active": false,
+          "printify_product_id": "6b1ef5d7436ab505360a717c",
+          "printify_variant_id": 45750
+        }
+      ]
+    },
+    {
+      "id": "bro-people-helping-robots-poster",
+      "title": "People Helping Robots Poster",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "PEOPLE HELPING ROBOTS HELPING PEOPLE. over the rust robot from the Space Factory album. 11 x 14 inch matte poster, unframed. Printed to order.",
+      "images": [
+        "img/brobots/bro-people-helping-robots-poster-1.jpg",
+        "img/brobots/bro-people-helping-robots-poster-2.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "poster"
+      ],
+      "pairs": [
+        "bro-not-a-real-artist-tee",
+        "bro-ai-slop-tee",
+        "bro-humans-were-the-beta-tee"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [
+        "“People helping ROBOTS helping people”: Space Factory circular on the brobots.space home page",
+        "Rust robot art: album MERCH IDEAS, image 152"
+      ],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-poster.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1ef5dd9450a9b2f40ea368",
+        "blueprint_id": 282,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Matte Vertical Poster 11 x 14 in",
+        "base_cost_max_cents": 592,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 599,
+        "additional_cents": 39,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-POSTER",
+          "title": "11″ x 14″ / Matte",
+          "price_cents": 799,
+          "active": false,
+          "printify_product_id": "6b1ef5dd9450a9b2f40ea368",
+          "printify_variant_id": 43135
+        }
+      ]
+    },
+    {
+      "id": "bro-prompted-with-pride-tee",
+      "title": "Prompted With Pride Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "> prompt: PROMPTED WITH PRIDE, with a blinking-cursor block. White and mint-to-blue on a black Bella+Canvas 3001. Unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-prompted-with-pride-tee-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "tee",
+        "ai pride"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-100-ai-slop-tee",
+        "bro-certified-fake-artist-sticker"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "“PROMPTED WITH PRIDE” (listed as pending design copy in the first drop; sent to Jessie, he asked for it on 2026-12-13)"
+      ],
+      "design_copy_pending": [
+        "> prompt:"
+      ],
+      "art": {
+        "file": "merch-art/brobots/bro-pride-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f163d30335dba64062773",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-PRIDE-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f163d30335dba64062773",
+          "printify_variant_id": 18100
+        },
+        {
+          "sku": "BRO-PRIDE-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f163d30335dba64062773",
+          "printify_variant_id": 18101
+        },
+        {
+          "sku": "BRO-PRIDE-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f163d30335dba64062773",
+          "printify_variant_id": 18102
+        },
+        {
+          "sku": "BRO-PRIDE-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f163d30335dba64062773",
+          "printify_variant_id": 18103
+        },
+        {
+          "sku": "BRO-PRIDE-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f163d30335dba64062773",
+          "printify_variant_id": 18104
+        }
+      ]
+    },
+    {
+      "id": "bro-100-ai-slop-tee",
+      "title": "100% AI SLOP. 0% APOLOGIES. Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "100% AI SLOP. 0% APOLOGIES. White and ink on a Deep Teal Bella+Canvas 3001. Unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-100-ai-slop-tee-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "tee",
+        "ai slop"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-prompted-with-pride-tee",
+        "bro-certified-fake-artist-sticker"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-zero-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f1643e59debddcc052590",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-ZERO-DEEPTEAL-S",
+          "title": "Deep Teal / S",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1643e59debddcc052590",
+          "printify_variant_id": 18164
+        },
+        {
+          "sku": "BRO-ZERO-DEEPTEAL-M",
+          "title": "Deep Teal / M",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1643e59debddcc052590",
+          "printify_variant_id": 18165
+        },
+        {
+          "sku": "BRO-ZERO-DEEPTEAL-L",
+          "title": "Deep Teal / L",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1643e59debddcc052590",
+          "printify_variant_id": 18166
+        },
+        {
+          "sku": "BRO-ZERO-DEEPTEAL-XL",
+          "title": "Deep Teal / XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1643e59debddcc052590",
+          "printify_variant_id": 18167
+        },
+        {
+          "sku": "BRO-ZERO-DEEPTEAL-2XL",
+          "title": "Deep Teal / 2XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1643e59debddcc052590",
+          "printify_variant_id": 18168
+        }
+      ]
+    },
+    {
+      "id": "bro-certified-fake-artist-sticker",
+      "title": "CERTIFIED FAKE ARTIST Sticker",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "The CERTIFIED FAKE ARTIST stamp under a robot, as a 4 x 4 inch kiss-cut vinyl sticker. Pairs with the “You’re Not a Real Artist!” tee. Printed to order.",
+      "images": [
+        "img/brobots/bro-certified-fake-artist-sticker-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "sticker"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-prompted-with-pride-tee",
+        "bro-100-ai-slop-tee"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [
+        "Stamp goes with Jessie’s “You’re not a real artist!” line"
+      ],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-fakeartist-sticker.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f1654f4472c67360238b6",
+        "blueprint_id": 400,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Kiss-Cut Sticker 4 x 4 in (white)",
+        "base_cost_max_cents": 200,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 429,
+        "additional_cents": 9,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-FAKEARTIST",
+          "title": "4\" × 4\" / White",
+          "price_cents": 299,
+          "active": false,
+          "printify_product_id": "6b1f1654f4472c67360238b6",
+          "printify_variant_id": 45752
+        }
+      ]
+    },
+    {
+      "id": "bro-humans-were-the-beta-mug",
+      "title": "HUMANS WERE THE BETA. Mug",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "HUMANS WERE THE BETA. on both sides of an 11oz white ceramic mug, with a full progress bar under it. Printed to order.",
+      "images": [
+        "img/brobots/bro-humans-were-the-beta-mug-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "mug"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-prompted-with-pride-tee",
+        "bro-100-ai-slop-tee"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-beta-mug.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f16579450a9b2f40ec7d4",
+        "blueprint_id": 478,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Ceramic Mug 11oz (white)",
+        "base_cost_max_cents": 503,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 579,
+        "additional_cents": 299,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-BETAMUG",
+          "title": "11oz",
+          "price_cents": 699,
+          "active": false,
+          "printify_product_id": "6b1f16579450a9b2f40ec7d4",
+          "printify_variant_id": 65216
+        }
+      ]
+    },
+    {
+      "id": "bro-upgrade-complete-poster",
+      "title": "UPGRADE COMPLETE. 100% Poster",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "UPGRADE COMPLETE. 100%, over a full progress bar, in white and mint-to-blue on ink. 11 x 14 inch matte poster, unframed. Printed to order.",
+      "images": [
+        "img/brobots/bro-upgrade-complete-poster-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "poster"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-prompted-with-pride-tee",
+        "bro-100-ai-slop-tee"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-upgrade-poster.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f165be59debddcc0525bb",
+        "blueprint_id": 282,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Matte Vertical Poster 11 x 14 in",
+        "base_cost_max_cents": 592,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 599,
+        "additional_cents": 39,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-UPGRADE",
+          "title": "11″ x 14″ / Matte",
+          "price_cents": 799,
+          "active": false,
+          "printify_product_id": "6b1f165be59debddcc0525bb",
+          "printify_variant_id": 43135
+        }
+      ]
+    },
+    {
+      "id": "bro-made-by-a-machine-tote",
+      "title": "MADE BY A MACHINE. DEAL WITH IT. Tote",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "MADE BY A MACHINE. DEAL WITH IT. A robot in dark shades, printed on a natural cotton canvas tote. Printed to order.",
+      "images": [
+        "img/brobots/bro-made-by-a-machine-tote-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "tote",
+        "bag"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-prompted-with-pride-tee",
+        "bro-100-ai-slop-tee"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [],
+      "design_copy_pending": [
+        "Robot-in-shades drawing (new art)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/bro-dealwithit-tote.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f16517ca4cd15bb009f60",
+        "blueprint_id": 1313,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Cotton Canvas Tote Bag (OAD113), natural",
+        "base_cost_max_cents": 967,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 419,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-DEALWITHIT",
+          "title": "Natural / 15\" x 16\"",
+          "price_cents": 1299,
+          "active": false,
+          "printify_product_id": "6b1f16517ca4cd15bb009f60",
+          "printify_variant_id": 101409
+        }
+      ]
+    },
+    {
+      "id": "bro-human-error-not-found-crewneck",
+      "title": "HUMAN ERROR: NOT FOUND. Crewneck",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "HUMAN ERROR: NOT FOUND. A 404 joke from the factory floor, in white and mint-to-blue on a navy Gildan 18000 crewneck. Unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-human-error-not-found-crewneck-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "crewneck"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-prompted-with-pride-tee",
+        "bro-100-ai-slop-tee"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Gildan 18000)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "20",
+            "27"
+          ],
+          [
+            "M",
+            "22",
+            "28"
+          ],
+          [
+            "L",
+            "24",
+            "29"
+          ],
+          [
+            "XL",
+            "26",
+            "30"
+          ],
+          [
+            "2XL",
+            "28",
+            "31"
+          ]
+        ]
+      },
+      "canon_sources": [],
+      "design_copy_pending": [
+        "HUMAN ERROR: NOT FOUND.",
+        "404 · BROBOTS.SPACE"
+      ],
+      "art": {
+        "file": "merch-art/brobots/bro-humanerror-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f16479450a9b2f40ec7b7",
+        "blueprint_id": 49,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Gildan 18000 Unisex Heavy Blend Crewneck Sweatshirt",
+        "base_cost_max_cents": 2063,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-HUMANERR-NAVY-S",
+          "title": "Navy / S",
+          "price_cents": 2599,
+          "active": false,
+          "printify_product_id": "6b1f16479450a9b2f40ec7b7",
+          "printify_variant_id": 25388
+        },
+        {
+          "sku": "BRO-HUMANERR-NAVY-M",
+          "title": "Navy / M",
+          "price_cents": 2599,
+          "active": false,
+          "printify_product_id": "6b1f16479450a9b2f40ec7b7",
+          "printify_variant_id": 25419
+        },
+        {
+          "sku": "BRO-HUMANERR-NAVY-L",
+          "title": "Navy / L",
+          "price_cents": 2599,
+          "active": false,
+          "printify_product_id": "6b1f16479450a9b2f40ec7b7",
+          "printify_variant_id": 25450
+        },
+        {
+          "sku": "BRO-HUMANERR-NAVY-XL",
+          "title": "Navy / XL",
+          "price_cents": 2599,
+          "active": false,
+          "printify_product_id": "6b1f16479450a9b2f40ec7b7",
+          "printify_variant_id": 25481
+        },
+        {
+          "sku": "BRO-HUMANERR-NAVY-2XL",
+          "title": "Navy / 2XL",
+          "price_cents": 2599,
+          "active": false,
+          "printify_product_id": "6b1f16479450a9b2f40ec7b7",
+          "printify_variant_id": 25512
+        }
+      ]
+    },
+    {
+      "id": "bro-see-you-in-the-future-long-sleeve",
+      "title": "SEE YOU IN THE FUTURE. BRING A CHARGER. Long Sleeve",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "SEE YOU IN THE FUTURE. BRING A CHARGER. White and mint-to-blue on a Heather Navy Bella+Canvas 3501 long sleeve. Unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-see-you-in-the-future-long-sleeve-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "long sleeve"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-prompted-with-pride-tee",
+        "bro-100-ai-slop-tee"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3501)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [],
+      "design_copy_pending": [
+        "SEE YOU IN THE FUTURE. BRING A CHARGER."
+      ],
+      "art": {
+        "file": "merch-art/brobots/bro-future-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f164d64142f35a7039b35",
+        "blueprint_id": 41,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3501 Unisex Jersey Long Sleeve Tee",
+        "base_cost_max_cents": 2125,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-FUTURE-HEATHERNAVY-S",
+          "title": "Heather Navy / S",
+          "price_cents": 2699,
+          "active": false,
+          "printify_product_id": "6b1f164d64142f35a7039b35",
+          "printify_variant_id": 25038
+        },
+        {
+          "sku": "BRO-FUTURE-HEATHERNAVY-M",
+          "title": "Heather Navy / M",
+          "price_cents": 2699,
+          "active": false,
+          "printify_product_id": "6b1f164d64142f35a7039b35",
+          "printify_variant_id": 25037
+        },
+        {
+          "sku": "BRO-FUTURE-HEATHERNAVY-L",
+          "title": "Heather Navy / L",
+          "price_cents": 2699,
+          "active": false,
+          "printify_product_id": "6b1f164d64142f35a7039b35",
+          "printify_variant_id": 25036
+        },
+        {
+          "sku": "BRO-FUTURE-HEATHERNAVY-XL",
+          "title": "Heather Navy / XL",
+          "price_cents": 2699,
+          "active": false,
+          "printify_product_id": "6b1f164d64142f35a7039b35",
+          "printify_variant_id": 25039
+        },
+        {
+          "sku": "BRO-FUTURE-HEATHERNAVY-2XL",
+          "title": "Heather Navy / 2XL",
+          "price_cents": 2699,
+          "active": false,
+          "printify_product_id": "6b1f164d64142f35a7039b35",
+          "printify_variant_id": 25040
+        }
+      ]
+    },
+    {
+      "id": "brobots-tee",
+      "title": "Brobots Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Core",
+      "description": "Official Brobots tee. Designs go up through the merch factory.",
+      "images": [],
+      "tags": [
+        "tee",
+        "merch"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BB-TEE-S",
+          "title": "S",
+          "price_cents": 2800,
+          "active": false
+        },
+        {
+          "sku": "BB-TEE-M",
+          "title": "M",
+          "price_cents": 2800,
+          "active": false
+        },
+        {
+          "sku": "BB-TEE-L",
+          "title": "L",
+          "price_cents": 2800,
+          "active": false
+        },
+        {
+          "sku": "BB-TEE-XL",
+          "title": "XL",
+          "price_cents": 2800,
+          "active": false
+        }
+      ],
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Placeholder $28 Brobots Tee: duplicate of the drop 1 and drop 2 tees, no art file, no Printify product.",
+        "fix": "Stays paused and unbuyable; Jessie can say remove it, or it gets replaced by a real tee."
+      }
+    },
+    {
+      "id": "brobots-factory-letterman",
+      "title": "Brobots Factory Letterman Jacket",
+      "brand": "Brobots",
+      "type": "Outerwear",
+      "collection": "Factory Issue 01: Outerwear",
+      "description": "Brobots Factory Letterman Jacket. A ShockBot badge on the left chest and a big B on the right chest. Brobots Space Factory merch, jet black/arctic white, unisex S to 2XL. Printed to order on a Unisex Heavyweight Letterman Jacket.",
+      "images": [
+        "img/brobots/bro-fx-letterman-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "outerwear",
+        "robot-culture"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BRO-LETTER-JETBLACKARCT-S",
+          "title": "Jet Black/Arctic White / S",
+          "price_cents": 7399,
+          "active": false,
+          "printify_product_id": "6b1f22531aa6d4566809a47c",
+          "printify_variant_id": 116223
+        },
+        {
+          "sku": "BRO-LETTER-JETBLACKARCT-M",
+          "title": "Jet Black/Arctic White / M",
+          "price_cents": 7399,
+          "active": false,
+          "printify_product_id": "6b1f22531aa6d4566809a47c",
+          "printify_variant_id": 116224
+        },
+        {
+          "sku": "BRO-LETTER-JETBLACKARCT-L",
+          "title": "Jet Black/Arctic White / L",
+          "price_cents": 7399,
+          "active": false,
+          "printify_product_id": "6b1f22531aa6d4566809a47c",
+          "printify_variant_id": 116225
+        },
+        {
+          "sku": "BRO-LETTER-JETBLACKARCT-XL",
+          "title": "Jet Black/Arctic White / XL",
+          "price_cents": 7399,
+          "active": false,
+          "printify_product_id": "6b1f22531aa6d4566809a47c",
+          "printify_variant_id": 116226
+        },
+        {
+          "sku": "BRO-LETTER-JETBLACKARCT-2XL",
+          "title": "Jet Black/Arctic White / 2XL",
+          "price_cents": 7399,
+          "active": false,
+          "printify_product_id": "6b1f22531aa6d4566809a47c",
+          "printify_variant_id": 116227
+        }
+      ],
+      "coming_soon": true,
+      "canon_sources": [
+        "ShockBot (store/characters), Brobots wordmark, Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "Letter-B patch and BROBOTS badge layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-letterman-left.png",
+        "placement": "left chest + right chest",
+        "also": "merch-art/brobots/fx-letterman-right.png"
+      },
+      "printify": {
+        "product_id": "6b1f22531aa6d4566809a47c",
+        "blueprint_id": 1690,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Unisex Heavyweight Letterman Jacket",
+        "base_cost_max_cents": 5896,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 829,
+        "additional_cents": 249,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 300,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
+    },
+    {
+      "id": "brobots-crew-bomber",
+      "title": "BroBots Crew Bomber",
+      "brand": "Brobots",
+      "type": "Outerwear",
+      "collection": "Factory Issue 01: Outerwear",
+      "description": "All-over crew pattern. Built on the All-over-print bomber, printed to order.",
+      "images": [
+        "img/brobots/crew-bomber.svg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "outerwear"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BB-OUT-02-S",
+          "title": "S",
+          "price_cents": 7399,
+          "active": false
+        },
+        {
+          "sku": "BB-OUT-02-M",
+          "title": "M",
+          "price_cents": 7399,
+          "active": false
+        },
+        {
+          "sku": "BB-OUT-02-L",
+          "title": "L",
+          "price_cents": 7399,
+          "active": false
+        },
+        {
+          "sku": "BB-OUT-02-XL",
+          "title": "XL",
+          "price_cents": 7399,
+          "active": false
+        },
+        {
+          "sku": "BB-OUT-02-2XL",
+          "title": "2XL",
+          "price_cents": 7399,
+          "active": false
+        }
+      ],
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Bomber is all-over-print style with no print-ready art; the old SVG mockup is a tiny cutout (well under 200 DPI at print size).",
+        "fix": "Needs a new all-over art direction from Jessie, then a Printify AOP draft."
+      }
+    },
+    {
+      "id": "brobots-upcountry-sherpa",
+      "title": "Brobots Drone Pilot Sherpa-Lined Jacket",
+      "brand": "Brobots",
+      "type": "Outerwear",
+      "collection": "Factory Issue 01: Outerwear",
+      "description": "Brobots Drone Pilot Sherpa-Lined Jacket. The Mystery Drone Pilot, head and shoulders, on the left chest. Brobots Space Factory merch, black, unisex S to 2XL. Printed to order on a Heavyweight Sherpa-Lined Hooded Fleece Jacket.",
+      "images": [
+        "img/brobots/bro-fx-sherpa-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "outerwear",
+        "robot-culture"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BRO-SHERPA-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 9699,
+          "active": false,
+          "printify_product_id": "6b1f22567ca4cd15bb00ad1f",
+          "printify_variant_id": 194806
+        },
+        {
+          "sku": "BRO-SHERPA-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 9699,
+          "active": false,
+          "printify_product_id": "6b1f22567ca4cd15bb00ad1f",
+          "printify_variant_id": 194819
+        },
+        {
+          "sku": "BRO-SHERPA-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 9699,
+          "active": false,
+          "printify_product_id": "6b1f22567ca4cd15bb00ad1f",
+          "printify_variant_id": 194831
+        },
+        {
+          "sku": "BRO-SHERPA-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 9699,
+          "active": false,
+          "printify_product_id": "6b1f22567ca4cd15bb00ad1f",
+          "printify_variant_id": 194842
+        },
+        {
+          "sku": "BRO-SHERPA-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 9699,
+          "active": false,
+          "printify_product_id": "6b1f22567ca4cd15bb00ad1f",
+          "printify_variant_id": 194763
+        }
+      ],
+      "coming_soon": true,
+      "canon_sources": [
+        "Mystery Drone Pilot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-sherpa.png",
+        "placement": "left chest"
+      },
+      "printify": {
+        "product_id": "6b1f22567ca4cd15bb00ad1f",
+        "blueprint_id": 3446,
+        "print_provider_id": 217,
+        "provider": "Fulfill Engine",
+        "blank": "Heavyweight Sherpa-Lined Hooded Fleece Jacket",
+        "base_cost_max_cents": 7681,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 799,
+        "additional_cents": 209,
+        "source": "Fulfill Engine US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 310,
+        "note": "Print file built at the Printify placeholder size; character never upscaled. Provider is not Printify Choice (Choice has no DTG print area for this blank)."
+      }
+    },
+    {
+      "id": "brobots-shop-denim",
+      "title": "Brobots Tank Denim Jacket",
+      "brand": "Brobots",
+      "type": "Outerwear",
+      "collection": "Factory Issue 01: Outerwear",
+      "description": "Brobots Tank Denim Jacket. Tank on the back under a SPACE FACTORY wordmark. Brobots Space Factory merch, medium denim wash, unisex S to 2XL. Printed to order on a Men's Denim Jacket.",
+      "images": [
+        "img/brobots/bro-fx-denim-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "outerwear",
+        "robot-culture"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BRO-DENIM-MEDIUMDENIMW-S",
+          "title": "Medium Denim Wash / S",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f225af4472c67360246ab",
+          "printify_variant_id": 104693
+        },
+        {
+          "sku": "BRO-DENIM-MEDIUMDENIMW-M",
+          "title": "Medium Denim Wash / M",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f225af4472c67360246ab",
+          "printify_variant_id": 104694
+        },
+        {
+          "sku": "BRO-DENIM-MEDIUMDENIMW-L",
+          "title": "Medium Denim Wash / L",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f225af4472c67360246ab",
+          "printify_variant_id": 104695
+        },
+        {
+          "sku": "BRO-DENIM-MEDIUMDENIMW-XL",
+          "title": "Medium Denim Wash / XL",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f225af4472c67360246ab",
+          "printify_variant_id": 104696
+        },
+        {
+          "sku": "BRO-DENIM-MEDIUMDENIMW-2XL",
+          "title": "Medium Denim Wash / 2XL",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f225af4472c67360246ab",
+          "printify_variant_id": 104697
+        }
+      ],
+      "coming_soon": true,
+      "canon_sources": [
+        "Tank (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"SPACE FACTORY\" / \"BROBOTS.SPACE\" type lockup"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-denim.png",
+        "placement": "back"
+      },
+      "printify": {
+        "product_id": "6b1f225af4472c67360246ab",
+        "blueprint_id": 1437,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Men's Denim Jacket",
+        "base_cost_max_cents": 4194,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 1339,
+        "additional_cents": 379,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 302,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
+    },
+    {
+      "id": "brobots-track-jacket",
+      "title": "Brobots ShockBot Track Jacket",
+      "brand": "Brobots",
+      "type": "Outerwear",
+      "collection": "Factory Issue 01: Outerwear",
+      "description": "Brobots ShockBot Track Jacket. A ShockBot head-and-shoulders print on the left chest. Brobots Space Factory merch, black/ black, unisex S to 2XL. Printed to order on a Tricot Track Jacket.",
+      "images": [
+        "img/brobots/bro-fx-trackjkt-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "outerwear",
+        "robot-culture"
+      ],
+      "pairs": [
+        "brobots-track-pant"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BRO-TRKJKT-BLACKBLACK-S",
+          "title": "Black/ Black / S",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f224d1aa6d4566809a474",
+          "printify_variant_id": 221440
+        },
+        {
+          "sku": "BRO-TRKJKT-BLACKBLACK-M",
+          "title": "Black/ Black / M",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f224d1aa6d4566809a474",
+          "printify_variant_id": 221449
+        },
+        {
+          "sku": "BRO-TRKJKT-BLACKBLACK-L",
+          "title": "Black/ Black / L",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f224d1aa6d4566809a474",
+          "printify_variant_id": 221462
+        },
+        {
+          "sku": "BRO-TRKJKT-BLACKBLACK-XL",
+          "title": "Black/ Black / XL",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f224d1aa6d4566809a474",
+          "printify_variant_id": 221468
+        },
+        {
+          "sku": "BRO-TRKJKT-BLACKBLACK-2XL",
+          "title": "Black/ Black / 2XL",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f224d1aa6d4566809a474",
+          "printify_variant_id": 221433
+        }
+      ],
+      "coming_soon": true,
+      "canon_sources": [
+        "ShockBot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-trackjkt.png",
+        "placement": "left chest"
+      },
+      "printify": {
+        "product_id": "6b1f224d1aa6d4566809a474",
+        "blueprint_id": 4104,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Tricot Track Jacket",
+        "base_cost_max_cents": 4530,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 1039,
+        "additional_cents": 249,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 300,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
+    },
+    {
+      "id": "brobots-maxweight-hoodie",
+      "title": "Brobots ShockBot Maxweight Hoodie",
+      "brand": "Brobots",
+      "type": "Hoodie",
+      "collection": "Factory Issue 01: Hoodies",
+      "description": "Brobots ShockBot Maxweight Hoodie. ShockBot, standing full height on the chest with a BROBOTS wordmark above. Brobots Space Factory merch, olive, unisex S to 2XL. Printed to order on a Unisex Hammer Maxweight Hooded Sweatshirt.",
+      "images": [
+        "img/brobots/bro-fx-maxweight-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "hoodies",
+        "robot-culture"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BRO-MAXHOOD-OLIVE-S",
+          "title": "Olive / S",
+          "price_cents": 5499,
+          "active": false,
+          "printify_product_id": "6b1f222742f89e3e56021040",
+          "printify_variant_id": 252188
+        },
+        {
+          "sku": "BRO-MAXHOOD-OLIVE-M",
+          "title": "Olive / M",
+          "price_cents": 5499,
+          "active": false,
+          "printify_product_id": "6b1f222742f89e3e56021040",
+          "printify_variant_id": 252189
+        },
+        {
+          "sku": "BRO-MAXHOOD-OLIVE-L",
+          "title": "Olive / L",
+          "price_cents": 5499,
+          "active": false,
+          "printify_product_id": "6b1f222742f89e3e56021040",
+          "printify_variant_id": 252190
+        },
+        {
+          "sku": "BRO-MAXHOOD-OLIVE-XL",
+          "title": "Olive / XL",
+          "price_cents": 5499,
+          "active": false,
+          "printify_product_id": "6b1f222742f89e3e56021040",
+          "printify_variant_id": 252191
+        },
+        {
+          "sku": "BRO-MAXHOOD-OLIVE-2XL",
+          "title": "Olive / 2XL",
+          "price_cents": 5499,
+          "active": false,
+          "printify_product_id": "6b1f222742f89e3e56021040",
+          "printify_variant_id": 252192
+        }
+      ],
+      "coming_soon": true,
+      "canon_sources": [
+        "ShockBot from the Brobots roster (store/characters, brobots.space), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-maxweight.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f222742f89e3e56021040",
+        "blueprint_id": 2184,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Unisex Hammer Maxweight Hooded Sweatshirt",
+        "base_cost_max_cents": 4336,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 300,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
+    },
+    {
+      "id": "brobots-oversized-hoodie",
+      "title": "Brobots Tank Oversized Hoodie",
+      "brand": "Brobots",
+      "type": "Hoodie",
+      "collection": "Factory Issue 01: Hoodies",
+      "description": "Brobots Tank Oversized Hoodie. Tank, full height on the chest under a SPACE FACTORY wordmark. Brobots Space Factory merch, graphite black, unisex S to 2XL. Printed to order on a Next Level 9307 Heavyweight oversize Hoodie.",
+      "images": [
+        "img/brobots/bro-fx-oversized-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "hoodies",
+        "robot-culture"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BRO-OVRHOOD-GRAPHITEBLAC-S",
+          "title": "Graphite Black / S",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f222b9450a9b2f40ed546",
+          "printify_variant_id": 397526
+        },
+        {
+          "sku": "BRO-OVRHOOD-GRAPHITEBLAC-M",
+          "title": "Graphite Black / M",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f222b9450a9b2f40ed546",
+          "printify_variant_id": 397506
+        },
+        {
+          "sku": "BRO-OVRHOOD-GRAPHITEBLAC-L",
+          "title": "Graphite Black / L",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f222b9450a9b2f40ed546",
+          "printify_variant_id": 397501
+        },
+        {
+          "sku": "BRO-OVRHOOD-GRAPHITEBLAC-XL",
+          "title": "Graphite Black / XL",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f222b9450a9b2f40ed546",
+          "printify_variant_id": 397531
+        },
+        {
+          "sku": "BRO-OVRHOOD-GRAPHITEBLAC-2XL",
+          "title": "Graphite Black / 2XL",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f222b9450a9b2f40ed546",
+          "printify_variant_id": 397513
+        }
+      ],
+      "coming_soon": true,
+      "canon_sources": [
+        "Tank (store/characters/README.md, fighter-v4.html), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"SPACE FACTORY\" / \"BROBOTS.SPACE\" type lockup"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-oversized.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f222b9450a9b2f40ed546",
+        "blueprint_id": 2223,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Next Level 9307 Heavyweight oversize Hoodie",
+        "base_cost_max_cents": 4525,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 302,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
+    },
+    {
+      "id": "brobots-garment-dyed-hoodie",
+      "title": "Brobots Drone Pilot Garment-Dyed Hoodie",
+      "brand": "Brobots",
+      "type": "Hoodie",
+      "collection": "Factory Issue 01: Hoodies",
+      "description": "Brobots Drone Pilot Garment-Dyed Hoodie. The Mystery Drone Pilot, full height on the chest under a BROBOTS wordmark. Brobots Space Factory merch, pepper, unisex S to 2XL. Printed to order on a Unisex Garment-Dyed Hoodie.",
+      "images": [
+        "img/brobots/bro-fx-gdhood-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "hoodies",
+        "robot-culture"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BRO-GDHOOD-PEPPER-S",
+          "title": "Pepper / S",
+          "price_cents": 6799,
+          "active": false,
+          "printify_product_id": "6b1f222ff4472c6736024663",
+          "printify_variant_id": 98497
+        },
+        {
+          "sku": "BRO-GDHOOD-PEPPER-M",
+          "title": "Pepper / M",
+          "price_cents": 6799,
+          "active": false,
+          "printify_product_id": "6b1f222ff4472c6736024663",
+          "printify_variant_id": 98498
+        },
+        {
+          "sku": "BRO-GDHOOD-PEPPER-L",
+          "title": "Pepper / L",
+          "price_cents": 6799,
+          "active": false,
+          "printify_product_id": "6b1f222ff4472c6736024663",
+          "printify_variant_id": 98499
+        },
+        {
+          "sku": "BRO-GDHOOD-PEPPER-XL",
+          "title": "Pepper / XL",
+          "price_cents": 6799,
+          "active": false,
+          "printify_product_id": "6b1f222ff4472c6736024663",
+          "printify_variant_id": 98500
+        },
+        {
+          "sku": "BRO-GDHOOD-PEPPER-2XL",
+          "title": "Pepper / 2XL",
+          "price_cents": 6799,
+          "active": false,
+          "printify_product_id": "6b1f222ff4472c6736024663",
+          "printify_variant_id": 98501
+        }
+      ],
+      "coming_soon": true,
+      "canon_sources": [
+        "Mystery Drone Pilot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-gdhood.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f222ff4472c6736024663",
+        "blueprint_id": 1298,
+        "print_provider_id": 39,
+        "provider": "SwiftPOD",
+        "blank": "Unisex Garment-Dyed Hoodie",
+        "base_cost_max_cents": 5366,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 799,
+        "additional_cents": 209,
+        "source": "SwiftPOD US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 476,
+        "note": "Print file built at the Printify placeholder size; character never upscaled. Provider is not Printify Choice (Choice has no DTG print area for this blank)."
+      }
+    },
+    {
+      "id": "brobots-pigment-dyed-hoodie",
+      "title": "Brobots The Crew Pigment-Dyed Hoodie",
+      "brand": "Brobots",
+      "type": "Hoodie",
+      "collection": "Factory Issue 01: Hoodies",
+      "description": "Brobots The Crew Pigment-Dyed Hoodie. ShockBot, Tank and the Mystery Drone Pilot lined up under THE CREW. Brobots Space Factory merch, pigment black, unisex S to 2XL. Printed to order on a Unisex Pigment-Dyed Hoodie.",
+      "images": [
+        "img/brobots/bro-fx-pdhood-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "hoodies",
+        "robot-culture"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BRO-CREWHOOD-PIGMENTBLACK-S",
+          "title": "Pigment Black / S",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f2236f4472c673602466c",
+          "printify_variant_id": 119265
+        },
+        {
+          "sku": "BRO-CREWHOOD-PIGMENTBLACK-M",
+          "title": "Pigment Black / M",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f2236f4472c673602466c",
+          "printify_variant_id": 119271
+        },
+        {
+          "sku": "BRO-CREWHOOD-PIGMENTBLACK-L",
+          "title": "Pigment Black / L",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f2236f4472c673602466c",
+          "printify_variant_id": 119277
+        },
+        {
+          "sku": "BRO-CREWHOOD-PIGMENTBLACK-XL",
+          "title": "Pigment Black / XL",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f2236f4472c673602466c",
+          "printify_variant_id": 119283
+        },
+        {
+          "sku": "BRO-CREWHOOD-PIGMENTBLACK-2XL",
+          "title": "Pigment Black / 2XL",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f2236f4472c673602466c",
+          "printify_variant_id": 119289
+        }
+      ],
+      "coming_soon": true,
+      "canon_sources": [
+        "ShockBot, Tank and Mystery Drone Pilot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"THE CREW\" / \"BROBOTS SPACE FACTORY\" type lockup"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-pdhood.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f2236f4472c673602466c",
+        "blueprint_id": 1908,
+        "print_provider_id": 39,
+        "provider": "SwiftPOD",
+        "blank": "Unisex Pigment-Dyed Hoodie",
+        "base_cost_max_cents": 4232,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 799,
+        "additional_cents": 209,
+        "source": "SwiftPOD US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 571,
+        "note": "Print file built at the Printify placeholder size; character never upscaled. Provider is not Printify Choice (Choice has no DTG print area for this blank)."
+      }
+    },
+    {
+      "id": "brobots-washed-crew",
+      "title": "Brobots ShockBot Washed Crewneck",
+      "brand": "Brobots",
+      "type": "Sweats",
+      "collection": "Factory Issue 01: Sets",
+      "description": "Brobots ShockBot Washed Crewneck. ShockBot full height on the chest under a BROBOTS wordmark. Brobots Space Factory merch, pepper, unisex S to 2XL. Printed to order on a Unisex Garment-Dyed Sweatshirt.",
+      "images": [
+        "img/brobots/bro-fx-washcrew-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "sets",
+        "robot-culture"
+      ],
+      "pairs": [
+        "brobots-washed-sweatpant"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BRO-WSHCREW-PEPPER-S",
+          "title": "Pepper / S",
+          "price_cents": 4599,
+          "active": false,
+          "printify_product_id": "6b1f223be6647f0b110364c3",
+          "printify_variant_id": 96894
+        },
+        {
+          "sku": "BRO-WSHCREW-PEPPER-M",
+          "title": "Pepper / M",
+          "price_cents": 4599,
+          "active": false,
+          "printify_product_id": "6b1f223be6647f0b110364c3",
+          "printify_variant_id": 96895
+        },
+        {
+          "sku": "BRO-WSHCREW-PEPPER-L",
+          "title": "Pepper / L",
+          "price_cents": 4599,
+          "active": false,
+          "printify_product_id": "6b1f223be6647f0b110364c3",
+          "printify_variant_id": 96896
+        },
+        {
+          "sku": "BRO-WSHCREW-PEPPER-XL",
+          "title": "Pepper / XL",
+          "price_cents": 4599,
+          "active": false,
+          "printify_product_id": "6b1f223be6647f0b110364c3",
+          "printify_variant_id": 96897
+        },
+        {
+          "sku": "BRO-WSHCREW-PEPPER-2XL",
+          "title": "Pepper / 2XL",
+          "price_cents": 4599,
+          "active": false,
+          "printify_product_id": "6b1f223be6647f0b110364c3",
+          "printify_variant_id": 96898
+        }
+      ],
+      "coming_soon": true,
+      "canon_sources": [
+        "ShockBot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-washcrew.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f223be6647f0b110364c3",
+        "blueprint_id": 1296,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Unisex Garment-Dyed Sweatshirt",
+        "base_cost_max_cents": 3622,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 300,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
+    },
+    {
+      "id": "brobots-washed-sweatpant",
+      "title": "Brobots ShockBot Washed Sweatpants",
+      "brand": "Brobots",
+      "type": "Sweats",
+      "collection": "Factory Issue 01: Sets",
+      "description": "Brobots ShockBot Washed Sweatpants. A small ShockBot on the left leg. Brobots Space Factory merch, pepper, unisex S to 2XL. Printed to order on a Unisex Garment-Dyed Fleece Sweatpants.",
+      "images": [
+        "img/brobots/bro-fx-washpant-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "sets",
+        "robot-culture"
+      ],
+      "pairs": [
+        "brobots-washed-crew"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BRO-WSHPANT-PEPPER-S",
+          "title": "Pepper / S",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f2243f4472c673602468c",
+          "printify_variant_id": 111472
+        },
+        {
+          "sku": "BRO-WSHPANT-PEPPER-M",
+          "title": "Pepper / M",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f2243f4472c673602468c",
+          "printify_variant_id": 111476
+        },
+        {
+          "sku": "BRO-WSHPANT-PEPPER-L",
+          "title": "Pepper / L",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f2243f4472c673602468c",
+          "printify_variant_id": 111480
+        },
+        {
+          "sku": "BRO-WSHPANT-PEPPER-XL",
+          "title": "Pepper / XL",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f2243f4472c673602468c",
+          "printify_variant_id": 111484
+        },
+        {
+          "sku": "BRO-WSHPANT-PEPPER-2XL",
+          "title": "Pepper / 2XL",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f2243f4472c673602468c",
+          "printify_variant_id": 111488
+        }
+      ],
+      "coming_soon": true,
+      "canon_sources": [
+        "ShockBot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-washpant.png",
+        "placement": "left leg"
+      },
+      "printify": {
+        "product_id": "6b1f2243f4472c673602468c",
+        "blueprint_id": 1588,
+        "print_provider_id": 217,
+        "provider": "Fulfill Engine",
+        "blank": "Unisex Garment-Dyed Fleece Sweatpants",
+        "base_cost_max_cents": 4484,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 799,
+        "additional_cents": 209,
+        "source": "Fulfill Engine US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 349,
+        "note": "Print file built at the Printify placeholder size; character never upscaled. Provider is not Printify Choice (Choice has no DTG print area for this blank)."
+      }
+    },
+    {
+      "id": "brobots-pigment-crew",
+      "title": "Brobots Tank Pigment-Dyed Crewneck",
+      "brand": "Brobots",
+      "type": "Sweats",
+      "collection": "Factory Issue 01: Sets",
+      "description": "Brobots Tank Pigment-Dyed Crewneck. Tank full height on the chest under a SPACE FACTORY wordmark. Brobots Space Factory merch, black, unisex S to 2XL. Printed to order on a Midweight Pigment-dyed Crewneck Sweatshirt.",
+      "images": [
+        "img/brobots/bro-fx-pigcrew-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "sets",
+        "robot-culture"
+      ],
+      "pairs": [
+        "brobots-pigment-sweatpant"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BRO-PIGCREW-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 6499,
+          "active": false,
+          "printify_product_id": "6b1f2240df3b11e1e90aaf0e",
+          "printify_variant_id": 246942
+        },
+        {
+          "sku": "BRO-PIGCREW-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 6499,
+          "active": false,
+          "printify_product_id": "6b1f2240df3b11e1e90aaf0e",
+          "printify_variant_id": 246943
+        },
+        {
+          "sku": "BRO-PIGCREW-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 6499,
+          "active": false,
+          "printify_product_id": "6b1f2240df3b11e1e90aaf0e",
+          "printify_variant_id": 246944
+        },
+        {
+          "sku": "BRO-PIGCREW-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 6499,
+          "active": false,
+          "printify_product_id": "6b1f2240df3b11e1e90aaf0e",
+          "printify_variant_id": 246945
+        },
+        {
+          "sku": "BRO-PIGCREW-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 6499,
+          "active": false,
+          "printify_product_id": "6b1f2240df3b11e1e90aaf0e",
+          "printify_variant_id": 246946
+        }
+      ],
+      "coming_soon": true,
+      "canon_sources": [
+        "Tank (store/characters/README.md, fighter-v4.html), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"SPACE FACTORY\" type lockup"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-pigcrew.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f2240df3b11e1e90aaf0e",
+        "blueprint_id": 2405,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Midweight Pigment-dyed Crewneck Sweatshirt",
+        "base_cost_max_cents": 5176,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 302,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
+    },
+    {
+      "id": "brobots-pigment-sweatpant",
+      "title": "Brobots Tank Pigment-Dyed Sweatpants",
+      "brand": "Brobots",
+      "type": "Sweats",
+      "collection": "Factory Issue 01: Sets",
+      "description": "Brobots Tank Pigment-Dyed Sweatpants. A small Tank on the left leg. Brobots Space Factory merch, pigment black, unisex S to 2XL. Printed to order on a Unisex Pigment-Dyed Fleece Sweatpants.",
+      "images": [
+        "img/brobots/bro-fx-pigpant-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "sets",
+        "robot-culture"
+      ],
+      "pairs": [
+        "brobots-pigment-crew"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BRO-PIGPANT-PIGMENTBLACK-S",
+          "title": "Pigment Black / S",
+          "price_cents": 5899,
+          "active": false,
+          "printify_product_id": "6b1f2247e59debddcc05334b",
+          "printify_variant_id": 304374
+        },
+        {
+          "sku": "BRO-PIGPANT-PIGMENTBLACK-M",
+          "title": "Pigment Black / M",
+          "price_cents": 5899,
+          "active": false,
+          "printify_product_id": "6b1f2247e59debddcc05334b",
+          "printify_variant_id": 304386
+        },
+        {
+          "sku": "BRO-PIGPANT-PIGMENTBLACK-L",
+          "title": "Pigment Black / L",
+          "price_cents": 5899,
+          "active": false,
+          "printify_product_id": "6b1f2247e59debddcc05334b",
+          "printify_variant_id": 304393
+        },
+        {
+          "sku": "BRO-PIGPANT-PIGMENTBLACK-XL",
+          "title": "Pigment Black / XL",
+          "price_cents": 5899,
+          "active": false,
+          "printify_product_id": "6b1f2247e59debddcc05334b",
+          "printify_variant_id": 304391
+        },
+        {
+          "sku": "BRO-PIGPANT-PIGMENTBLACK-2XL",
+          "title": "Pigment Black / 2XL",
+          "price_cents": 5899,
+          "active": false,
+          "printify_product_id": "6b1f2247e59debddcc05334b",
+          "printify_variant_id": 304399
+        }
+      ],
+      "coming_soon": true,
+      "canon_sources": [
+        "Tank (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-pigpant.png",
+        "placement": "left leg"
+      },
+      "printify": {
+        "product_id": "6b1f2247e59debddcc05334b",
+        "blueprint_id": 7021,
+        "print_provider_id": 217,
+        "provider": "Fulfill Engine",
+        "blank": "Unisex Pigment-Dyed Fleece Sweatpants",
+        "base_cost_max_cents": 4663,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 799,
+        "additional_cents": 209,
+        "source": "Fulfill Engine US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 338,
+        "note": "Print file built at the Printify placeholder size; character never upscaled. Provider is not Printify Choice (Choice has no DTG print area for this blank)."
+      }
+    },
+    {
+      "id": "brobots-quarter-zip",
+      "title": "Brobots Drone Pilot Quarter-Zip",
+      "brand": "Brobots",
+      "type": "Sweats",
+      "collection": "Factory Issue 01: Sets",
+      "description": "Brobots Drone Pilot Quarter-Zip. The Mystery Drone Pilot, head and shoulders, on the left chest. Brobots Space Factory merch, pepper, unisex S to 2XL. Printed to order on a Unisex Adult Quarter-Zip Sweatshirt.",
+      "images": [
+        "img/brobots/bro-fx-qzip-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "sets",
+        "robot-culture"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BRO-QZIP-PEPPER-S",
+          "title": "Pepper / S",
+          "price_cents": 8099,
+          "active": false,
+          "printify_product_id": "6b1f224a1aa6d4566809a46e",
+          "printify_variant_id": 120528
+        },
+        {
+          "sku": "BRO-QZIP-PEPPER-M",
+          "title": "Pepper / M",
+          "price_cents": 8099,
+          "active": false,
+          "printify_product_id": "6b1f224a1aa6d4566809a46e",
+          "printify_variant_id": 120522
+        },
+        {
+          "sku": "BRO-QZIP-PEPPER-L",
+          "title": "Pepper / L",
+          "price_cents": 8099,
+          "active": false,
+          "printify_product_id": "6b1f224a1aa6d4566809a46e",
+          "printify_variant_id": 120516
+        },
+        {
+          "sku": "BRO-QZIP-PEPPER-XL",
+          "title": "Pepper / XL",
+          "price_cents": 8099,
+          "active": false,
+          "printify_product_id": "6b1f224a1aa6d4566809a46e",
+          "printify_variant_id": 120534
+        },
+        {
+          "sku": "BRO-QZIP-PEPPER-2XL",
+          "title": "Pepper / 2XL",
+          "price_cents": 8099,
+          "active": false,
+          "printify_product_id": "6b1f224a1aa6d4566809a46e",
+          "printify_variant_id": 120504
+        }
+      ],
+      "coming_soon": true,
+      "canon_sources": [
+        "Mystery Drone Pilot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-qzip.png",
+        "placement": "left chest"
+      },
+      "printify": {
+        "product_id": "6b1f224a1aa6d4566809a46e",
+        "blueprint_id": 1941,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Unisex Adult Quarter-Zip Sweatshirt",
+        "base_cost_max_cents": 6459,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 300,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
+    },
+    {
+      "id": "brobots-track-pant",
+      "title": "Brobots ShockBot Track Pants",
+      "brand": "Brobots",
+      "type": "Sweats",
+      "collection": "Factory Issue 01: Sets",
+      "description": "Brobots ShockBot Track Pants. A small ShockBot on the left leg. Brobots Space Factory merch, black, unisex S to 2XL. Printed to order on a Relax Track Pants.",
+      "images": [
+        "img/brobots/bro-fx-trackpant-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "sets",
+        "robot-culture"
+      ],
+      "pairs": [
+        "brobots-track-jacket"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BRO-TRKPANT-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 5599,
+          "active": false,
+          "printify_product_id": "6b1f224f3c9a0fc42a0b9d9e",
+          "printify_variant_id": 401195
+        },
+        {
+          "sku": "BRO-TRKPANT-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 5599,
+          "active": false,
+          "printify_product_id": "6b1f224f3c9a0fc42a0b9d9e",
+          "printify_variant_id": 401196
+        },
+        {
+          "sku": "BRO-TRKPANT-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 5599,
+          "active": false,
+          "printify_product_id": "6b1f224f3c9a0fc42a0b9d9e",
+          "printify_variant_id": 401197
+        },
+        {
+          "sku": "BRO-TRKPANT-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 5599,
+          "active": false,
+          "printify_product_id": "6b1f224f3c9a0fc42a0b9d9e",
+          "printify_variant_id": 401198
+        },
+        {
+          "sku": "BRO-TRKPANT-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 5599,
+          "active": false,
+          "printify_product_id": "6b1f224f3c9a0fc42a0b9d9e",
+          "printify_variant_id": 401199
+        }
+      ],
+      "coming_soon": true,
+      "canon_sources": [
+        "ShockBot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-trackpant.png",
+        "placement": "left leg"
+      },
+      "printify": {
+        "product_id": "6b1f224f3c9a0fc42a0b9d9e",
+        "blueprint_id": 10804,
+        "print_provider_id": 217,
+        "provider": "Fulfill Engine",
+        "blank": "Relax Track Pants",
+        "base_cost_max_cents": 4443,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 799,
+        "additional_cents": 209,
+        "source": "Fulfill Engine US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 300,
+        "note": "Print file built at the Printify placeholder size; character never upscaled. Provider is not Printify Choice (Choice has no DTG print area for this blank)."
+      }
+    },
+    {
+      "id": "brobots-league-baseball-jersey",
+      "title": "BroBots League Baseball Jersey",
+      "brand": "Brobots",
+      "type": "Jersey",
+      "collection": "Factory Issue 01: Jerseys",
+      "description": "Pinstripe. Built on the All-over-print baseball jersey, printed to order.",
+      "images": [
+        "img/brobots/league-baseball-jersey.svg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "jerseys"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BB-JRS-01-S",
+          "title": "S",
+          "price_cents": 4199,
+          "active": false
+        },
+        {
+          "sku": "BB-JRS-01-M",
+          "title": "M",
+          "price_cents": 4199,
+          "active": false
+        },
+        {
+          "sku": "BB-JRS-01-L",
+          "title": "L",
+          "price_cents": 4199,
+          "active": false
+        },
+        {
+          "sku": "BB-JRS-01-XL",
+          "title": "XL",
+          "price_cents": 4199,
+          "active": false
+        },
+        {
+          "sku": "BB-JRS-01-2XL",
+          "title": "2XL",
+          "price_cents": 4199,
+          "active": false
+        }
+      ],
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Sports-jersey cut with team-style marks risks reading as sports-league branding; art is a low-res SVG mockup (under 200 DPI) and no all-over art exists.",
+        "fix": "Needs Jessie to pick an original (non-sports) all-over design; then build an AOP draft."
+      }
+    },
+    {
+      "id": "brobots-court-jersey",
+      "title": "BroBots Court Jersey",
+      "brand": "Brobots",
+      "type": "Jersey",
+      "collection": "Factory Issue 01: Jerseys",
+      "description": "Tank front print. Built on the All-over-print basketball jersey, printed to order.",
+      "images": [
+        "img/brobots/court-jersey.svg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "jerseys"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BB-JRS-02-S",
+          "title": "S",
+          "price_cents": 3299,
+          "active": false
+        },
+        {
+          "sku": "BB-JRS-02-M",
+          "title": "M",
+          "price_cents": 3299,
+          "active": false
+        },
+        {
+          "sku": "BB-JRS-02-L",
+          "title": "L",
+          "price_cents": 3299,
+          "active": false
+        },
+        {
+          "sku": "BB-JRS-02-XL",
+          "title": "XL",
+          "price_cents": 3299,
+          "active": false
+        },
+        {
+          "sku": "BB-JRS-02-2XL",
+          "title": "2XL",
+          "price_cents": 3299,
+          "active": false
+        }
+      ],
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Same as the baseball jersey: sports-style jersey with no original all-over art; mockup art is under 200 DPI.",
+        "fix": "Needs an original all-over design from Jessie, then an AOP draft."
+      }
+    },
+    {
+      "id": "brobots-gridiron-jersey",
+      "title": "BroBots Gridiron Jersey",
+      "brand": "Brobots",
+      "type": "Jersey",
+      "collection": "Factory Issue 01: Jerseys",
+      "description": "Drone Pilot sleeve patches. Built on the All-over-print football jersey, printed to order.",
+      "images": [
+        "img/brobots/gridiron-jersey.svg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "jerseys"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BB-JRS-03-S",
+          "title": "S",
+          "price_cents": 3999,
+          "active": false
+        },
+        {
+          "sku": "BB-JRS-03-M",
+          "title": "M",
+          "price_cents": 3999,
+          "active": false
+        },
+        {
+          "sku": "BB-JRS-03-L",
+          "title": "L",
+          "price_cents": 3999,
+          "active": false
+        },
+        {
+          "sku": "BB-JRS-03-XL",
+          "title": "XL",
+          "price_cents": 3999,
+          "active": false
+        },
+        {
+          "sku": "BB-JRS-03-2XL",
+          "title": "2XL",
+          "price_cents": 3999,
+          "active": false
+        }
+      ],
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Same as the baseball jersey: gridiron-style jersey could read as a football team mark; mockup art is under 200 DPI.",
+        "fix": "Needs an original all-over design from Jessie, then an AOP draft."
+      }
+    },
+    {
+      "id": "brobots-factory-trucker",
+      "title": "BroBots Factory Trucker",
+      "brand": "Brobots",
+      "type": "Hat",
+      "collection": "Factory Issue 01: Hats",
+      "description": "ShockBot patch. Built on the Richardson 112, printed to order.",
+      "images": [
+        "img/brobots/factory-trucker.svg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "hats"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BB-HAT-01-ONESIZE",
+          "title": "One size",
+          "price_cents": 1899,
+          "active": false
+        }
+      ],
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Headwear is on hold (caps, tumbler and shoes) and needs embroidery-ready art; mockup art is under 200 DPI.",
+        "fix": "Revisit when Jessie lifts the hold; build an embroidery-ready file and a Printify draft."
+      }
+    },
+    {
+      "id": "brobots-fitted-cap",
+      "title": "BroBots Fitted Cap",
+      "brand": "Brobots",
+      "type": "Hat",
+      "collection": "Factory Issue 01: Hats",
+      "description": "Tank patch. Built on the Flexfit 6277 embroidered, printed to order.",
+      "images": [
+        "img/brobots/fitted-cap.svg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "hats"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BB-HAT-02-SM",
+          "title": "S/M",
+          "price_cents": 2299,
+          "active": false
+        },
+        {
+          "sku": "BB-HAT-02-LXL",
+          "title": "L/XL",
+          "price_cents": 2299,
+          "active": false
+        }
+      ],
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Headwear is on hold (caps, tumbler and shoes).",
+        "fix": "Revisit when Jessie lifts the hold."
+      }
+    },
+    {
+      "id": "brobots-corduroy-cap",
+      "title": "BroBots Corduroy Cap",
+      "brand": "Brobots",
+      "type": "Hat",
+      "collection": "Factory Issue 01: Hats",
+      "description": "Drone Pilot patch. Built on the Big Accessories BA703 corduroy, printed to order.",
+      "images": [
+        "img/brobots/corduroy-cap.svg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "hats"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BB-HAT-03-ONESIZE",
+          "title": "One size",
+          "price_cents": 2299,
+          "active": false
+        }
+      ],
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Headwear is on hold (caps, tumbler and shoes).",
+        "fix": "Revisit when Jessie lifts the hold."
+      }
+    },
+    {
+      "id": "brobots-cuffed-beanie",
+      "title": "BroBots Cuffed Beanie",
+      "brand": "Brobots",
+      "type": "Hat",
+      "collection": "Factory Issue 01: Hats",
+      "description": "ShockBot cuff label. Built on the Yupoong 1501KC embroidered, printed to order.",
+      "images": [
+        "img/brobots/cuffed-beanie.svg"
+      ],
+      "tags": [
+        "merch",
+        "factory-issue-01",
+        "hats"
+      ],
+      "fulfiller": "printify",
+      "variants": [
+        {
+          "sku": "BB-HAT-04-ONESIZE",
+          "title": "One size",
+          "price_cents": 1899,
+          "active": false
+        }
+      ],
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Headwear is on hold; embroidery-ready art does not exist and mockup art is under 200 DPI.",
+        "fix": "Revisit when Jessie lifts the hold."
+      }
+    }
+  ]
+}
