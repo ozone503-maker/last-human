@@ -20,6 +20,14 @@
     {
       "source": "/unsubscribe",
       "destination": "/api/subscribe?action=unsubscribe"
+    },
+    {
+      "source": "/news/:topic",
+      "destination": "/news/topic.html"
+    },
+    {
+      "source": "/news/:topic/",
+      "destination": "/news/topic.html"
     }
   ],
   "headers": [

@@ -70,3 +70,57 @@ test('news: the page escapes headlines and opens stories on the publisher site',
   assert.match(js, /rel="noopener noreferrer nofollow"/);
   assert.match(js, /safe = u => \/\^https\?:/);
 });
+
+test('news: every topic has a title and words, and act-now reads the legislation news', async () => {
+  const { findTopic, topicList, feedUrls } = await import('../lib/news.js');
+  const cfg = newsConfig();
+  const slugs = topicList(cfg).map(t => t.slug);
+  for (const s of ['deep-fakes', 'scams', 'job-loss', 'kids', 'privacy', 'surveillance', 'art-theft', 'fake-news', 'big-tech', 'data-centers', 'energy-water', 'legislation', 'act-now']) assert.ok(slugs.includes(s), s);
+  for (const s of slugs) {
+    const t = findTopic(cfg, s);
+    assert.match(t.slug, /^[a-z0-9-]+$/);
+    assert.ok(t.title && t.words.length, s);
+  }
+  const act = findTopic(cfg, 'act-now');
+  assert.equal(act.action, true);
+  assert.deepEqual(act.words, findTopic(cfg, 'legislation').words);
+  assert.equal(findTopic(cfg, 'nope'), null);
+  assert.equal(new Set(feedUrls(cfg)).size, feedUrls(cfg).length);
+});
+
+test('news: topic pages sort stories by their own words', async () => {
+  const { storiesFor } = await import('../lib/news.js');
+  const cfg = newsConfig();
+  const mk = (title, h) => ({ title, url: 'https://x.example/' + h, source: 'X', date: new Date(NOW - h * 3600000).toISOString(), image: '' });
+  const lists = [[
+    mk('Senate passes bill to rein in AI chatbots', 1),
+    mk('AI voice clone scam drains retiree savings', 2),
+    mk('Data center campus fight: residents vs AI giant over rezoning', 3),
+    mk('AI chatbots blamed as teens turn to companions', 4),
+  ]];
+  const titles = slug => storiesFor({ cfg, lists }, slug, NOW).map(s => s.title);
+  assert.deepEqual(titles('legislation'), ['Senate passes bill to rein in AI chatbots']);
+  assert.deepEqual(titles('act-now'), ['Senate passes bill to rein in AI chatbots']);
+  assert.deepEqual(titles('scams'), ['AI voice clone scam drains retiree savings']);
+  assert.deepEqual(titles('data-centers'), ['Data center campus fight: residents vs AI giant over rezoning']);
+  assert.deepEqual(titles('kids'), ['AI chatbots blamed as teens turn to companions']);
+  assert.equal(storiesFor({ cfg, lists }, 'nope', NOW), null);
+});
+
+test('news: the api lists topics without fetching feeds and 404s unknown topics', async () => {
+  const { GET } = await import('../api/news.js');
+  const r = await GET(new Request('http://x/api/news?topics=1'));
+  const d = await r.json();
+  assert.ok(d.topics.find(t => t.slug === 'act-now' && t.title === 'ACT NOW'));
+  const bad = await GET(new Request('http://x/api/news?topic=nope'));
+  assert.equal(bad.status, 404);
+});
+
+test('news: act now points to the official usa.gov lookup and nothing made up', async () => {
+  const { readFileSync } = await import('node:fs');
+  const html = readFileSync(new URL('../public/news/topic.html', import.meta.url), 'utf8');
+  assert.match(html, /href="https:\/\/www\.usa\.gov\/elected-officials"/);
+  assert.doesNotMatch(html, /\d+%|\bmillion\b|\bbillion\b/i);
+  const v = JSON.parse(readFileSync(new URL('../vercel.json', import.meta.url), 'utf8'));
+  assert.ok(v.rewrites.find(r => r.source === '/news/:topic' && r.destination === '/news/topic.html'));
+});

@@ -15,7 +15,9 @@ Plain HTML and CSS on Vercel, Stripe Checkout, Printify print on demand. Built f
 
 The home page and /news/ show real headlines about AI going wrong, pulled from public news feeds about every half hour. Only the headline, the source, the date and the publisher's own picture are shown, and each one links to the original story. Nothing is written or rewritten by us.
 
-Change what it pulls in `store/news.json`: `google_news_searches` (search phrases), `feeds` (any RSS or Atom feed), `ai_words` and `fear_words` (a headline needs one of each to show), and `block_words` (headlines to skip).
+Topic pages live at /news/<topic>, like /news/job-loss, with a big topic nav across the top of every page: DEEP FAKES, SCAMS, JOB LOSS, KIDS AND AI, PRIVACY, SURVEILLANCE, ART THEFT, FAKE NEWS, BIG TECH, DATA CENTERS, ENERGY AND WATER, LEGISLATION and ACT NOW. Each topic has its own search phrases and words under `topics` in `store/news.json`. Add a topic there and it shows up in the nav. ACT NOW shows the legislation headlines under a box that links to the official USA.gov elected officials lookup.
+
+Change what the main wall pulls in `store/news.json`: `google_news_searches` (search phrases), `feeds` (any RSS or Atom feed), `ai_words` and `fear_words` (a headline needs one of each to show), and `block_words` (headlines to skip).
 
 ## Products
 

@@ -9,6 +9,7 @@ createServer(async (req, res) => {
   let path = url.pathname.replace(/^\/store(?=\/|$)/, '') || '/';
   const prod = path.match(/^\/product\/([^/]+)\/?$/);
   if (prod) { path = '/api/product'; url.searchParams.set('id', prod[1]); }
+  if (/^\/news\/[a-z0-9-]+\/?$/.test(path)) path = '/news/topic.html';
   if (path.startsWith('/api/')) {
     try {
       const mod = await import(`../api/${path.slice(5)}.js`);
