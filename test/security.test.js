@@ -72,5 +72,8 @@ test('cart.js and the storefront never read ?brand= and escape catalog text befo
   assert.match(cart, /esc\(hit \?/);
   const idx = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8');
   assert.doesNotMatch(idx, /get\('brand'\)/);
-  assert.match(idx, /esc\(p\.title\)/);
+  assert.match(idx, /gearTable\(/);
+  const news = readFileSync(new URL('../public/news.js', import.meta.url), 'utf8');
+  assert.match(news, /esc\(p\.title\)/);
+  assert.match(news, /esc\(p\.id\)/);
 });

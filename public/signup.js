@@ -1,4 +1,4 @@
-// "Get on the list." email signup, added at the bottom of the shop page. Posts to /api/subscribe.
+// Email list signup, added at the bottom of the shop page. Posts to /api/subscribe.
 (function () {
   var main = document.getElementById('shop');
   if (!main || document.querySelector('.signup')) return;
@@ -6,7 +6,7 @@
   form.className = 'signup';
   form.noValidate = true;
   form.innerHTML =
-    '<p><b>GET ON THE LIST.</b> New drops for humans. No bots, no spam.</p>' +
+    '<p><b>Email list</b></p>' +
     '<label class="sr" for="signup-email">Email</label>' +
     '<input id="signup-email" type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required maxlength="254"> ' +
     '<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +

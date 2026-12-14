@@ -1,6 +1,6 @@
 {
   "name": "LASTHUMAN",
-  "tagline": "Gear for humans who hate robots.",
+  "tagline": "Hoodies, sweatsuits, jackets, hats and jerseys.",
   "currency": "usd",
   "allowed_origins": [
     "https://lasthuman.shop",
@@ -37,14 +37,7 @@
     }
   },
   "page": {
-    "headline": "NO ROBOTS. NO AI. NO APOLOGIES.",
-    "intro": "Hoodies, sweats, jackets, hats and jerseys for the last humans standing. Drawn, cut and glued by people. Robots can shop somewhere else.",
-    "manifesto": [
-      "We don't care what the robots think.",
-      "We don't care what the tech bros think.",
-      "We'll take your money though. You're human, right?"
-    ],
-    "notice": "Opening soon. Nothing here is for sale yet.",
-    "footer": "LASTHUMAN. Made by humans in Hawaii. Printed to order in the USA."
+    "notice": "Opening soon. Nothing is for sale yet.",
+    "words": []
   }
 }

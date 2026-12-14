@@ -5,21 +5,22 @@
 <link rel="stylesheet" href="/store.css">
 </head>
 <body>
-<div class="strip">Humans only. Robots keep out.</div>
 <header class="head">
   <a class="logo" href="/"><img src="/art/logo.png" alt="LASTHUMAN"></a>
-  <nav><a href="/news/">News</a><a href="/#shop">Shop</a><a href="/cart/">Cart</a></nav>
+  <nav>[ <a href="/">Home</a> | <a href="/news/">News</a> | <a href="/#shop">Shop</a> | <a href="/cart/">Cart</a> ]</nav>
 </header>
-<nav id="topics" class="topics" aria-label="News topics"></nav>
+<hr>
 <main class="confirm">
   <h1 id="confirm-title">Thank you.</h1>
   <p id="confirm-copy">Checking your payment...</p>
   <p id="session" class="fine"></p>
   <ul id="items" hidden></ul>
   <p id="total" hidden></p>
-  <a class="btn" href="/">Back to the shop</a>
+  <p><a href="/">Back to the shop</a></p>
 </main>
-<footer class="foot"><p>LASTHUMAN. Gear for humans who hate robots.</p></footer>
+<hr>
+<nav id="topics" class="topics" aria-label="News topics"></nav>
+<footer class="foot"><p>&copy; LASTHUMAN</p></footer>
 <script>
 const params = new URLSearchParams(location.search);
 localStorage.removeItem('store-cart-default');
@@ -32,7 +33,7 @@ const MSG = {
   failed: ['Payment did not go through.', 'Your order was not placed. Go back to the shop and try again.'],
   expired: ['Checkout expired.', 'Your order was not placed. Go back to the shop and try again.'],
   refunded: ['Order refunded.', 'This order has been refunded to your card.'],
-  none: ['Thank you.', 'Thanks for stopping by, human.'],
+  none: ['Thank you.', 'Thanks for stopping by.'],
   fallback: ['Payment received.', 'Thank you. Your confirmation email is on its way.'],
 };
 function show(k) { const m = MSG[k] || MSG.fallback; title.textContent = m[0]; copy.textContent = m[1]; }

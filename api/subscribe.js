@@ -53,7 +53,7 @@ async function subscribe(request, deps) {
 }
 
 const page = (title, body, status = 200) => new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>${esc(title)}</title>
-<style>body{font-family:"Courier New",Courier,monospace;max-width:520px;margin:60px auto;padding:0 18px;color:#000;background:#fff}h1{font-weight:400}button{font:14px Arial,sans-serif;margin:8px 8px 0 0;padding:11px 18px;border-radius:0;border:2px solid #000;background:#000;color:#fff;cursor:pointer}button.alt{background:transparent;color:#000}p{line-height:1.6}a{color:#d00000}</style></head><body>${body}<p><a href="https://www.fruitypuppy.com/">Back to Fruity Puppy</a></p></body></html>`, { status, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow', 'Referrer-Policy': 'no-referrer' } });
+<style>body{font-family:"Times New Roman",Times,serif;max-width:520px;margin:40px auto;padding:0 14px;color:#000;background:#c0c0c0}button{font:15px Arial,sans-serif;margin:8px 8px 0 0;padding:3px 10px;background:#e0e0e0;border:2px outset #fff;cursor:pointer}a{color:#0000ee}</style></head><body>${body}<p><a href="/">Back to LASTHUMAN</a></p></body></html>`, { status, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow', 'Referrer-Policy': 'no-referrer' } });
 
 async function unsubscribe(request, deps, method) {
   const url = new URL(request.url);

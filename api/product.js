@@ -39,11 +39,11 @@ export async function GET(request) {
 
   const pairs = (product.pairs || []).map(pid => catalog.products.find(p => p.id === pid)).filter(Boolean).slice(0, 3);
   const pairsHtml = pairs.length
-    ? `<h2>Goes with it</h2><div class="grid">${pairs.map(p => {
+    ? `<h2>Goes with it</h2><table class="shelf"><tr>${pairs.map(p => {
         const v = (p.variants || []).find(x => x.active !== false) || (p.variants || [])[0] || {};
         const pic = (p.images || [])[0] ? `<img src="${esc(img(p.images[0]))}" alt="${esc(p.title)}" loading="lazy">` : '<span class="slot">Picture coming</span>';
-        return `<div class="item"><a class="pic" href="/product/${esc(p.id)}">${pic}</a><h3><a href="/product/${esc(p.id)}">${esc(p.title)}</a></h3><p class="price">${v.price_cents ? money(v.price_cents) : ''}</p></div>`;
-      }).join('')}</div>`
+        return `<td><a href="/product/${esc(p.id)}">${pic}</a><a href="/product/${esc(p.id)}">${esc(p.title)}</a><br><span class="price">${v.price_cents ? money(v.price_cents) : ''}</span></td>`;
+      }).join('')}</tr></table>`
     : '';
 
   const name = config.name || 'Shop';
@@ -58,12 +58,11 @@ ${ogImage}
 <link rel="stylesheet" href="/store.css">
 </head>
 <body>
-<div class="strip">Humans only. Robots keep out.</div>
 <header class="head">
   <a class="logo" href="/"><img src="/art/logo.png" alt="${esc(name)}"></a>
-  <nav><a href="/news/">News</a><a href="/#shop">Shop</a><a href="/cart/">Cart</a></nav>
+  <nav>[ <a href="/">Home</a> | <a href="/news/">News</a> | <a href="/#shop">Shop</a> | <a href="/cart/">Cart</a> ]</nav>
 </header>
-<nav id="topics" class="topics" aria-label="News topics"></nav>
+<hr>
 <main class="product">
   <div class="pics">${pics}</div>
   <div class="info">
@@ -77,7 +76,9 @@ ${ogImage}
   </div>
 </main>
 ${pairsHtml}
-<footer class="foot"><p><a href="/">Back to the shop</a></p><p>${esc(config.tagline || '')}</p></footer>
+<hr>
+<nav id="topics" class="topics" aria-label="News topics"></nav>
+<footer class="foot"><p><a href="/">Back to the shop</a></p><p>&copy; ${esc(name)}</p></footer>
 <script>
 const sel = document.getElementById('sku');
 const btn = document.querySelector('.add');

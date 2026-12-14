@@ -2,65 +2,62 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LASTHUMAN</title>
-<meta name="description" content="Gear for humans who hate robots.">
+<meta name="description" content="LASTHUMAN. Hoodies, sweatsuits, jackets, hats and jerseys.">
 <meta property="og:title" content="LASTHUMAN">
-<meta property="og:description" content="Gear for humans who hate robots.">
+<meta property="og:description" content="Hoodies, sweatsuits, jackets, hats and jerseys.">
 <meta property="og:image" content="/art/logo.png">
 <link rel="stylesheet" href="/store.css">
 </head>
 <body>
-<a class="skip" href="#shop">Skip to the gear</a>
-<div class="strip">Humans only. Robots keep out.</div>
+<a class="skip" href="#shop">Skip to the shop</a>
 <header class="head">
   <a class="logo" href="/"><img src="/art/logo.png" alt="LASTHUMAN"></a>
-  <nav><a href="/news/">News</a><a href="/#shop">Shop</a><a href="/cart/">Cart</a></nav>
+  <nav>[ <a href="/">Home</a> | <a href="/news/">News</a> | <a href="/#shop">Shop</a> | <a href="/cart/">Cart</a> ]</nav>
 </header>
-<nav id="topics" class="topics" aria-label="News topics"></nav>
-<main id="shop"><p>Loading...</p></main>
-<footer class="foot"><p id="tagline"></p><p id="footer-line"></p></footer>
+<hr>
+<main>
+  <div id="intro"><h1>LASTHUMAN</h1></div>
+  <hr>
+  <h2 id="news-title">News</h2>
+  <div id="news" class="news"></div>
+  <hr>
+  <nav id="topics" class="topics" aria-label="News topics"></nav>
+  <hr>
+  <section id="shop"><h2>Shop</h2><div id="shelves"><p class="center">Loading...</p></div></section>
+  <div id="clipart" class="clipart"></div>
+</main>
+<hr>
+<footer class="foot"><p id="footer-line">&copy; LASTHUMAN</p></footer>
 <script src="/news.js"></script>
 <script>
-// Everything on this page comes from store/config.json ("page") and store/catalog.json.
+// Words on this page come from store/config.json ("page"). Products come from store/catalog.json.
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const money = c => '$' + (c / 100).toFixed(2).replace(/\.00$/, '');
 const imgSrc = u => /^https?:/.test(u) ? u : '/' + u.replace(/^\//, '');
-const buyable = p => !p.coming_soon && p.variants.some(v => v.available !== false);
 // Shelf order. A product's "category" in catalog.json picks its shelf; anything else lands under More gear.
 const SHELVES = ['Hoodies', 'Sweatsuits', 'Jackets', 'Jerseys', 'Hats'];
 
-function card(p) {
-  const v = p.variants.find(x => x.available !== false) || p.variants[0];
-  const pic = p.images.length
-    ? `<img src="${esc(imgSrc(p.images[0]))}" alt="${esc(p.title)}" loading="lazy">`
-    : '<span class="slot">Picture coming</span>';
-  const action = !buyable(p) ? '<span class="soon">Coming soon</span>'
-    : p.variants.filter(x => x.available !== false).length > 1 ? `<a class="btn buy" href="/product/${esc(p.id)}">Pick a size</a>`
-    : `<button class="buy" type="button" data-add-sku="${esc(v.sku)}">Add to cart</button>`;
-  return `<div class="item"><a class="pic" href="/product/${esc(p.id)}">${pic}</a>
-    <h3><a href="/product/${esc(p.id)}">${esc(p.title)}</a></h3>
-    <p>${esc(p.description)}</p><p class="price">${money(v.price_cents)}</p>${action}</div>`;
-}
+renderNews(document.getElementById('news'), { count: 12, more: true });
 
 fetch('/api/catalog').then(r => r.json()).then(data => {
-  const pg = (data.store && data.store.page) || {};
-  if (data.store && data.store.tagline) document.getElementById('tagline').textContent = data.store.tagline;
+  const store = data.store || {};
+  const pg = store.page || {};
+  const words = (pg.words || []).filter(Boolean);
+  document.getElementById('intro').innerHTML = `
+    <h1>${esc(pg.headline || store.name || 'LASTHUMAN')}</h1>
+    <p class="center"><span class="uc"><span>UNDER CONSTRUCTION</span></span></p>
+    ${pg.notice ? `<p class="notice">${esc(pg.notice)}</p>` : ''}
+    ${words.length ? `<div class="words">${words.map(l => `<p>${esc(l)}</p>`).join('')}</div>` : '<p class="yours">[Your words here]</p>'}
+    ${pg.banner ? `<img class="banner" src="${esc(imgSrc(pg.banner))}" alt="">` : ''}`;
+  if (pg.news_title) document.getElementById('news-title').textContent = pg.news_title;
   if (pg.footer) document.getElementById('footer-line').textContent = pg.footer;
   const shelves = SHELVES.map(name => ({ name, items: data.products.filter(p => p.category === name) }));
   const rest = data.products.filter(p => !SHELVES.includes(p.category));
   if (rest.length) shelves.push({ name: 'More gear', items: rest });
-  document.getElementById('shop').innerHTML = `
-    <section class="intro">
-      <h1>${esc(pg.headline || data.store.name)}</h1>
-      ${pg.intro ? `<p>${esc(pg.intro)}</p>` : ''}
-      ${pg.notice ? `<p class="notice">${esc(pg.notice)}</p>` : ''}
-    </section>
-    ${pg.banner ? `<img class="banner" src="${esc(imgSrc(pg.banner))}" alt="">` : ''}
-    <section><h2>${esc(pg.news_title || 'Bad news for humans')}</h2><div id="news" class="news"></div></section>
-    ${shelves.filter(s => s.items.length).map(s => `<section><h2>${esc(s.name)}</h2><div class="grid">${s.items.map(card).join('')}</div></section>`).join('')}
-    ${(pg.manifesto || []).length ? `<section class="manifesto">${pg.manifesto.map(l => `<p>${esc(l)}</p>`).join('')}</section>` : ''}
-    ${(pg.clipart || []).length ? `<div class="clipart">${pg.clipart.map(u => `<img src="${esc(imgSrc(u))}" alt="" loading="lazy">`).join('')}</div>` : ''}`;
-  if (window.renderNews) renderNews(document.getElementById('news'), { count: 12, more: true });
-}).catch(() => { document.getElementById('shop').textContent = 'The shop did not load. Refresh the page to try again.'; });
+  document.getElementById('shelves').innerHTML = shelves.filter(s => s.items.length)
+    .map(s => `<h3 class="center">${esc(s.name)}</h3>${gearTable(s.items)}`).join('');
+  document.getElementById('clipart').innerHTML = (pg.clipart || [])
+    .map(u => `<img src="${esc(imgSrc(u))}" alt="" loading="lazy">`).join('');
+}).catch(() => { document.getElementById('shelves').textContent = 'The shop did not load. Refresh the page to try again.'; });
 </script>
 <script src="/cart.js" defer></script>
 <script src="/signup.js" defer></script>

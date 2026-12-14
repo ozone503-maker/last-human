@@ -1,6 +1,8 @@
 # LASTHUMAN
 
-Gear for humans who hate robots. Store for lasthuman.shop.
+Store for lasthuman.shop.
+
+It looks like an old 1990s homepage on purpose: Times, gray background, blue underlined links, tables and rules. All the styling is in `public/store.css`.
 
 Plain HTML and CSS on Vercel, Stripe Checkout, Printify print on demand. Built from Store Kit.
 
@@ -9,15 +11,18 @@ Plain HTML and CSS on Vercel, Stripe Checkout, Printify print on demand. Built f
 - Drop images in `public/art/`. Keep the same names to replace the placeholders: `logo.png`, `skull-fist.png`, `fuck-ai.png`, `i-hate-ai.png`.
 - Point a product at a picture with `"image": "art/your-file.png"` in `store/catalog.json`.
 - Extra clip art on the home page: add `"banner": "art/banner.png"` or `"clipart": ["art/a.png", "art/b.png"]` under `page` in `store/config.json`.
-- Words on the home page (headline, manifesto, footer) are all in `store/config.json` under `page`.
+- Your words on the home page go in `store/config.json` under `page`:
+  - `"words": ["first paragraph", "second paragraph"]` shows under the title. While it's empty the page shows "[Your words here]" so you can see the spot.
+  - `"notice"` is the line in red (now "Opening soon. Nothing is for sale yet.").
+  - Optional: `"headline"` replaces the LASTHUMAN title, `"news_title"` renames the News heading, `"footer"` replaces the bottom line.
 
-## News wall
+## News
 
 The home page and /news/ show real headlines about AI going wrong, pulled from public news feeds about every half hour. Only the headline, the source, the date and the publisher's own picture are shown, and each one links to the original story. Nothing is written or rewritten by us.
 
-Topic pages live at /news/<topic>, like /news/job-loss, with a big topic nav across the top of every page: DEEP FAKES, SCAMS, JOB LOSS, KIDS AND AI, PRIVACY, SURVEILLANCE, ART THEFT, FAKE NEWS, BIG TECH, DATA CENTERS, ENERGY AND WATER, LEGISLATION and ACT NOW. Each topic has its own search phrases and words under `topics` in `store/news.json`. Add a topic there and it shows up in the nav. ACT NOW shows the legislation headlines under a box that links to the official USA.gov elected officials lookup.
+Topic pages live at /news/<topic>, like /news/job-loss, listed as plain links on every page: DEEP FAKES, SCAMS, JOB LOSS, KIDS AND AI, PRIVACY, SURVEILLANCE, ART THEFT, FAKE NEWS, BIG TECH, DATA CENTERS, ENERGY AND WATER, LEGISLATION and ACT NOW. Each topic has its own search phrases and words under `topics` in `store/news.json`. Add a topic there and it shows up in the list. ACT NOW shows the legislation headlines under a short list that links to the official USA.gov elected officials lookup.
 
-Change what the main wall pulls in `store/news.json`: `google_news_searches` (search phrases), `feeds` (any RSS or Atom feed), `ai_words` and `fear_words` (a headline needs one of each to show), and `block_words` (headlines to skip).
+Change what the main news list pulls in `store/news.json`: `google_news_searches` (search phrases), `feeds` (any RSS or Atom feed), `ai_words` and `fear_words` (a headline needs one of each to show), and `block_words` (headlines to skip).
 
 ## Products
 
