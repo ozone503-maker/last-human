@@ -1,0 +1,24 @@
+{
+  "max_age_days": 14,
+  "limit": 60,
+  "google_news_searches": [
+    "AI layoffs",
+    "AI replacing jobs",
+    "deepfake scam",
+    "AI surveillance",
+    "facial recognition arrest",
+    "AI chatbot lawsuit",
+    "AI warning danger",
+    "AI data center water electricity",
+    "robot attack OR robot injured",
+    "AI misinformation election"
+  ],
+  "feeds": [
+    "https://www.theguardian.com/technology/artificialintelligenceai/rss",
+    "https://arstechnica.com/ai/feed/",
+    "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+  ],
+  "ai_words": ["ai", "a.i.", "artificial intelligence", "chatbot", "chatgpt", "openai", "deepfake", "robot", "robots", "algorithm", "automation", "automated", "machine learning", "gemini", "grok", "copilot", "facial recognition", "data center", "data centers", "llm", "humanoid", "self-driving", "driverless", "autonomous"],
+  "fear_words": ["layoff", "layoffs", "laid off", "fired", "job", "jobs", "replace", "replaced", "replacing", "unemploy", "deepfake", "scam", "fraud", "fake", "surveillance", "spy", "spying", "tracking", "privacy", "facial recognition", "lawsuit", "sue", "sued", "suing", "danger", "dangerous", "threat", "warn", "warns", "warning", "risk", "risks", "harm", "harmful", "kill", "killed", "death", "died", "suicide", "crash", "hack", "hacked", "weapon", "weapons", "war", "military", "drone", "misinformation", "disinformation", "propaganda", "lie", "lies", "hallucinat", "cheat", "steal", "stole", "theft", "copyright", "bias", "racist", "arrest", "arrested", "wrongful", "ban", "banned", "out of control", "rogue", "extinction", "doom", "collapse", "bubble", "power grid", "water", "electricity", "energy", "blackout", "outage", "attack", "injured", "victim", "victims", "children", "kids", "teen", "teens", "abuse", "addict", "lonely", "manipulat", "exploit", "slop", "cut", "cuts", "loses", "lost"],
+  "block_words": ["sponsored", "webinar", "best ai", "deal", "deals", "discount", "how to use", "tips for"]
+}

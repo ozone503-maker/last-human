@@ -13,10 +13,11 @@
 <div class="strip">Humans only. Robots keep out.</div>
 <header class="head">
   <a class="logo" href="/"><img src="/art/logo.png" alt="LASTHUMAN"></a>
-  <nav><a href="/#shop">Shop</a><a href="/cart/">Cart</a></nav>
+  <nav><a href="/news/">News</a><a href="/#shop">Shop</a><a href="/cart/">Cart</a></nav>
 </header>
 <main id="shop"><p>Loading...</p></main>
 <footer class="foot"><p id="tagline"></p><p id="footer-line"></p></footer>
+<script src="/news.js"></script>
 <script>
 // Everything on this page comes from store/config.json ("page") and store/catalog.json.
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -53,9 +54,11 @@ fetch('/api/catalog').then(r => r.json()).then(data => {
       ${pg.notice ? `<p class="notice">${esc(pg.notice)}</p>` : ''}
     </section>
     ${pg.banner ? `<img class="banner" src="${esc(imgSrc(pg.banner))}" alt="">` : ''}
+    <section><h2>${esc(pg.news_title || 'Bad news for humans')}</h2><div id="news" class="news"></div></section>
     ${shelves.filter(s => s.items.length).map(s => `<section><h2>${esc(s.name)}</h2><div class="grid">${s.items.map(card).join('')}</div></section>`).join('')}
     ${(pg.manifesto || []).length ? `<section class="manifesto">${pg.manifesto.map(l => `<p>${esc(l)}</p>`).join('')}</section>` : ''}
     ${(pg.clipart || []).length ? `<div class="clipart">${pg.clipart.map(u => `<img src="${esc(imgSrc(u))}" alt="" loading="lazy">`).join('')}</div>` : ''}`;
+  if (window.renderNews) renderNews(document.getElementById('news'), { count: 12, more: true });
 }).catch(() => { document.getElementById('shop').textContent = 'The shop did not load. Refresh the page to try again.'; });
 </script>
 <script src="/cart.js" defer></script>

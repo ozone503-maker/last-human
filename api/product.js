@@ -61,7 +61,7 @@ ${ogImage}
 <div class="strip">Humans only. Robots keep out.</div>
 <header class="head">
   <a class="logo" href="/"><img src="/art/logo.png" alt="${esc(name)}"></a>
-  <nav><a href="/#shop">Shop</a><a href="/cart/">Cart</a></nav>
+  <nav><a href="/news/">News</a><a href="/#shop">Shop</a><a href="/cart/">Cart</a></nav>
 </header>
 <main class="product">
   <div class="pics">${pics}</div>

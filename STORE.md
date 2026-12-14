@@ -11,6 +11,12 @@ Plain HTML and CSS on Vercel, Stripe Checkout, Printify print on demand. Built f
 - Extra clip art on the home page: add `"banner": "art/banner.png"` or `"clipart": ["art/a.png", "art/b.png"]` under `page` in `store/config.json`.
 - Words on the home page (headline, manifesto, footer) are all in `store/config.json` under `page`.
 
+## News wall
+
+The home page and /news/ show real headlines about AI going wrong, pulled from public news feeds about every half hour. Only the headline, the source, the date and the publisher's own picture are shown, and each one links to the original story. Nothing is written or rewritten by us.
+
+Change what it pulls in `store/news.json`: `google_news_searches` (search phrases), `feeds` (any RSS or Atom feed), `ai_words` and `fear_words` (a headline needs one of each to show), and `block_words` (headlines to skip).
+
 ## Products
 
 Every product in `store/catalog.json` starts as "Coming soon". To make one sellable:
