@@ -12,6 +12,8 @@ test('look: every page has the plain header and none of the old slogan strip', (
     assert.doesNotMatch(s, /class="strip"|Robots keep out/i, p);
     assert.match(s, /<a href="\/news\/">News<\/a>/, p);
     assert.match(s, /id="topics"/, p);
+    assert.match(s, /<script src="\/ransom\.js" defer><\/script>/, p);
+    assert.doesNotMatch(s, /logo\.png/, p);
   }
 });
 

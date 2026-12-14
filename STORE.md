@@ -8,7 +8,8 @@ Plain HTML and CSS on Vercel, Stripe Checkout, Printify print on demand. Built f
 
 ## Add your art
 
-- Drop images in `public/art/`. Keep the same names to replace the placeholders: `logo.png`, `skull-fist.png`, `fuck-ai.png`, `i-hate-ai.png`.
+- Drop images in `public/art/`. Keep the same names to replace the placeholders: `skull-fist.png`, `fuck-ai.png`, `i-hate-ai.png`.
+- There is no logo image right now. The header says LASTHUMAN in plain text. To add a new logo, put it in `public/art/` and swap the text in the header of each page for an `<img>`.
 - Point a product at a picture with `"image": "art/your-file.png"` in `store/catalog.json`.
 - Extra clip art on the home page: add `"banner": "art/banner.png"` or `"clipart": ["art/a.png", "art/b.png"]` under `page` in `store/config.json`.
 - Your words on the home page go in `store/config.json` under `page`:
@@ -18,11 +19,11 @@ Plain HTML and CSS on Vercel, Stripe Checkout, Printify print on demand. Built f
 
 ## News
 
-The home page and /news/ show real headlines about AI going wrong, pulled from public news feeds about every half hour. Only the headline, the source, the date and the publisher's own picture are shown, and each one links to the original story. Nothing is written or rewritten by us.
+The home page and /news/ show real headlines about AI going wrong, pulled from public news feeds about every half hour. Only the headline, the source, the date and the story's own photo are shown. The photo comes from the feed, or from the article page's own preview image when the feed has none. Stories with no photo go in a plain list at the bottom, and each one links to the original story. Nothing is written or rewritten by us.
 
 Topic pages live at /news/<topic>, like /news/job-loss, listed as plain links on every page: DEEP FAKES, SCAMS, JOB LOSS, KIDS AND AI, PRIVACY, SURVEILLANCE, ART THEFT, FAKE NEWS, BIG TECH, DATA CENTERS, ENERGY AND WATER, LEGISLATION and ACT NOW. Each topic has its own search phrases and words under `topics` in `store/news.json`. Add a topic there and it shows up in the list. ACT NOW shows the legislation headlines under a short list that links to the official USA.gov elected officials lookup.
 
-Change what the main news list pulls in `store/news.json`: `google_news_searches` (search phrases), `feeds` (any RSS or Atom feed), `ai_words` and `fear_words` (a headline needs one of each to show), and `block_words` (headlines to skip).
+Change what the main news list pulls in `store/news.json`: `searches` (search phrases, run through Bing News so each story comes with its photo), `feeds` (any RSS or Atom feed), `ai_words` and `fear_words` (a headline needs one of each to show), and `block_words` (headlines to skip).
 
 ## Products
 

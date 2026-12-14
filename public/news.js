@@ -1,4 +1,4 @@
-// The news list, the topic pages and the topic list. Headlines come straight from each publisher's
+// The news with photos, the topic pages and the topic list. Headlines come straight from each publisher's
 // feed, unchanged, and every one links to the original story on the publisher's site.
 (function () {
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -6,17 +6,23 @@
   const day = d => d ? new Date(d).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : '';
   const link = (s, inner) => `<a href="${esc(safe(s.url))}" target="_blank" rel="noopener noreferrer nofollow">${inner}</a>`;
   const meta = s => `<span class="byline">${esc(s.source)}${s.date ? ', ' + esc(day(s.date)) : ''}</span>`;
-  const pic = s => s.image && safe(s.image) ? link(s, `<img src="${esc(s.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">`) : '';
+  const pic = s => s.image && safe(s.image) ? link(s, `<img src="${esc(s.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var t=this.closest('td.thumb');if(t)t.style.display='none';else this.remove()">`) : '';
   const money = c => '$' + (c / 100).toFixed(2).replace(/\.00$/, '');
   const imgSrc = u => /^https?:/.test(u) ? u : '/' + String(u).replace(/^\//, '');
   const SLUG = /^[a-z0-9-]{1,40}$/;
 
+  // Stories with a photo first: the top one big, the rest as rows with the photo on the left.
+  // Stories whose photo could not be found go in a plain list at the bottom.
   function list(stories, more) {
-    const [top, ...rest] = stories;
+    const withPic = stories.filter(s => s.image && safe(s.image));
+    const noPic = stories.filter(s => !(s.image && safe(s.image)));
+    const [top, ...rest] = withPic.length ? withPic : noPic.splice(0, 1);
+    const row = s => `<tr><td class="thumb">${pic(s)}</td><td><h3>${link(s, esc(s.title))}</h3>${meta(s)}</td></tr>`;
     return `<div class="story-top">${pic(top)}<h3>${link(top, esc(top.title))}</h3>${meta(top)}</div>`
-      + (rest.length ? `<ul>${rest.map(s => `<li>${link(s, esc(s.title))}<br>${meta(s)}</li>`).join('')}</ul>` : '')
+      + (rest.length ? `<table class="stories">${rest.map(row).join('')}</table>` : '')
+      + (noPic.length ? `<h3>More headlines</h3><ul>${noPic.map(s => `<li>${link(s, esc(s.title))}<br>${meta(s)}</li>`).join('')}</ul>` : '')
       + (more ? '<p class="more-news"><a href="/news/">More news</a></p>' : '')
-      + '<p class="fine center">Headlines and links come from the publishers named. We did not write them.</p>';
+      + '<p class="fine center">Headlines, photos and links come from the publishers named. We did not write them.</p>';
   }
 
   function load(el, url, opts = {}) {

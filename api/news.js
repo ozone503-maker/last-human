@@ -1,4 +1,4 @@
-import { loadAll, storiesFor, findTopic, topicList, newsConfig } from '../lib/news.js';
+import { loadAll, storiesFor, addPhotos, findTopic, topicList, newsConfig } from '../lib/news.js';
 import { json } from '../lib/http.js';
 import { rateLimit } from '../lib/rate.js';
 
@@ -25,7 +25,8 @@ export async function GET(request) {
     const data = await loadAll();
     if (data.lists.some(l => l.length) || empty) memo = { at: Date.now(), data };
   }
-  const stories = storiesFor(memo.data, slug);
+  // Stories whose feed had no photo get the article's own photo from its page (cached, time-boxed).
+  const stories = await addPhotos(storiesFor(memo.data, slug));
   // If every feed failed, ask again in a minute instead of showing an empty page for half an hour.
   const cache = stories.length ? 'public, max-age=300, s-maxage=1800, stale-while-revalidate=86400' : 'public, s-maxage=60';
   return json({
