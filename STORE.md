@@ -9,7 +9,8 @@ Plain HTML and CSS on Vercel, Stripe Checkout, Printify print on demand. Built f
 ## Add your art
 
 - Drop images in `public/art/`. Keep the same names to replace the placeholders: `skull-fist.png`, `fuck-ai.png`, `i-hate-ai.png`.
-- There is no logo image right now. The header says LASTHUMAN in plain text. To add a new logo, put it in `public/art/` and swap the text in the header of each page for an `<img>`.
+- The 12 LASTHUMAN logos (A to L, transparent PNGs) are in `public/art/logos/`. The header on every page uses C, the wide black-framed one, from a smaller copy: `mon-afternoon-lasthuman-c-header.png`. To swap it, change the `<img>` in the header of each page and in `api/product.js`.
+- Page titles (every `h1`) are drawn by `public/ransom.js` as square ransom tiles in worn typewriter ink, black, white and newsprint gray only, to match the logo. The words stay real text. The typewriter fonts are in `public/fonts/` with their licenses. News headlines stay plain.
 - Point a product at a picture with `"image": "art/your-file.png"` in `store/catalog.json`.
 - Extra clip art on the home page: add `"banner": "art/banner.png"` or `"clipart": ["art/a.png", "art/b.png"]` under `page` in `store/config.json`.
 - Your words on the home page go in `store/config.json` under `page`:

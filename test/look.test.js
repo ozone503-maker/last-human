@@ -23,3 +23,10 @@ test('look: topics are a plain bulleted list and the config has no slogans left'
   for (const k of ['headline', 'intro', 'manifesto']) assert.equal(page[k], undefined, k);
   assert.ok(Array.isArray(page.words));
 });
+
+test('look: every page header shows the C logo and page titles get typewriter tiles', () => {
+  for (const p of PAGES) assert.match(read(p), /<a class="logo" href="\/"><img src="\/art\/logos\/mon-afternoon-lasthuman-c-header\.png" alt="LASTHUMAN"/, p);
+  const js = read('public/ransom.js');
+  assert.match(js, /el\.matches\('h1'\)/);
+  assert.doesNotMatch(js.match(/const TILES = [^\n]*/)[0], /#ff[ec]|#d40000|#ffef8a/i, 'no yellow or red tiles');
+});

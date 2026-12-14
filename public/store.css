@@ -18,6 +18,7 @@ hr { border: 0; border-top: 2px groove #fff; margin: 14px 0; }
 /* header */
 .head { text-align: center; padding: 6px 0 0; }
 .logo, .logo:visited { color: #000; text-decoration: none; font: bold 44px "Times New Roman", Times, serif; }
+.logo img { display: block; margin: 0 auto; width: min(560px, 100%); height: auto; }
 .head nav { margin-top: 6px; font-size: 18px; }
 .head nav a { margin: 0 4px; }
 .uc { display: inline-block; margin: 8px auto 0; padding: 3px 10px; font: bold 14px Arial, Helvetica, sans-serif;
@@ -105,6 +106,7 @@ table.stories h3 { font-size: 17px; margin: 0 0 4px; }
   h1 { font-size: 26px; }
   table.shelf td img { max-height: 150px; }
   .logo, .logo:visited { font-size: 34px; }
+  h1 .tw { font-size: 21px; }
   table.stories td.thumb { width: 108px; }
   table.stories td.thumb img { width: 100px; height: 70px; }
   table.stories h3 { font-size: 16px; }
@@ -116,3 +118,15 @@ table.stories h3 { font-size: 17px; margin: 0 0 4px; }
 .rn-gap { display: inline-block; width: .35em; overflow: hidden; }
 .logo .rn { padding: 0 .1em; }
 h1, h2, .ransom { line-height: 1.5; }
+
+/* Page titles (h1): square ransom tiles in worn typewriter ink, black, white and newsprint gray, like the logo.
+   Fonts are served from /fonts (Special Elite: Apache 2.0, Courier Prime and Cutive Mono: SIL Open Font License). */
+@font-face { font-family: "Special Elite"; src: url(/fonts/special-elite-latin-400-normal.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Courier Prime"; src: url(/fonts/courier-prime-latin-700-normal.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Cutive Mono"; src: url(/fonts/cutive-mono-latin-400-normal.woff2) format("woff2"); font-display: swap; }
+h1 .tw-row { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; row-gap: .25em; max-width: 100%; }
+h1 .tw-word { display: inline-flex; flex-wrap: wrap; justify-content: center; }
+h1 .tw-gap { display: inline-block; width: .45em; }
+h1 .tw { display: inline-flex; align-items: center; justify-content: center; width: 1.2em; height: 1.2em; margin: 0 .05em;
+  font-size: 30px; border: 1px solid #000; box-shadow: 1px 2px 0 rgba(0, 0, 0, .4); }
+h1 .tw-ink { display: block; font-size: 1.08em; line-height: 1; font-weight: 700; font-synthesis: none; filter: url(#lh-ink); }
