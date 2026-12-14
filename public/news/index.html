@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>News - LASTHUMAN</title>
+<meta name="description" content="AI news headlines, linked to the publishers that reported them.">
+<link rel="stylesheet" href="/store.css">
+</head>
+<body>
+<header class="head">
+  <a class="logo" href="/"><img src="/art/logo.png" alt="LASTHUMAN"></a>
+  <nav>[ <a href="/">Home</a> | <a href="/news/">News</a> | <a href="/#shop">Shop</a> | <a href="/cart/">Cart</a> ]</nav>
+</header>
+<hr>
+<main>
+  <h1>News</h1>
+  <nav id="topics" class="topics" aria-label="News topics"></nav>
+  <hr>
+  <div id="news" class="news"></div>
+  <section id="gear" class="gear-strip"></section>
+</main>
+<hr>
+<footer class="foot"><p>Headlines update about every half hour.</p><p>&copy; LASTHUMAN</p></footer>
+<script src="/news.js"></script>
+<script>renderNews(document.getElementById('news'));</script>
+<script src="/cart.js" defer></script>
+</body></html>

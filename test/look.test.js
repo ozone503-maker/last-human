@@ -1,0 +1,23 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+
+const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
+const PAGES = ['public/index.html', 'public/cart/index.html', 'public/confirmation/index.html',
+  'public/news/index.html', 'public/news/topic.html', 'api/product.js'];
+
+test('look: every page has the plain header and none of the old slogan strip', () => {
+  for (const p of PAGES) {
+    const s = read(p);
+    assert.doesNotMatch(s, /class="strip"|Robots keep out/i, p);
+    assert.match(s, /<a href="\/news\/">News<\/a>/, p);
+    assert.match(s, /id="topics"/, p);
+  }
+});
+
+test('look: topics are a plain bulleted list and the config has no slogans left', () => {
+  assert.match(read('public/news.js'), /<li><a href="\$\{href\}"/);
+  const page = JSON.parse(read('store/config.json')).page;
+  for (const k of ['headline', 'intro', 'manifesto']) assert.equal(page[k], undefined, k);
+  assert.ok(Array.isArray(page.words));
+});

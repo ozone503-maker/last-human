@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>News - LASTHUMAN</title>
+<meta name="description" content="AI news headlines, linked to the publishers that reported them.">
+<link rel="stylesheet" href="/store.css">
+</head>
+<body>
+<header class="head">
+  <a class="logo" href="/"><img src="/art/logo.png" alt="LASTHUMAN"></a>
+  <nav>[ <a href="/">Home</a> | <a href="/news/">News</a> | <a href="/#shop">Shop</a> | <a href="/cart/">Cart</a> ]</nav>
+</header>
+<hr>
+<main>
+  <h1 id="topic-title">&nbsp;</h1>
+  <section id="act" class="act" hidden>
+    <ol>
+      <li>Find your elected officials on USA.gov, the official US government lookup: <a href="https://www.usa.gov/elected-officials" target="_blank" rel="noopener">usa.gov/elected-officials</a></li>
+      <li>News about AI laws and court cases is below.</li>
+    </ol>
+  </section>
+  <div id="news" class="news"></div>
+  <hr>
+  <nav id="topics" class="topics" aria-label="News topics"></nav>
+  <section id="gear" class="gear-strip"></section>
+</main>
+<hr>
+<footer class="foot"><p>Headlines update about every half hour.</p><p>&copy; LASTHUMAN</p></footer>
+<script src="/news.js"></script>
+<script>renderTopic();</script>
+<script src="/cart.js" defer></script>
+</body></html>

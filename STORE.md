@@ -1,0 +1,58 @@
+# LASTHUMAN
+
+Store for lasthuman.shop.
+
+It looks like an old 1990s homepage on purpose: Times, gray background, blue underlined links, tables and rules. All the styling is in `public/store.css`.
+
+Plain HTML and CSS on Vercel, Stripe Checkout, Printify print on demand. Built from Store Kit.
+
+## Add your art
+
+- Drop images in `public/art/`. Keep the same names to replace the placeholders: `logo.png`, `skull-fist.png`, `fuck-ai.png`, `i-hate-ai.png`.
+- Point a product at a picture with `"image": "art/your-file.png"` in `store/catalog.json`.
+- Extra clip art on the home page: add `"banner": "art/banner.png"` or `"clipart": ["art/a.png", "art/b.png"]` under `page` in `store/config.json`.
+- Your words on the home page go in `store/config.json` under `page`:
+  - `"words": ["first paragraph", "second paragraph"]` shows under the title. While it's empty the page shows "[Your words here]" so you can see the spot.
+  - `"notice"` is the line in red (now "Opening soon. Nothing is for sale yet.").
+  - Optional: `"headline"` replaces the LASTHUMAN title, `"news_title"` renames the News heading, `"footer"` replaces the bottom line.
+
+## News
+
+The home page and /news/ show real headlines about AI going wrong, pulled from public news feeds about every half hour. Only the headline, the source, the date and the publisher's own picture are shown, and each one links to the original story. Nothing is written or rewritten by us.
+
+Topic pages live at /news/<topic>, like /news/job-loss, listed as plain links on every page: DEEP FAKES, SCAMS, JOB LOSS, KIDS AND AI, PRIVACY, SURVEILLANCE, ART THEFT, FAKE NEWS, BIG TECH, DATA CENTERS, ENERGY AND WATER, LEGISLATION and ACT NOW. Each topic has its own search phrases and words under `topics` in `store/news.json`. Add a topic there and it shows up in the list. ACT NOW shows the legislation headlines under a short list that links to the official USA.gov elected officials lookup.
+
+Change what the main news list pulls in `store/news.json`: `google_news_searches` (search phrases), `feeds` (any RSS or Atom feed), `ai_words` and `fear_words` (a headline needs one of each to show), and `block_words` (headlines to skip).
+
+## Products
+
+Every product in `store/catalog.json` starts as "Coming soon". To make one sellable:
+
+1. Make the product in Printify: `node tools/merch-factory.js` (needs PRINTIFY_TOKEN and PRINTIFY_SHOP_ID). It writes `printify_product_id` and `printify_variant_id` into the catalog.
+2. Remove `"coming_soon": true` and set each variant to `"active": true`.
+3. Set your prices.
+4. Run `node tools/check-store.js` and `npm test`.
+
+Human gear only: hoodies, sweatsuits, jackets, hats, jerseys.
+
+## Vercel env vars
+
+Set these in Vercel. Never commit them.
+
+- STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET
+- PRINTIFY_TOKEN, PRINTIFY_SHOP_ID, PRINTIFY_WEBHOOK_SECRET
+- KV_REST_API_URL, KV_REST_API_TOKEN (Upstash Redis, add the Upstash integration)
+- ADMIN_TOKEN, UNSUBSCRIBE_SECRET
+- RESEND_API_KEY, ORDER_EMAIL_FROM, ORDER_EMAIL_REPLY_TO, ORDER_EMAILS_ENABLED
+- STORE_PUBLIC_BASE (https://lasthuman.shop)
+- Optional: ORDER_PREFIX (default LH), STORE_KEY_PREFIX (default lh:)
+
+Stripe webhook: `https://lasthuman.shop/api/stripe-webhook`
+
+Printify orders are made as drafts. Nothing goes to production until you send it.
+
+## Rules
+
+- Never commit or paste a secret.
+- Don't finish a checkout to test. Stripe is live.
+- DNS for lasthuman.shop is pointed at Vercel only when Jessie says so.
