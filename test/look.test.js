@@ -24,9 +24,10 @@ test('look: topics are a plain bulleted list and the config has no slogans left'
   assert.ok(Array.isArray(page.words));
 });
 
-test('look: every page header shows the C logo and page titles get typewriter tiles', () => {
+test('look: every page header shows the C logo and headings get typewriter tiles, no yellow or red anywhere', () => {
   for (const p of PAGES) assert.match(read(p), /<a class="logo" href="\/"><img src="\/art\/logos\/mon-afternoon-lasthuman-c-header\.png" alt="LASTHUMAN"/, p);
   const js = read('public/ransom.js');
-  assert.match(js, /el\.matches\('h1'\)/);
-  assert.doesNotMatch(js.match(/const TILES = [^\n]*/)[0], /#ff[ec]|#d40000|#ffef8a/i, 'no yellow or red tiles');
+  assert.match(js, /const SELECT = 'h1, h2, \.ransom'/);
+  for (const f of ['public/ransom.js', 'public/store.css']) assert.doesNotMatch(read(f), /#ff[0-9a-f]{2}00|#ffff99|#ffef8a|#cc0000|#d40000|\bred\b|\byellow\b/i, f);
+  for (const p of JSON.parse(read('store/catalog.json')).products) for (const i of p.images || []) assert.doesNotMatch(i, /skull-fist|fuck-ai|i-hate-ai/, p.id);
 });

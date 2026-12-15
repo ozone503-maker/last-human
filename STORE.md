@@ -8,14 +8,14 @@ Plain HTML and CSS on Vercel, Stripe Checkout, Printify print on demand. Built f
 
 ## Add your art
 
-- Drop images in `public/art/`. Keep the same names to replace the placeholders: `skull-fist.png`, `fuck-ai.png`, `i-hate-ai.png`.
+- Drop images in `public/art/`. No AI generated art: the old Canva placeholder art was removed, so every product shows an empty slot until real art is added.
 - The 12 LASTHUMAN logos (A to L, transparent PNGs) are in `public/art/logos/`. The header on every page uses C, the wide black-framed one, from a smaller copy: `mon-afternoon-lasthuman-c-header.png`. To swap it, change the `<img>` in the header of each page and in `api/product.js`.
-- Page titles (every `h1`) are drawn by `public/ransom.js` as square ransom tiles in worn typewriter ink, black, white and newsprint gray only, to match the logo. The words stay real text. The typewriter fonts are in `public/fonts/` with their licenses. News headlines stay plain.
+- Page titles and section headings (`h1`, `h2` and the shop shelf names) are drawn by `public/ransom.js` as square ransom tiles in worn typewriter ink, black, white and newsprint gray only, to match the logo. The words stay real text. The typewriter fonts are in `public/fonts/` with their licenses. News headlines stay plain.
 - Point a product at a picture with `"image": "art/your-file.png"` in `store/catalog.json`.
 - Extra clip art on the home page: add `"banner": "art/banner.png"` or `"clipart": ["art/a.png", "art/b.png"]` under `page` in `store/config.json`.
 - Your words on the home page go in `store/config.json` under `page`:
   - `"words": ["first paragraph", "second paragraph"]` shows under the title. While it's empty the page shows "[Your words here]" so you can see the spot.
-  - `"notice"` is the line in red (now "Opening soon. Nothing is for sale yet.").
+  - `"notice"` is the bold line under the title (now "Opening soon. Nothing is for sale yet.").
   - Optional: `"headline"` replaces the LASTHUMAN title, `"news_title"` renames the News heading, `"footer"` replaces the bottom line.
 
 ## News

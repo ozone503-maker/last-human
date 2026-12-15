@@ -1,17 +1,12 @@
-// Ransom note lettering for the page and section headings.
-// Section headings (h2, .ransom): each letter gets its own cut-out scrap with mixed fonts, sizes, colors and a small tilt.
-// Page titles (h1): square tiles in worn typewriter ink, black, white and newsprint gray only, to match the logo.
+// Ransom note lettering for the page titles (h1), section headings (h2) and shop shelf names (.ransom):
+// square tiles in worn typewriter ink, black, white and newsprint gray only, to match the logo.
 // The heading stays real text: a hidden copy is read out and the tiles are only the look.
 // The look is picked from the letter and its place, so a heading looks the same on every visit.
 (function () {
-  const FONTS = ['"Times New Roman", Times, serif', 'Impact, "Arial Black", sans-serif', '"Courier New", Courier, monospace',
-    'Georgia, serif', '"Arial Black", Arial, sans-serif', 'Verdana, sans-serif', '"Trebuchet MS", sans-serif', '"Comic Sans MS", cursive'];
-  const PAPER = [['#fff', '#000'], ['#000', '#fff'], ['#ffef8a', '#000'], ['#d40000', '#fff'], ['#e8e2d0', '#111'],
-    ['#fff', '#d40000'], ['#bfe3ff', '#000'], ['#ffc8dc', '#000'], ['#222', '#ffef8a'], ['#fff', '#0033cc']];
-  // Page title tiles: [paper, ink, edge]. Black, white and newsprint gray only.
+  // Tiles: [paper, ink, edge]. Black, white and newsprint gray only.
   const TILES = [['#fff', '#000', '#000'], ['#000', '#fff', '#000'], ['#ddd8cc', '#000', '#8a867c'], ['#fff', '#000', '#000'], ['#000', '#ddd8cc', '#000']];
   const TYPE = ['"Special Elite"', '"Courier Prime"', '"Cutive Mono"', '"Special Elite"', '"Courier New"'];
-  const SELECT = '.logo, h1, h2, .ransom';
+  const SELECT = 'h1, h2, .ransom';
   const textOf = el => { const sr = el.querySelector(':scope > .tw-sr'); return (sr ? sr.textContent : el.textContent).replace(/\s+/g, ' ').trim(); };
 
   // One shared ink filter: the letter spreads a little, the edges wobble and the inside wears through in specks.
@@ -75,28 +70,7 @@
   function cut(el) {
     const text = textOf(el);
     if (!text || el.dataset.ransom === text) return;
-    if (el.matches('h1')) return tiles(el, text);
-    el.dataset.ransom = text;
-    el.setAttribute('aria-label', text);
-    const frag = document.createDocumentFragment();
-    [...text].forEach((ch, i) => {
-      const s = document.createElement('span');
-      s.setAttribute('aria-hidden', 'true');
-      if (ch === ' ') { s.className = 'rn-gap'; s.textContent = '\u00a0'; frag.appendChild(s); return; }
-      const h = hash(text, i);
-      const [bg, fg] = PAPER[h % PAPER.length];
-      s.className = 'rn';
-      s.textContent = ch;
-      s.style.fontFamily = FONTS[(h >>> 4) % FONTS.length];
-      s.style.background = bg;
-      s.style.color = fg;
-      s.style.fontSize = (0.82 + ((h >>> 8) % 40) / 100) + 'em';
-      s.style.transform = `rotate(${((h >>> 12) % 13) - 6}deg)`;
-      if ((h >>> 16) % 3 === 0) s.style.textTransform = 'lowercase';
-      frag.appendChild(s);
-    });
-    el.textContent = '';
-    el.appendChild(frag);
+    tiles(el, text);
   }
 
   const run = root => {
