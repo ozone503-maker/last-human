@@ -14,10 +14,23 @@
 <meta name="twitter:image" content="https://lasthuman.shop/img/lasthuman/store-share-og-1200x630.jpg">
 <link rel="stylesheet" href="/store.css">
 <script>
-// Open the home page at the top. Without this, phones put you back where you last were
-// (often down by the cart) after a reload, a back tap or reopening the tab.
+// Open the home page at the top. Phones put you back where you last were after a reload,
+// a back tap or reopening the tab, and a remembered lasthuman.shop/#shop address
+// (from tapping Shop once) made the page show for a moment and then drop to the shop.
+// Only a Shop tap from another page of this site goes straight to the shop now,
+// and #shop never stays in the address bar, so it can't come back later.
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-if (!location.hash) { addEventListener('pageshow', () => scrollTo(0, 0)); }
+(function () {
+  var bare = function () { history.replaceState(history.state, '', location.pathname + location.search); };
+  var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+  var fromSite = document.referrer.indexOf(location.origin + '/') === 0;
+  var jump = !!location.hash && fromSite && (!nav || nav.type === 'navigate');
+  if (location.hash && !jump) bare();
+  addEventListener('pageshow', function () {
+    if (jump) { jump = false; setTimeout(bare, 0); } else { scrollTo(0, 0); }
+  });
+  addEventListener('hashchange', function () { setTimeout(bare, 0); });
+})();
 </script>
 </head>
 <body>
