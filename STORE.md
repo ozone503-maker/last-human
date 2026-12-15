@@ -9,14 +9,14 @@ Plain HTML and CSS on Vercel, Stripe Checkout, Printify print on demand. Built f
 ## Add your art
 
 - Drop images in `public/art/`. No AI generated art and no Canva art.
-- Product pictures are flat garment drawings made in code (Python with Pillow, plain shapes, black, white and gray) with the LASTHUMAN logos and typewriter tiles printed on them: `public/art/merch/`. Swap any of them for a real photo by changing the product's `images` in `store/catalog.json`.
+- The 7 coming-soon pieces have flat garment drawings made in code (Python with Pillow, plain shapes, black, white and gray) with the LASTHUMAN logos and typewriter tiles printed on them: `public/art/merch/`. Swap any of them for a real photo by changing the product's `images` in `store/catalog.json`.
 - The 12 LASTHUMAN logos (A to L, transparent PNGs) are in `public/art/logos/`. The header on every page uses C, the wide black-framed one, from a smaller copy: `mon-afternoon-lasthuman-c-header.png`. To swap it, change the `<img>` in the header of each page and in `api/product.js`.
 - Page titles and section headings (`h1`, `h2` and the shop shelf names) are drawn by `public/ransom.js` as square ransom tiles in worn typewriter ink, black, white and newsprint gray only, to match the logo. The words stay real text. The typewriter fonts are in `public/fonts/` with their licenses. News headlines stay plain.
 - Point a product at a picture with `"image": "art/your-file.png"` in `store/catalog.json`.
 - Extra clip art on the home page: add `"banner": "art/banner.png"` or `"clipart": ["art/a.png", "art/b.png"]` under `page` in `store/config.json`.
 - Your words on the home page go in `store/config.json` under `page`:
-  - `"words": [...]` are your lines, shown exactly as written in black strips down the home page: the first above the first pair of gear, the second between the gear, the rest just above the news. The gear is spread in catalog order: two, two, then the rest under the news. While `words` is empty the page shows "[Your words here]".
-  - `"notice"` is the bold line under the title (now "Opening soon. Nothing is for sale yet.").
+  - `"words": [...]` are your lines, shown exactly as written in black strips down the home page: the first above the first pair of gear, the second between the gear, the rest just above the news. The shelves are spread down the page in `SHELVES` order: the first two shelves, then three more, then the rest under the news. `/store` is an exact copy of the home page (a test checks this). While `words` is empty the page shows "[Your words here]".
+  - `"notice"` is an optional bold line under the title (none now).
   - Optional: `"headline"` replaces the LASTHUMAN title, `"news_title"` renames the News heading, `"footer"` replaces the bottom line.
 
 ## News

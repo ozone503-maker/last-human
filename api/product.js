@@ -25,9 +25,9 @@ export async function GET(request) {
   const first = buyable[0] || variants[0] || {};
   const soon = product.coming_soon || product.draft || !buyable.length;
   const pics = (product.images || []).map(src => `<img src="${esc(img(src))}" alt="${esc(product.title)}">`).join('')
-    || '<span class="slot">Picture coming</span>';
+    || '<span class="slot">Design coming</span>';
   const options = !soon && buyable.length > 1
-    ? `<label for="sku">Size</label><select id="sku">${buyable.map(v => `<option value="${esc(v.sku)}">${esc(v.title)} (${money(v.price_cents)})</option>`).join('')}</select>`
+    ? `<label for="sku">${esc(product.option_label || "Size")}</label><select id="sku">${buyable.map(v => `<option value="${esc(v.sku)}">${esc(v.title)} (${money(v.price_cents)})</option>`).join('')}</select>`
     : '';
   const action = soon ? '<span class="soon">Coming soon</span>'
     : `<button class="add" type="button" data-add-sku="${esc(first.sku)}">Add to cart</button>`;
@@ -41,13 +41,14 @@ export async function GET(request) {
   const pairsHtml = pairs.length
     ? `<h2>Goes with it</h2><table class="shelf"><tr>${pairs.map(p => {
         const v = (p.variants || []).find(x => x.active !== false) || (p.variants || [])[0] || {};
-        const pic = (p.images || [])[0] ? `<img src="${esc(img(p.images[0]))}" alt="${esc(p.title)}" loading="lazy">` : '<span class="slot">Picture coming</span>';
+        const pic = (p.images || [])[0] ? `<img src="${esc(img(p.images[0]))}" alt="${esc(p.title)}" loading="lazy">` : '<span class="slot">Design coming</span>';
         return `<td><a href="/product/${esc(p.id)}">${pic}</a><a href="/product/${esc(p.id)}">${esc(p.title)}</a><br><span class="price">${v.price_cents ? money(v.price_cents) : ''}</span></td>`;
       }).join('')}</tr></table>`
     : '';
 
   const name = config.name || 'Shop';
-  const ogImage = (product.images || [])[0] ? `<meta property="og:image" content="${esc(img(product.images[0]))}">` : '';
+  const ogSrc = (product.images || [])[0] ? img(product.images[0]) : '/img/lasthuman/store-share-og-1200x630.jpg';
+  const ogImage = `<meta property="og:image" content="${esc(/^https?:/.test(ogSrc) ? ogSrc : 'https://lasthuman.shop' + ogSrc)}">\n<meta name="twitter:card" content="summary_large_image">`;
   const html = `<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -68,7 +69,7 @@ ${ogImage}
   <div class="info">
     <h1>${esc(product.title)}</h1>
     <p>${esc(product.description || '')}</p>
-    <p class="price">${first.price_cents ? money(first.price_cents) : ''}</p>
+    <p class="price" id="price">${first.price_cents ? money(first.price_cents) : ''}</p>
     ${options}
     ${action}
     <p class="fine">Printed to order in the USA. Shipping is added at checkout.</p>
@@ -78,11 +79,13 @@ ${ogImage}
 ${pairsHtml}
 <hr>
 <nav id="topics" class="topics" aria-label="News topics"></nav>
-<footer class="foot"><p><a href="/">Back to the shop</a></p><p>&copy; ${esc(name)}</p></footer>
+<footer class="foot"><p class="human-made">nothing in our store is made with generative AI. its all clip art, canva, and fb text tools. made by humans.</p><p><a href="/">Back to the shop</a></p><p>&copy; ${esc(name)}</p></footer>
 <script>
 const sel = document.getElementById('sku');
 const btn = document.querySelector('.add');
-if (sel && btn) sel.addEventListener('change', () => { btn.dataset.addSku = sel.value; });
+const prices = ${JSON.stringify(Object.fromEntries(buyable.map(v => [v.sku, v.price_cents])))};
+const priceEl = document.getElementById('price');
+if (sel && btn) sel.addEventListener('change', () => { btn.dataset.addSku = sel.value; if (priceEl && prices[sel.value]) priceEl.textContent = '$' + (prices[sel.value] / 100).toFixed(2); });
 </script>
 <script src="/news.js"></script>
 <script src="/ransom.js" defer></script>

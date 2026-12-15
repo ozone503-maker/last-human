@@ -5,6 +5,12 @@
 <meta name="description" content="LASTHUMAN. Hoodies, sweatsuits, jackets, hats and jerseys.">
 <meta property="og:title" content="LASTHUMAN">
 <meta property="og:description" content="Hoodies, sweatsuits, jackets, hats and jerseys.">
+<meta property="og:image" content="https://lasthuman.shop/img/lasthuman/store-share-og-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LASTHUMAN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lasthuman.shop/img/lasthuman/store-share-og-1200x630.jpg">
 <link rel="stylesheet" href="/store.css">
 </head>
 <body>
@@ -17,7 +23,7 @@
 <main>
   <div id="intro"><h1>LASTHUMAN</h1></div>
   <div class="rhetoric" id="line-1" hidden></div>
-  <section id="shop"><h2>Shop</h2><div id="merch-1" class="merch"><p class="center">Loading...</p></div></section>
+  <section id="shop"><h2>Shop</h2><p class="human-made shop-note">nothing in our store is made with generative AI. its all clip art, canva, and fb text tools. made by humans.</p><div id="merch-1" class="merch"><p class="center">Loading...</p></div></section>
   <div class="rhetoric" id="line-2" hidden></div>
   <div id="merch-2" class="merch"></div>
   <hr>
@@ -30,16 +36,18 @@
   <div id="clipart" class="clipart"></div>
 </main>
 <hr>
-<footer class="foot"><p id="footer-line">&copy; LASTHUMAN</p></footer>
+<footer class="foot"><p class="human-made">nothing in our store is made with generative AI. its all clip art, canva, and fb text tools. made by humans.</p><p id="footer-line">&copy; LASTHUMAN</p></footer>
 <script src="/news.js"></script>
 <script src="/ransom.js" defer></script>
 <script>
 // Words on this page come from store/config.json ("page"). Products come from store/catalog.json.
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const imgSrc = u => /^https?:/.test(u) ? u : '/' + u.replace(/^\//, '');
-// The home page alternates: his words, a pair of gear, his words, more gear, then the news with the rest of the gear under it.
-// His words are page.words in store/config.json, shown exactly as written. Gear comes in catalog order, each linking to its product page.
-const MERCH = [[0, 2], [2, 4], [4, Infinity]];
+// Shelf order. A product's "category" in catalog.json picks its shelf; anything else lands under More gear.
+const SHELVES = ['Tees', 'Hoodies', 'Crewnecks', 'Beanies & Caps', 'Stickers & Pins', 'Mugs & Totes', 'Posters & Phone Cases', 'Flags', 'Masks & Gaiters', 'Sweatsuits', 'Jackets', 'Jerseys', 'Hats'];
+// The home page alternates: a line of words, some shelves, another line, more shelves, then the news with the rest of the shelves under it.
+// The lines are page.words in store/config.json, shown exactly as written. Shelves are cut into three stretches by their place in SHELVES.
+const STRETCHES = [[0, 2], [2, 5], [5, Infinity]];
 
 renderNews(document.getElementById('news'), { count: 12, more: true });
 
@@ -49,7 +57,6 @@ fetch('/api/catalog').then(r => r.json()).then(data => {
   const words = (pg.words || []).filter(Boolean);
   document.getElementById('intro').innerHTML = `
     <h1>${esc(store.name || 'LASTHUMAN')}</h1>
-    <p class="center"><span class="uc"><span>UNDER CONSTRUCTION</span></span></p>
     ${pg.notice ? `<p class="notice">${esc(pg.notice)}</p>` : ''}
     ${words.length ? '' : '<p class="yours">[Your words here]</p>'}
     ${pg.banner ? `<img class="banner" src="${esc(imgSrc(pg.banner))}" alt="">` : ''}`;
@@ -62,9 +69,12 @@ fetch('/api/catalog').then(r => r.json()).then(data => {
   if (pg.news_title) document.getElementById('news-title').textContent = pg.news_title;
   if (pg.footer) document.getElementById('footer-line').textContent = pg.footer;
   const products = data.products || [];
-  MERCH.forEach(([from, to], i) => {
-    const items = products.slice(from, to);
-    document.getElementById('merch-' + (i + 1)).innerHTML = items.length ? gearTable(items) : '';
+  const shelves = SHELVES.map(name => ({ name, items: products.filter(p => p.category === name) }));
+  const rest = products.filter(p => !SHELVES.includes(p.category));
+  if (rest.length) shelves.push({ name: 'More gear', items: rest });
+  STRETCHES.forEach(([from, to], i) => {
+    document.getElementById('merch-' + (i + 1)).innerHTML = shelves.slice(from, to).filter(sh => sh.items.length)
+      .map(sh => `<h3 class="center ransom">${esc(sh.name)}</h3>${gearTable(sh.items)}`).join('');
   });
   document.getElementById('clipart').innerHTML = (pg.clipart || [])
     .map(u => `<img src="${esc(imgSrc(u))}" alt="" loading="lazy">`).join('');

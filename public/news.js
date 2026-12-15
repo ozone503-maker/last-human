@@ -52,13 +52,19 @@
   };
 
   // A table of gear. Used on the shop page and under the news.
+  // "from $X" only when a product's sizes have different prices (flags, t129u); otherwise the first variant's price as before.
+  function shelfPrice(p, v) {
+    const prices = (p.variants || []).filter(x => x.available !== false && x.price_cents > 0).map(x => x.price_cents);
+    const low = prices.length ? Math.min(...prices) : (v.price_cents || 0);
+    return prices.length && Math.max(...prices) !== low ? 'from ' + money(low) : money(v.price_cents || 0);
+  }
   window.gearTable = function (products) {
     const cell = p => {
       const v = (p.variants || []).find(x => x.available !== false) || (p.variants || [])[0] || {};
       const img = p.images && p.images.length
-        ? `<img src="${esc(imgSrc(p.images[0]))}" alt="${esc(p.title)}" loading="lazy">` : '<span class="slot">Picture coming</span>';
+        ? `<img src="${esc(imgSrc(p.images[0]))}" alt="${esc(p.title)}" loading="lazy">` : '<span class="slot">Design coming</span>';
       return `<td><a href="/product/${esc(p.id)}">${img}</a><a href="/product/${esc(p.id)}">${esc(p.title)}</a><br>`
-        + (p.coming_soon ? '<span class="soon">Coming soon</span>' : `<span class="price">${money(v.price_cents || 0)}</span>`) + '</td>';
+        + (p.coming_soon ? '<span class="soon">Coming soon</span>' : `<span class="price">${shelfPrice(p, v)}</span>`) + '</td>';
     };
     let rows = '';
     for (let i = 0; i < products.length; i += 2) rows += `<tr>${cell(products[i])}${products[i + 1] ? cell(products[i + 1]) : '<td></td>'}</tr>`;

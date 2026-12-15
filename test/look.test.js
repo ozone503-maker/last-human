@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 
 const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
 const PAGES = ['public/index.html', 'public/cart/index.html', 'public/confirmation/index.html',
-  'public/news/index.html', 'public/news/topic.html', 'api/product.js'];
+  'public/news/index.html', 'public/news/topic.html', 'public/store/index.html', 'api/product.js'];
 
 test('look: every page has the plain header and none of the old slogan strip', () => {
   for (const p of PAGES) {
@@ -32,7 +32,7 @@ test('look: every page header shows the C logo and headings get typewriter tiles
   for (const p of JSON.parse(read('store/catalog.json')).products) for (const i of p.images || []) assert.doesNotMatch(i, /^\/?art\/(skull-fist|fuck-ai|i-hate-ai)\.png$/, p.id);
 });
 
-test('look: the home page spreads the gear between his words and puts the news lower, every product has its drawn picture', () => {
+test('look: the home page spreads the gear between his words and puts the news lower, every coming-soon piece has its drawn picture', () => {
   const home = read('public/index.html');
   const at = id => home.indexOf(`id="${id}"`);
   for (const id of ['line-1', 'merch-1', 'line-2', 'merch-2', 'line-3', 'news', 'merch-3']) assert.ok(at(id) > 0, id);
@@ -41,7 +41,7 @@ test('look: the home page spreads the gear between his words and puts the news l
   assert.match(home, /<section id="shop">/);
   assert.match(home, /<p>\$\{esc\(l\)\}<\/p>/);
   const { products } = JSON.parse(read('store/catalog.json'));
-  for (const p of products) {
+  for (const p of products.filter(x => x.coming_soon)) {
     assert.equal(p.images.length, 1, p.id);
     assert.match(p.images[0], /^art\/merch\/mon-afternoon-lasthuman-[a-z-]+\.png$/, p.id);
     readFileSync(new URL('../public/' + p.images[0], import.meta.url));
