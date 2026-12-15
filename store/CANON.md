@@ -12,9 +12,9 @@ White type on black, centered, no graphics. Recreated as type-only print files w
 
 | Design | Font used |
 |---|---|
-| FUCK / ROBOTS | Montserrat Light |
+| FUCK / ROBOTS | Montserrat Medium (was Light; Jessie approved a heavier weight, t126u, because Light read grey on the mockups) |
 | I only work / with humans | Nunito ExtraBold |
-| REAL / AUTHOR | Montserrat Light |
+| REAL / AUTHOR | Montserrat Medium (was Light; Jessie approved a heavier weight, t126u, because Light read grey on the mockups) |
 | FUCK AI | Montserrat ExtraBold |
 | I know that's / not your / real face | Abril Fatface |
 | REAL / ARTIST | Barlow Condensed Medium |
@@ -24,7 +24,7 @@ Ink: white ink on black, grey and red garments; black ink on white. Stickers, pi
 
 ## Extra slogans by merch (PENDING Jessie's approval)
 
-- "NO MASTERS / NO ALGORITHMS" (tee), pending
+- "NO MASTERS / NO ALGORITHMS" (tee), pending. Montserrat Medium and larger (t126u); still pending approval.
 - "100% human made / 0% prompted" (tee), pending
 - "DON'T COMPLY / WITH THE ROBOTS" (tee), pending
 - "Made by my / own two hands" (tee), pending
