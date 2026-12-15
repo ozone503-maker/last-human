@@ -25,7 +25,7 @@ export async function GET(request) {
   const first = buyable[0] || variants[0] || {};
   const soon = product.coming_soon || product.draft || !buyable.length;
   const pics = (product.images || []).map(src => `<img src="${esc(img(src))}" alt="${esc(product.title)}">`).join('')
-    || '<span class="slot">Picture coming</span>';
+    || '<span class="slot">Design coming</span>';
   const options = !soon && buyable.length > 1
     ? `<label for="sku">Size</label><select id="sku">${buyable.map(v => `<option value="${esc(v.sku)}">${esc(v.title)} (${money(v.price_cents)})</option>`).join('')}</select>`
     : '';
@@ -41,7 +41,7 @@ export async function GET(request) {
   const pairsHtml = pairs.length
     ? `<h2>Goes with it</h2><table class="shelf"><tr>${pairs.map(p => {
         const v = (p.variants || []).find(x => x.active !== false) || (p.variants || [])[0] || {};
-        const pic = (p.images || [])[0] ? `<img src="${esc(img(p.images[0]))}" alt="${esc(p.title)}" loading="lazy">` : '<span class="slot">Picture coming</span>';
+        const pic = (p.images || [])[0] ? `<img src="${esc(img(p.images[0]))}" alt="${esc(p.title)}" loading="lazy">` : '<span class="slot">Design coming</span>';
         return `<td><a href="/product/${esc(p.id)}">${pic}</a><a href="/product/${esc(p.id)}">${esc(p.title)}</a><br><span class="price">${v.price_cents ? money(v.price_cents) : ''}</span></td>`;
       }).join('')}</tr></table>`
     : '';
