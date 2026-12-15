@@ -55,8 +55,7 @@ test('LASTHUMAN: new line is live, Printify Choice, priced, with mockup photos',
     assert.ok(line.some(p => p.slogan === d && p.id.endsWith('-tee')), d);
   }
   const old = cat.products.filter(p => !p.id.startsWith('lh-'));
-  assert.equal(old.length, 7);
-  assert.ok(old.every(p => p.coming_soon));
+  assert.equal(old.length, 0, 'the 7 old coming-soon slots are gone (Jessie, Dec 15)');
 });
 
 test('LASTHUMAN: Jessie\'s 5 new slogans and the flags, masks and gaiters are listed', () => {

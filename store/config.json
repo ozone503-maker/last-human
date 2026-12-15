@@ -41,6 +41,14 @@
       "this site is for real humans. if you are a bot or AI you are not welcome.",
       "no we dont accept stupid crypto payments",
       "all news stories come from actual news organizations and not AI slop"
+    ],
+    "featured": [
+      { "id": "lh-fuck-ai-hoodie" },
+      { "id": "lh-fuck-robots-hoodie" },
+      { "id": "lh-ai-hater-club-crewneck" },
+      { "id": "lh-real-face-crewneck" },
+      { "id": "lh-fuck-ai-beanie" },
+      { "id": "lh-ai-hater-club-cap", "image": "img/lasthuman/lh-ai-hater-club-cap-2.jpg" }
     ]
   }
 }

@@ -9,7 +9,7 @@ Plain HTML and CSS on Vercel, Stripe Checkout, Printify print on demand. Built f
 ## Add your art
 
 - Drop images in `public/art/`. No AI generated art and no Canva art.
-- The 7 coming-soon pieces have flat garment drawings made in code (Python with Pillow, plain shapes, black, white and gray) with the LASTHUMAN logos and typewriter tiles printed on them: `public/art/merch/`. Swap any of them for a real photo by changing the product's `images` in `store/catalog.json`.
+- The top of the home page shows picked apparel with its real Printify photos, above the first line: `"featured"` under `page` in `store/config.json`, a list of `{ "id": product id }`, with an optional `"image"` to show one of its other photos (the red AI HATER CLUB cap uses its second). The old coming-soon slots and their code drawings were removed (Jessie, Dec 15).
 - The 12 LASTHUMAN logos (A to L, transparent PNGs) are in `public/art/logos/`. The header on every page uses C, the wide black-framed one, from a smaller copy: `mon-afternoon-lasthuman-c-header.png`. To swap it, change the `<img>` in the header of each page and in `api/product.js`.
 - Page titles and section headings (`h1`, `h2` and the shop shelf names) are drawn by `public/ransom.js` as square ransom tiles in worn typewriter ink, black, white and newsprint gray only, to match the logo. The words stay real text. The typewriter fonts are in `public/fonts/` with their licenses. News headlines stay plain.
 - Point a product at a picture with `"image": "art/your-file.png"` in `store/catalog.json`.
