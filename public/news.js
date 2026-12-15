@@ -56,7 +56,7 @@
     const cell = p => {
       const v = (p.variants || []).find(x => x.available !== false) || (p.variants || [])[0] || {};
       const img = p.images && p.images.length
-        ? `<img src="${esc(imgSrc(p.images[0]))}" alt="${esc(p.title)}" loading="lazy">` : '<span class="slot">Picture coming</span>';
+        ? `<img src="${esc(imgSrc(p.images[0]))}" alt="${esc(p.title)}" loading="lazy">` : '<span class="slot">Design coming</span>';
       return `<td><a href="/product/${esc(p.id)}">${img}</a><a href="/product/${esc(p.id)}">${esc(p.title)}</a><br>`
         + (p.coming_soon ? '<span class="soon">Coming soon</span>' : `<span class="price">${money(v.price_cents || 0)}</span>`) + '</td>';
     };
