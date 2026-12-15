@@ -45,10 +45,10 @@
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const imgSrc = u => /^https?:/.test(u) ? u : '/' + u.replace(/^\//, '');
 // Shelf order. A product's "category" in catalog.json picks its shelf; anything else lands under More gear.
-const SHELVES = ['Tees', 'Hoodies', 'Crewnecks', 'Beanies & Caps', 'Stickers & Pins', 'Mugs & Totes', 'Posters & Phone Cases', 'Flags', 'Masks & Gaiters', 'Sweatsuits', 'Jackets', 'Jerseys', 'Hats'];
+const SHELVES = ['Tees', 'Hoodies', 'Crewnecks', 'Beanies & Caps', 'Stickers & Pins', 'Bumper Stickers', 'Mugs & Totes', 'Posters & Phone Cases', 'Flags', 'Masks & Gaiters', 'Sweatsuits', 'Jackets', 'Jerseys', 'Hats'];
 // The home page alternates: a line of words, some shelves, another line, more shelves, then the news with the rest of the shelves under it.
 // The lines are page.words in store/config.json, shown exactly as written. Shelves are cut into three stretches by their place in SHELVES.
-const STRETCHES = [[0, 2], [2, 5], [5, Infinity]];
+const STRETCHES = [[0, 2], [2, 6], [6, Infinity]];
 
 renderNews(document.getElementById('news'), { count: 12, more: true });
 
