@@ -23,10 +23,15 @@ test('LASTHUMAN: the statement is near the top of the shop on /store; the home p
 });
 
 test('LASTHUMAN: share image tags on the home, store, cart and confirmation pages', () => {
-  for (const p of ['public/index.html', 'public/store/index.html', 'public/cart/index.html', 'public/confirmation/index.html']) {
-    assert.match(read(p), /og:image" content="https:\/\/lasthuman\.shop\/img\/lasthuman\/store-share-og-1200x630\.jpg"/, p);
+  for (const p of ['public/index.html', 'public/store/index.html', 'public/cart/index.html', 'public/confirmation/index.html', 'public/news/index.html', 'public/news/topic.html']) {
+    const s = read(p);
+    assert.match(s, /og:image" content="https:\/\/lasthuman\.shop\/img\/lasthuman\/share-square-1200\.png"/, p);
+    assert.match(s, /og:image:width" content="1200">\n<meta property="og:image:height" content="1200">/, p);
+    assert.match(s, /<link rel="apple-touch-icon" href="\/apple-touch-icon\.png">/, p);
   }
-  assert.ok(existsSync(new URL('../public/img/lasthuman/store-share-og-1200x630.jpg', import.meta.url)));
+  assert.match(read('api/product.js'), /<link rel="apple-touch-icon" href="\/apple-touch-icon\.png">/);
+  assert.ok(existsSync(new URL('../public/img/lasthuman/share-square-1200.png', import.meta.url)));
+  assert.ok(existsSync(new URL('../public/apple-touch-icon.png', import.meta.url)));
 });
 
 test('LASTHUMAN: new line is live, Printify Choice, priced, with mockup photos', () => {
