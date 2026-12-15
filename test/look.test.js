@@ -29,5 +29,21 @@ test('look: every page header shows the C logo and headings get typewriter tiles
   const js = read('public/ransom.js');
   assert.match(js, /const SELECT = 'h1, h2, \.ransom'/);
   for (const f of ['public/ransom.js', 'public/store.css']) assert.doesNotMatch(read(f), /#ff[0-9a-f]{2}00|#ffff99|#ffef8a|#cc0000|#d40000|\bred\b|\byellow\b/i, f);
-  for (const p of JSON.parse(read('store/catalog.json')).products) for (const i of p.images || []) assert.doesNotMatch(i, /skull-fist|fuck-ai|i-hate-ai/, p.id);
+  for (const p of JSON.parse(read('store/catalog.json')).products) for (const i of p.images || []) assert.doesNotMatch(i, /^\/?art\/(skull-fist|fuck-ai|i-hate-ai)\.png$/, p.id);
+});
+
+test('look: the home page spreads the gear between his words and puts the news lower, every product has its drawn picture', () => {
+  const home = read('public/index.html');
+  const at = id => home.indexOf(`id="${id}"`);
+  for (const id of ['line-1', 'merch-1', 'line-2', 'merch-2', 'line-3', 'news', 'merch-3']) assert.ok(at(id) > 0, id);
+  assert.ok(at('line-1') < at('merch-1') && at('merch-1') < at('line-2') && at('line-2') < at('merch-2')
+    && at('merch-2') < at('line-3') && at('line-3') < at('news') && at('news') < at('merch-3'));
+  assert.match(home, /<section id="shop">/);
+  assert.match(home, /<p>\$\{esc\(l\)\}<\/p>/);
+  const { products } = JSON.parse(read('store/catalog.json'));
+  for (const p of products) {
+    assert.equal(p.images.length, 1, p.id);
+    assert.match(p.images[0], /^art\/merch\/mon-afternoon-lasthuman-[a-z-]+\.png$/, p.id);
+    readFileSync(new URL('../public/' + p.images[0], import.meta.url));
+  }
 });

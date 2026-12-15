@@ -128,3 +128,13 @@ h1 .tw { font-size: 30px; }
 h2 .tw { font-size: 21px; }
 h3 .tw { font-size: 16px; }
 @media (max-width: 480px) { h1 .tw { font-size: 21px; } h2 .tw { font-size: 17px; } }
+
+/* His words on the home page, between the gear: white typewriter text on a black strip. */
+.rhetoric { background: #000; color: #fff; border: 3px double #fff; outline: 2px solid #000; margin: 14px 0; padding: 12px 14px; text-align: center; font-family: 'Special Elite', 'Courier New', monospace; font-size: 22px; line-height: 1.35; }
+.rhetoric p { margin: 0; }
+.rhetoric p + p { margin-top: 10px; }
+.merch table.shelf td img { max-height: 280px; }
+@media (max-width: 480px) {
+  .rhetoric { font-size: 17px; padding: 10px; }
+  .merch table.shelf td img { max-height: 170px; }
+}

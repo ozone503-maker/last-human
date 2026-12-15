@@ -16,13 +16,17 @@
 <hr>
 <main>
   <div id="intro"><h1>LASTHUMAN</h1></div>
+  <div class="rhetoric" id="line-1" hidden></div>
+  <section id="shop"><h2>Shop</h2><div id="merch-1" class="merch"><p class="center">Loading...</p></div></section>
+  <div class="rhetoric" id="line-2" hidden></div>
+  <div id="merch-2" class="merch"></div>
   <hr>
+  <div class="rhetoric" id="line-3" hidden></div>
   <h2 id="news-title">News</h2>
   <div id="news" class="news"></div>
+  <div id="merch-3" class="merch"></div>
   <hr>
   <nav id="topics" class="topics" aria-label="News topics"></nav>
-  <hr>
-  <section id="shop"><h2>Shop</h2><div id="shelves"><p class="center">Loading...</p></div></section>
   <div id="clipart" class="clipart"></div>
 </main>
 <hr>
@@ -33,8 +37,9 @@
 // Words on this page come from store/config.json ("page"). Products come from store/catalog.json.
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const imgSrc = u => /^https?:/.test(u) ? u : '/' + u.replace(/^\//, '');
-// Shelf order. A product's "category" in catalog.json picks its shelf; anything else lands under More gear.
-const SHELVES = ['Hoodies', 'Sweatsuits', 'Jackets', 'Jerseys', 'Hats'];
+// The home page alternates: his words, a pair of gear, his words, more gear, then the news with the rest of the gear under it.
+// His words are page.words in store/config.json, shown exactly as written. Gear comes in catalog order, each linking to its product page.
+const MERCH = [[0, 2], [2, 4], [4, Infinity]];
 
 renderNews(document.getElementById('news'), { count: 12, more: true });
 
@@ -43,21 +48,27 @@ fetch('/api/catalog').then(r => r.json()).then(data => {
   const pg = store.page || {};
   const words = (pg.words || []).filter(Boolean);
   document.getElementById('intro').innerHTML = `
-    <h1>${esc(pg.headline || store.name || 'LASTHUMAN')}</h1>
+    <h1>${esc(store.name || 'LASTHUMAN')}</h1>
     <p class="center"><span class="uc"><span>UNDER CONSTRUCTION</span></span></p>
     ${pg.notice ? `<p class="notice">${esc(pg.notice)}</p>` : ''}
-    ${words.length ? `<div class="words">${words.map(l => `<p>${esc(l)}</p>`).join('')}</div>` : '<p class="yours">[Your words here]</p>'}
+    ${words.length ? '' : '<p class="yours">[Your words here]</p>'}
     ${pg.banner ? `<img class="banner" src="${esc(imgSrc(pg.banner))}" alt="">` : ''}`;
+  // One line between each stretch of gear; any extra lines go with the last one, above the news.
+  [words.slice(0, 1), words.slice(1, 2), words.slice(2)].forEach((ls, i) => {
+    const el = document.getElementById('line-' + (i + 1));
+    el.innerHTML = ls.map(l => `<p>${esc(l)}</p>`).join('');
+    el.hidden = !ls.length;
+  });
   if (pg.news_title) document.getElementById('news-title').textContent = pg.news_title;
   if (pg.footer) document.getElementById('footer-line').textContent = pg.footer;
-  const shelves = SHELVES.map(name => ({ name, items: data.products.filter(p => p.category === name) }));
-  const rest = data.products.filter(p => !SHELVES.includes(p.category));
-  if (rest.length) shelves.push({ name: 'More gear', items: rest });
-  document.getElementById('shelves').innerHTML = shelves.filter(s => s.items.length)
-    .map(s => `<h3 class="center ransom">${esc(s.name)}</h3>${gearTable(s.items)}`).join('');
+  const products = data.products || [];
+  MERCH.forEach(([from, to], i) => {
+    const items = products.slice(from, to);
+    document.getElementById('merch-' + (i + 1)).innerHTML = items.length ? gearTable(items) : '';
+  });
   document.getElementById('clipart').innerHTML = (pg.clipart || [])
     .map(u => `<img src="${esc(imgSrc(u))}" alt="" loading="lazy">`).join('');
-}).catch(() => { document.getElementById('shelves').textContent = 'The shop did not load. Refresh the page to try again.'; });
+}).catch(() => { document.getElementById('merch-1').textContent = 'The shop did not load. Refresh the page to try again.'; });
 </script>
 <script src="/cart.js" defer></script>
 <script src="/signup.js" defer></script>
