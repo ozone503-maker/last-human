@@ -1,4 +1,4 @@
-// Email list signup, added at the bottom of the shop page. Posts to /api/subscribe.
+// Email list signup, added at the bottom of the home page, under the gear and the news. Posts to /api/subscribe.
 (function () {
   var main = document.getElementById('shop');
   if (!main || document.querySelector('.signup')) return;
@@ -13,7 +13,8 @@
     '<button type="submit">Sign up</button>' +
     '<small>By signing up you agree to get LASTHUMAN emails. Unsubscribe anytime.</small>' +
     '<p class="signup-msg" role="status" aria-live="polite"></p>';
-  main.parentNode.insertBefore(form, main.nextSibling);
+  var after = document.getElementById('clipart') || main;
+  after.parentNode.insertBefore(form, after.nextSibling);
   var msg = form.querySelector('.signup-msg');
   form.addEventListener('submit', function (e) {
     e.preventDefault();

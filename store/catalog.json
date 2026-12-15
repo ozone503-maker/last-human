@@ -9085,7 +9085,9 @@
       "type": "Apparel",
       "category": "Hoodies",
       "description": "Pullover hoodie.",
-      "images": [],
+      "images": [
+        "art/merch/mon-afternoon-lasthuman-pullover-hoodie.png"
+      ],
       "pairs": [
         "i-hate-ai-crewneck",
         "lasthuman-trucker-hat"
@@ -9132,7 +9134,9 @@
       "type": "Apparel",
       "category": "Hoodies",
       "description": "Pullover hoodie. FUCK AI print on the front.",
-      "images": [],
+      "images": [
+        "art/merch/mon-afternoon-lasthuman-fuck-ai-hoodie.png"
+      ],
       "pairs": [
         "resistance-issue-hoodie",
         "lasthuman-trucker-hat"
@@ -9179,7 +9183,9 @@
       "type": "Apparel",
       "category": "Sweatsuits",
       "description": "Crewneck sweatshirt. I HATE AI print on the front.",
-      "images": [],
+      "images": [
+        "art/merch/mon-afternoon-lasthuman-i-hate-ai-crewneck.png"
+      ],
       "pairs": [
         "lasthuman-sweatpants",
         "fuck-ai-hoodie"
@@ -9220,7 +9226,9 @@
       "type": "Apparel",
       "category": "Sweatsuits",
       "description": "Fleece sweatpants with the LASTHUMAN logo.",
-      "images": [],
+      "images": [
+        "art/merch/mon-afternoon-lasthuman-lasthuman-sweatpants.png"
+      ],
       "pairs": [
         "i-hate-ai-crewneck"
       ],
@@ -9260,7 +9268,9 @@
       "type": "Apparel",
       "category": "Jackets",
       "description": "Zip track jacket with the LASTHUMAN logo.",
-      "images": [],
+      "images": [
+        "art/merch/mon-afternoon-lasthuman-lasthuman-track-jacket.png"
+      ],
       "pairs": [
         "lasthuman-sweatpants"
       ],
@@ -9300,7 +9310,9 @@
       "type": "Apparel",
       "category": "Jerseys",
       "description": "Football jersey with the LASTHUMAN logo.",
-      "images": [],
+      "images": [
+        "art/merch/mon-afternoon-lasthuman-lasthuman-jersey.png"
+      ],
       "pairs": [
         "lasthuman-trucker-hat"
       ],
@@ -9340,7 +9352,9 @@
       "type": "Apparel",
       "category": "Hats",
       "description": "Snapback trucker hat with the LASTHUMAN logo.",
-      "images": [],
+      "images": [
+        "art/merch/mon-afternoon-lasthuman-lasthuman-trucker-hat.png"
+      ],
       "pairs": [
         "resistance-issue-hoodie"
       ],

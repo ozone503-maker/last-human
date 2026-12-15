@@ -50,7 +50,7 @@ const KEY = 'lh-admin-token';
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const money = (c, cur) => c == null ? '' : new Intl.NumberFormat('en-US', { style: 'currency', currency: (cur || 'usd').toUpperCase() }).format(c / 100);
-const hst = ms => ms ? new Intl.DateTimeFormat('en-US', { timeZone: 'Pacific/Honolulu', dateStyle: 'medium', timeStyle: 'short' }).format(new Date(ms)) : '';
+const hst = ms => ms ? new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeStyle: 'short' }).format(new Date(ms)) : '';
 const tag = s => s ? `<span class="tag ${esc(s)}">${esc(s.replace(/_/g, ' '))}</span>` : '';
 let orders = [];
 const token = () => sessionStorage.getItem(KEY) || '';
