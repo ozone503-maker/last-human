@@ -45,10 +45,10 @@
     "featured": [
       { "id": "lh-fuck-ai-hoodie" },
       { "id": "lh-fuck-robots-hoodie" },
-      { "id": "lh-ai-hater-club-crewneck" },
+      { "id": "lh-real-artist-hoodie", "image": "img/lasthuman/lh-real-artist-hoodie-2.jpg" },
       { "id": "lh-real-face-crewneck" },
       { "id": "lh-fuck-ai-beanie" },
-      { "id": "lh-ai-hater-club-cap", "image": "img/lasthuman/lh-ai-hater-club-cap-2.jpg" }
+      { "id": "lh-real-artist-tee", "image": "img/lasthuman/lh-real-artist-tee-3.jpg" }
     ]
   }
 }
