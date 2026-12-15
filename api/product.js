@@ -47,7 +47,7 @@ export async function GET(request) {
     : '';
 
   const name = config.name || 'Shop';
-  const ogSrc = (product.images || [])[0] ? img(product.images[0]) : '/img/lasthuman/store-share-og-1200x630.jpg';
+  const ogSrc = (product.images || [])[0] ? img(product.images[0]) : '/img/lasthuman/share-square-1200.png';
   const ogImage = `<meta property="og:image" content="${esc(/^https?:/.test(ogSrc) ? ogSrc : 'https://lasthuman.shop' + ogSrc)}">\n<meta name="twitter:card" content="summary_large_image">`;
   const html = `<!doctype html>
 <html lang="en"><head>
@@ -56,6 +56,7 @@ export async function GET(request) {
 <meta name="description" content="${esc((product.description || '').slice(0, 160))}">
 <meta property="og:title" content="${esc(product.title)}">
 ${ogImage}
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/store.css">
 </head>
 <body>
