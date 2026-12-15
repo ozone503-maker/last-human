@@ -38,13 +38,15 @@ test('look: the home page opens with real apparel photos, then spreads the gear 
   for (const id of ['featured', 'line-1', 'merch-1', 'line-2', 'merch-2', 'line-3', 'news', 'merch-3']) assert.ok(at(id) > 0, id);
   assert.ok(at('featured') < at('line-1') && at('line-1') < at('merch-1') && at('merch-1') < at('line-2') && at('line-2') < at('merch-2')
     && at('merch-2') < at('line-3') && at('line-3') < at('news') && at('news') < at('merch-3'));
-  assert.match(home, /<section id="shop">/);
+  assert.doesNotMatch(home, /id="shop"|SHELVES|id="shelves"/, 'the full shop lives on /store only (Jessie, Dec 15)');
+  assert.match(read('public/store/index.html'), /<section id="shop">/);
   assert.match(home, /<p>\$\{esc\(l\)\}<\/p>/);
   const { products } = JSON.parse(read('store/catalog.json'));
   assert.equal(products.filter(x => x.coming_soon).length, 0, 'no coming-soon slots (Jessie, Dec 15)');
   const featured = JSON.parse(read('store/config.json')).page.featured;
-  assert.ok(featured.length >= 4);
-  const APPAREL = ['Tees', 'Hoodies', 'Crewnecks', 'Beanies & Caps'];
+  assert.equal(featured.length, 4, 'four picks at the top');
+  const APPAREL = ['Tees', 'Hoodies', 'Crewnecks', 'Beanies & Caps', 'Masks & Gaiters'];
+  assert.equal(new Set(featured.map(f => products.find(x => x.id === f.id).category)).size, 4, 'an assortment, one of each kind (Jessie, Dec 15)');
   for (const f of featured) {
     const p = products.find(x => x.id === f.id);
     assert.ok(p, f.id);

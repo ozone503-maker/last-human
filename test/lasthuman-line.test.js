@@ -14,11 +14,12 @@ test('LASTHUMAN: Jessie\'s made-by-humans statement is in every footer, exactly 
   }
 });
 
-test('LASTHUMAN: the statement is near the top of the shop, and /store matches the home page', () => {
+test('LASTHUMAN: the statement is near the top of the shop on /store; the home page is not the shop (Jessie, Dec 15)', () => {
+  const store = read('public/store/index.html');
+  assert.ok(store.includes(`<h2>Shop</h2><p class="human-made shop-note">${S}</p>`));
   const home = read('public/index.html');
-  assert.ok(home.includes(`<h2>Shop</h2><p class="human-made shop-note">${S}</p>`));
-  const store = read('public/store/index.html').replace('\n<link rel="canonical" href="https://lasthuman.shop/store">', '');
-  assert.equal(store, home);
+  assert.doesNotMatch(home, /id="shop"|SHELVES|id="shelves"/);
+  assert.match(home, /href="\/store"/);
 });
 
 test('LASTHUMAN: share image tags on the home, store, cart and confirmation pages', () => {
@@ -69,7 +70,7 @@ test('LASTHUMAN: Jessie\'s 5 new slogans and the flags, masks and gaiters are li
   for (const kind of ['flag', 'mask', 'gaiter']) {
     assert.equal(line.filter(p => p.id.endsWith('-' + kind)).length, 3, kind);
   }
-  const shelves = read('public/index.html');
+  const shelves = read('public/store/index.html');
   assert.ok(shelves.includes("'Flags'") && shelves.includes("'Masks & Gaiters'"));
 });
 
@@ -138,6 +139,6 @@ test('LASTHUMAN: bumper stickers for the 12 approved slogans only, Printify Choi
   for (const d of ['NO MASTERS NO ALGORITHMS', '100% human made 0% prompted', "DON'T COMPLY WITH THE ROBOTS", 'Made by my own two hands']) {
     assert.ok(!bumpers.some(p => p.slogan === d), d + ' is still pending approval');
   }
-  const home = read('public/index.html');
+  const home = read('public/store/index.html');
   assert.ok(home.indexOf("'Stickers & Pins', 'Bumper Stickers'") > 0, 'Bumper Stickers shelf sits right after Stickers & Pins');
 });
