@@ -43,12 +43,14 @@
       "all news stories come from actual news organizations and not AI slop"
     ],
     "featured": [
-      { "id": "lh-fuck-ai-hoodie" },
-      { "id": "lh-fuck-robots-hoodie" },
-      { "id": "lh-real-artist-hoodie", "image": "img/lasthuman/lh-real-artist-hoodie-2.jpg" },
-      { "id": "lh-real-face-crewneck" },
-      { "id": "lh-fuck-ai-beanie" },
-      { "id": "lh-real-artist-tee", "image": "img/lasthuman/lh-real-artist-tee-3.jpg" }
+      { "id": "lh-fuck-robots-hoodie", "image": "img/lasthuman/lh-fuck-robots-hoodie-1.jpg" },
+      { "id": "lh-real-artist-tee", "image": "img/lasthuman/lh-real-artist-tee-3.jpg" },
+      { "id": "lh-fuck-ai-beanie", "image": "img/lasthuman/lh-fuck-ai-beanie-1.jpg" },
+      { "id": "lh-fuck-ai-mask", "image": "img/lasthuman/lh-fuck-ai-mask-3.jpg" }
+    ],
+    "between": [
+      [{ "id": "lh-real-artist-hoodie", "image": "img/lasthuman/lh-real-artist-hoodie-2.jpg" }, { "id": "lh-real-face-crewneck" }],
+      [{ "id": "lh-fuck-ai-bumper" }, { "id": "lh-ai-hater-club-cap" }]
     ]
   }
 }

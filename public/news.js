@@ -77,7 +77,7 @@
     fetch('/api/catalog').then(r => r.json()).then(d => {
       const products = (d.products || []).slice(0, count);
       if (!products.length) return;
-      el.innerHTML = `<hr><h2>Shop</h2>${gearTable(products)}<p class="more-news"><a href="/#shop">All gear</a></p>`;
+      el.innerHTML = `<hr><h2>Shop</h2>${gearTable(products)}<p class="more-news"><a href="/store">All gear</a></p>`;
     }).catch(() => {});
   };
 
