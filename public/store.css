@@ -116,3 +116,7 @@ table.stories h3 { font-size: 17px; margin: 0 0 4px; }
 .rn-gap { display: inline-block; width: .35em; overflow: hidden; }
 .logo .rn { padding: 0 .1em; }
 h1, h2, .ransom { line-height: 1.5; }
+
+/* Jessie's statement (t116u), shown near the top of the shop and in the footer on every page. */
+.human-made { text-align: center; font-weight: bold; margin: 8px auto; max-width: 560px; }
+.foot .human-made { font-size: 15px; }

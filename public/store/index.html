@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LASTHUMAN</title>
+<link rel="canonical" href="https://lasthuman.shop/store">
+<meta name="description" content="LASTHUMAN. Hoodies, sweatsuits, jackets, hats and jerseys.">
+<meta property="og:title" content="LASTHUMAN">
+<meta property="og:description" content="Hoodies, sweatsuits, jackets, hats and jerseys.">
+<meta property="og:image" content="https://lasthuman.shop/img/lasthuman/store-share-og-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LASTHUMAN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lasthuman.shop/img/lasthuman/store-share-og-1200x630.jpg">
+<link rel="stylesheet" href="/store.css">
+</head>
+<body>
+<a class="skip" href="#shop">Skip to the shop</a>
+<header class="head">
+  <a class="logo" href="/">LASTHUMAN</a>
+  <nav>[ <a href="/">Home</a> | <a href="/news/">News</a> | <a href="/#shop">Shop</a> | <a href="/cart/">Cart</a> ]</nav>
+</header>
+<hr>
+<main>
+  <div id="intro"><h1>LASTHUMAN</h1></div>
+  <hr>
+  <h2 id="news-title">News</h2>
+  <div id="news" class="news"></div>
+  <hr>
+  <nav id="topics" class="topics" aria-label="News topics"></nav>
+  <hr>
+  <section id="shop"><h2>Shop</h2><p class="human-made shop-note">nothing in our store is made with generative AI. its all clip art, canva, and fb text tools. made by humans.</p><div id="shelves"><p class="center">Loading...</p></div></section>
+  <div id="clipart" class="clipart"></div>
+</main>
+<hr>
+<footer class="foot"><p class="human-made">nothing in our store is made with generative AI. its all clip art, canva, and fb text tools. made by humans.</p><p id="footer-line">&copy; LASTHUMAN</p></footer>
+<script src="/news.js"></script>
+<script src="/ransom.js" defer></script>
+<script>
+// Words on this page come from store/config.json ("page"). Products come from store/catalog.json.
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const imgSrc = u => /^https?:/.test(u) ? u : '/' + u.replace(/^\//, '');
+// Shelf order. A product's "category" in catalog.json picks its shelf; anything else lands under More gear.
+const SHELVES = ['Tees', 'Hoodies', 'Crewnecks', 'Beanies & Caps', 'Stickers & Pins', 'Mugs & Totes', 'Posters & Phone Cases', 'Sweatsuits', 'Jackets', 'Jerseys', 'Hats'];
+
+renderNews(document.getElementById('news'), { count: 12, more: true });
+
+fetch('/api/catalog').then(r => r.json()).then(data => {
+  const store = data.store || {};
+  const pg = store.page || {};
+  const words = (pg.words || []).filter(Boolean);
+  document.getElementById('intro').innerHTML = `
+    <h1>${esc(pg.headline || store.name || 'LASTHUMAN')}</h1>
+    <p class="center"><span class="uc"><span>UNDER CONSTRUCTION</span></span></p>
+    ${pg.notice ? `<p class="notice">${esc(pg.notice)}</p>` : ''}
+    ${words.length ? `<div class="words">${words.map(l => `<p>${esc(l)}</p>`).join('')}</div>` : '<p class="yours">[Your words here]</p>'}
+    ${pg.banner ? `<img class="banner" src="${esc(imgSrc(pg.banner))}" alt="">` : ''}`;
+  if (pg.news_title) document.getElementById('news-title').textContent = pg.news_title;
+  if (pg.footer) document.getElementById('footer-line').textContent = pg.footer;
+  const shelves = SHELVES.map(name => ({ name, items: data.products.filter(p => p.category === name) }));
+  const rest = data.products.filter(p => !SHELVES.includes(p.category));
+  if (rest.length) shelves.push({ name: 'More gear', items: rest });
+  document.getElementById('shelves').innerHTML = shelves.filter(s => s.items.length)
+    .map(s => `<h3 class="center ransom">${esc(s.name)}</h3>${gearTable(s.items)}`).join('');
+  document.getElementById('clipart').innerHTML = (pg.clipart || [])
+    .map(u => `<img src="${esc(imgSrc(u))}" alt="" loading="lazy">`).join('');
+}).catch(() => { document.getElementById('shelves').textContent = 'The shop did not load. Refresh the page to try again.'; });
+</script>
+<script src="/cart.js" defer></script>
+<script src="/signup.js" defer></script>
+</body></html>

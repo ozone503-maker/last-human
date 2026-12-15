@@ -27,7 +27,7 @@ export async function GET(request) {
   const pics = (product.images || []).map(src => `<img src="${esc(img(src))}" alt="${esc(product.title)}">`).join('')
     || '<span class="slot">Design coming</span>';
   const options = !soon && buyable.length > 1
-    ? `<label for="sku">Size</label><select id="sku">${buyable.map(v => `<option value="${esc(v.sku)}">${esc(v.title)} (${money(v.price_cents)})</option>`).join('')}</select>`
+    ? `<label for="sku">${esc(product.option_label || "Size")}</label><select id="sku">${buyable.map(v => `<option value="${esc(v.sku)}">${esc(v.title)} (${money(v.price_cents)})</option>`).join('')}</select>`
     : '';
   const action = soon ? '<span class="soon">Coming soon</span>'
     : `<button class="add" type="button" data-add-sku="${esc(first.sku)}">Add to cart</button>`;
@@ -47,7 +47,8 @@ export async function GET(request) {
     : '';
 
   const name = config.name || 'Shop';
-  const ogImage = (product.images || [])[0] ? `<meta property="og:image" content="${esc(img(product.images[0]))}">` : '';
+  const ogSrc = (product.images || [])[0] ? img(product.images[0]) : '/img/lasthuman/store-share-og-1200x630.jpg';
+  const ogImage = `<meta property="og:image" content="${esc(/^https?:/.test(ogSrc) ? ogSrc : 'https://lasthuman.shop' + ogSrc)}">\n<meta name="twitter:card" content="summary_large_image">`;
   const html = `<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -78,7 +79,7 @@ ${ogImage}
 ${pairsHtml}
 <hr>
 <nav id="topics" class="topics" aria-label="News topics"></nav>
-<footer class="foot"><p><a href="/">Back to the shop</a></p><p>&copy; ${esc(name)}</p></footer>
+<footer class="foot"><p class="human-made">nothing in our store is made with generative AI. its all clip art, canva, and fb text tools. made by humans.</p><p><a href="/">Back to the shop</a></p><p>&copy; ${esc(name)}</p></footer>
 <script>
 const sel = document.getElementById('sku');
 const btn = document.querySelector('.add');
