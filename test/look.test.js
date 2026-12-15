@@ -32,18 +32,25 @@ test('look: every page header shows the C logo and headings get typewriter tiles
   for (const p of JSON.parse(read('store/catalog.json')).products) for (const i of p.images || []) assert.doesNotMatch(i, /^\/?art\/(skull-fist|fuck-ai|i-hate-ai)\.png$/, p.id);
 });
 
-test('look: the home page spreads the gear between his words and puts the news lower, every coming-soon piece has its drawn picture', () => {
+test('look: the home page opens with real apparel photos, then spreads the gear between his words and puts the news lower', () => {
   const home = read('public/index.html');
   const at = id => home.indexOf(`id="${id}"`);
-  for (const id of ['line-1', 'merch-1', 'line-2', 'merch-2', 'line-3', 'news', 'merch-3']) assert.ok(at(id) > 0, id);
-  assert.ok(at('line-1') < at('merch-1') && at('merch-1') < at('line-2') && at('line-2') < at('merch-2')
+  for (const id of ['featured', 'line-1', 'merch-1', 'line-2', 'merch-2', 'line-3', 'news', 'merch-3']) assert.ok(at(id) > 0, id);
+  assert.ok(at('featured') < at('line-1') && at('line-1') < at('merch-1') && at('merch-1') < at('line-2') && at('line-2') < at('merch-2')
     && at('merch-2') < at('line-3') && at('line-3') < at('news') && at('news') < at('merch-3'));
   assert.match(home, /<section id="shop">/);
   assert.match(home, /<p>\$\{esc\(l\)\}<\/p>/);
   const { products } = JSON.parse(read('store/catalog.json'));
-  for (const p of products.filter(x => x.coming_soon)) {
-    assert.equal(p.images.length, 1, p.id);
-    assert.match(p.images[0], /^art\/merch\/mon-afternoon-lasthuman-[a-z-]+\.png$/, p.id);
-    readFileSync(new URL('../public/' + p.images[0], import.meta.url));
+  assert.equal(products.filter(x => x.coming_soon).length, 0, 'no coming-soon slots (Jessie, Dec 15)');
+  const featured = JSON.parse(read('store/config.json')).page.featured;
+  assert.ok(featured.length >= 4);
+  const APPAREL = ['Tees', 'Hoodies', 'Crewnecks', 'Beanies & Caps'];
+  for (const f of featured) {
+    const p = products.find(x => x.id === f.id);
+    assert.ok(p, f.id);
+    assert.ok(APPAREL.includes(p.category), f.id);
+    const img = f.image || p.images[0];
+    assert.ok(p.images.includes(img), f.id);
+    readFileSync(new URL('../public/' + img, import.meta.url));
   }
 });

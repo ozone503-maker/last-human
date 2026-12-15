@@ -22,6 +22,7 @@
 <hr>
 <main>
   <div id="intro"><h1>LASTHUMAN</h1></div>
+  <div id="featured" class="merch"></div>
   <div class="rhetoric" id="line-1" hidden></div>
   <section id="shop"><h2>Shop</h2><p class="human-made shop-note">nothing in our store is made with generative AI. its all clip art, canva, and fb text tools. made by humans.</p><div id="merch-1" class="merch"><p class="center">Loading...</p></div></section>
   <div class="rhetoric" id="line-2" hidden></div>
@@ -69,6 +70,13 @@ fetch('/api/catalog').then(r => r.json()).then(data => {
   if (pg.news_title) document.getElementById('news-title').textContent = pg.news_title;
   if (pg.footer) document.getElementById('footer-line').textContent = pg.footer;
   const products = data.products || [];
+  // Picked apparel up top, above the first line: page.featured in store/config.json, real Printify photos.
+  // Each entry is { "id": product id, "image": optional photo to show instead of its first one }.
+  const featured = (pg.featured || []).map(f => {
+    const p = products.find(x => x.id === (f.id || f));
+    return p && f.image ? { ...p, images: [f.image, ...p.images.filter(i => i !== f.image)] } : p;
+  }).filter(p => p && !p.coming_soon);
+  document.getElementById('featured').innerHTML = featured.length ? gearTable(featured) : '';
   const shelves = SHELVES.map(name => ({ name, items: products.filter(p => p.category === name) }));
   const rest = products.filter(p => !SHELVES.includes(p.category));
   if (rest.length) shelves.push({ name: 'More gear', items: rest });
