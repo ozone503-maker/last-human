@@ -60,3 +60,5 @@ Jessie asked for black, white, grey and red. Grey is the darker heather so white
 ## Older placeholder listings
 
 The 7 earlier "Coming soon" gear slots (hoodie, sweatpants, track jacket, jersey, trucker hat, etc.) are unchanged and still coming soon.
+
+Flag pricing (Jessie, t129u): each flag size is priced on its own, that size Printify base cost x 1.25, rounded up to .99. 18x12 $18.99, 36x24 $24.99, 60x36 $40.99.

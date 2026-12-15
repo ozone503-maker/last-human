@@ -39,11 +39,11 @@ test('LASTHUMAN: new line is live, Printify Choice, priced, with mockup photos',
     assert.ok(p.images.length >= 1, p.id);
     for (const im of p.images) assert.ok(existsSync(new URL('../public/' + im, import.meta.url)), im);
     const prices = new Set(p.variants.map(v => v.price_cents));
-    assert.equal(prices.size, 1, p.id);
+    if (!p.id.endsWith('-flag')) assert.equal(prices.size, 1, p.id); // flags are priced per size (t129u), checked below
     const price = [...prices][0];
     const x = p.printify.base_cost_max_cents * 1.25 / 100;
     let n = Math.floor(x) + 0.99; if (n + 1e-9 < x) n += 1;
-    assert.equal(price, Math.round(n * 100), p.id);
+    if (!p.id.endsWith('-flag')) assert.equal(price, Math.round(n * 100), p.id);
     for (const v of p.variants) {
       assert.equal(v.active, true, v.sku);
       assert.ok(v.printify_product_id && v.printify_variant_id, v.sku);
@@ -72,4 +72,50 @@ test('LASTHUMAN: Jessie\'s 5 new slogans and the flags, masks and gaiters are li
   }
   const shelves = read('public/index.html');
   assert.ok(shelves.includes("'Flags'") && shelves.includes("'Masks & Gaiters'"));
+});
+
+const upTo99 = cents => { const x = cents * 1.25 / 100; let n = Math.floor(x) + 0.99; if (n + 1e-9 < x) n += 1; return Math.round(n * 100); };
+
+test('LASTHUMAN: each flag size is priced on its own size cost x 1.25, rounded up to .99 (t129u)', () => {
+  const cat = JSON.parse(read('store/catalog.json'));
+  const flags = cat.products.filter(p => p.id.startsWith('lh-') && p.id.endsWith('-flag'));
+  assert.equal(flags.length, 3);
+  for (const f of flags) {
+    const costs = f.printify.base_cost_by_variant_cents;
+    assert.deepEqual(f.variants.map(v => costs[v.sku]), [1485, 1967, 3238], f.id);
+    assert.deepEqual(f.variants.map(v => v.price_cents), [1899, 2499, 4099], f.id);
+    for (const v of f.variants) assert.equal(v.price_cents, upTo99(costs[v.sku]), v.sku);
+  }
+  const shelf = read('public/news.js');
+  assert.ok(shelf.includes("'from ' + money(low)"), 'shelf shows from-price when sizes differ');
+  const page = read('api/product.js');
+  assert.ok(page.includes('id="price"') && page.includes('priceEl.textContent'), 'product page price follows the chosen size');
+});
+
+test('LASTHUMAN: checkout charges the chosen flag size price', async () => {
+  // Load the LASTHUMAN store in a fresh process (npm test points STORE_DIR at the Fruity Puppy fixture).
+  const { execFileSync } = await import('node:child_process');
+  const script = `
+    process.env.STRIPE_SECRET_KEY = 'sk_test_local_only';
+    const { POST: checkout } = await import(${JSON.stringify(new URL('../api/checkout.js', import.meta.url).href)});
+    const { GET: product } = await import(${JSON.stringify(new URL('../api/product.js', import.meta.url).href)});
+    const out = {};
+    for (const sku of ['LH-FUCKAI-FLAG-18X12', 'LH-FUCKROBOTS-FLAG-36X24', 'LH-AIHATERCLUB-FLAG-60X36']) {
+      const cap = [];
+      const mock = async (u, i) => { cap.push(i); return new Response(JSON.stringify({ id: 'cs_test_x', url: 'https://checkout.stripe.com/x' }), { status: 200 }); };
+      await checkout(new Request('https://lasthuman.shop/api/checkout', { method: 'POST', body: JSON.stringify({ items: [{ sku, quantity: 1 }] }) }), { fetchImpl: mock, printifyFetchImpl: mock });
+      const c = cap.find(i => i && typeof i.body === 'string' && i.body.includes('line_items'));
+      out[sku] = c ? new URLSearchParams(c.body).get('line_items[0][price_data][unit_amount]') : null;
+    }
+    out.page = await (await product(new Request('https://lasthuman.shop/api/product?id=lh-fuck-ai-flag'))).text();
+    console.log('RESULT' + JSON.stringify(out));
+  `;
+  const env = { ...process.env }; delete env.STORE_DIR; delete env.NODE_TEST_CONTEXT;
+  const stdout = execFileSync(process.execPath, ['--input-type=module', '-e', script], { env, encoding: 'utf8' });
+  const out = JSON.parse(stdout.split('\n').find(l => l.startsWith('RESULT')).slice(6));
+  assert.equal(out['LH-FUCKAI-FLAG-18X12'], '1899');
+  assert.equal(out['LH-FUCKROBOTS-FLAG-36X24'], '2499');
+  assert.equal(out['LH-AIHATERCLUB-FLAG-60X36'], '4099');
+  assert.ok(out.page.includes('<p class="price" id="price">$18.99</p>'));
+  assert.ok(out.page.includes('"LH-FUCKAI-FLAG-36X24":2499'));
 });

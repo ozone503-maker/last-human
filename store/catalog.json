@@ -8553,7 +8553,13 @@
         "provider": "Printify Choice",
         "blank": "double-sided polyester flag with side tunnel, printed on both sides",
         "base_cost_max_cents": 3238,
-        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)",
+        "base_cost_by_variant_cents": {
+          "LH-FUCKAI-FLAG-18X12": 1485,
+          "LH-FUCKAI-FLAG-36X24": 1967,
+          "LH-FUCKAI-FLAG-60X36": 3238
+        },
+        "pricing": "each size priced on its own: that size base cost x 1.25, rounded up to .99 (Jessie, t129u)"
       },
       "printify_shipping": {
         "first_cents": 639,
@@ -8564,7 +8570,7 @@
         {
           "sku": "LH-FUCKAI-FLAG-18X12",
           "title": "18\" x 12\"",
-          "price_cents": 4099,
+          "price_cents": 1899,
           "active": true,
           "printify_product_id": "6b20dcd14e86a7abfa0b674c",
           "printify_variant_id": 113938
@@ -8572,7 +8578,7 @@
         {
           "sku": "LH-FUCKAI-FLAG-36X24",
           "title": "36\" x 24\"",
-          "price_cents": 4099,
+          "price_cents": 2499,
           "active": true,
           "printify_product_id": "6b20dcd14e86a7abfa0b674c",
           "printify_variant_id": 113939
@@ -8624,7 +8630,13 @@
         "provider": "Printify Choice",
         "blank": "double-sided polyester flag with side tunnel, printed on both sides",
         "base_cost_max_cents": 3238,
-        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)",
+        "base_cost_by_variant_cents": {
+          "LH-FUCKROBOTS-FLAG-18X12": 1485,
+          "LH-FUCKROBOTS-FLAG-36X24": 1967,
+          "LH-FUCKROBOTS-FLAG-60X36": 3238
+        },
+        "pricing": "each size priced on its own: that size base cost x 1.25, rounded up to .99 (Jessie, t129u)"
       },
       "printify_shipping": {
         "first_cents": 639,
@@ -8635,7 +8647,7 @@
         {
           "sku": "LH-FUCKROBOTS-FLAG-18X12",
           "title": "18\" x 12\"",
-          "price_cents": 4099,
+          "price_cents": 1899,
           "active": true,
           "printify_product_id": "6b20dd4567ee0815d9067d33",
           "printify_variant_id": 113938
@@ -8643,7 +8655,7 @@
         {
           "sku": "LH-FUCKROBOTS-FLAG-36X24",
           "title": "36\" x 24\"",
-          "price_cents": 4099,
+          "price_cents": 2499,
           "active": true,
           "printify_product_id": "6b20dd4567ee0815d9067d33",
           "printify_variant_id": 113939
@@ -8695,7 +8707,13 @@
         "provider": "Printify Choice",
         "blank": "double-sided polyester flag with side tunnel, printed on both sides",
         "base_cost_max_cents": 3238,
-        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)",
+        "base_cost_by_variant_cents": {
+          "LH-AIHATERCLUB-FLAG-18X12": 1485,
+          "LH-AIHATERCLUB-FLAG-36X24": 1967,
+          "LH-AIHATERCLUB-FLAG-60X36": 3238
+        },
+        "pricing": "each size priced on its own: that size base cost x 1.25, rounded up to .99 (Jessie, t129u)"
       },
       "printify_shipping": {
         "first_cents": 639,
@@ -8706,7 +8724,7 @@
         {
           "sku": "LH-AIHATERCLUB-FLAG-18X12",
           "title": "18\" x 12\"",
-          "price_cents": 4099,
+          "price_cents": 1899,
           "active": true,
           "printify_product_id": "6b20dd4e67ee0815d9067d3c",
           "printify_variant_id": 113938
@@ -8714,7 +8732,7 @@
         {
           "sku": "LH-AIHATERCLUB-FLAG-36X24",
           "title": "36\" x 24\"",
-          "price_cents": 4099,
+          "price_cents": 2499,
           "active": true,
           "printify_product_id": "6b20dd4e67ee0815d9067d3c",
           "printify_variant_id": 113939

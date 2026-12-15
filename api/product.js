@@ -69,7 +69,7 @@ ${ogImage}
   <div class="info">
     <h1>${esc(product.title)}</h1>
     <p>${esc(product.description || '')}</p>
-    <p class="price">${first.price_cents ? money(first.price_cents) : ''}</p>
+    <p class="price" id="price">${first.price_cents ? money(first.price_cents) : ''}</p>
     ${options}
     ${action}
     <p class="fine">Printed to order in the USA. Shipping is added at checkout.</p>
@@ -83,7 +83,9 @@ ${pairsHtml}
 <script>
 const sel = document.getElementById('sku');
 const btn = document.querySelector('.add');
-if (sel && btn) sel.addEventListener('change', () => { btn.dataset.addSku = sel.value; });
+const prices = ${JSON.stringify(Object.fromEntries(buyable.map(v => [v.sku, v.price_cents])))};
+const priceEl = document.getElementById('price');
+if (sel && btn) sel.addEventListener('change', () => { btn.dataset.addSku = sel.value; if (priceEl && prices[sel.value]) priceEl.textContent = '$' + (prices[sel.value] / 100).toFixed(2); });
 </script>
 <script src="/news.js"></script>
 <script src="/ransom.js" defer></script>
