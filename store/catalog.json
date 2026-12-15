@@ -9077,6 +9077,882 @@
           "printify_variant_id": 78499
         }
       ]
+    },
+    {
+      "id": "lh-fuck-ai-bumper",
+      "title": "FUCK AI Bumper Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Bumper Stickers",
+      "description": "\"FUCK AI\" type-only design on a rectangular bumper sticker. White type on black, like the original design. Sizes 7.5\" x 3.75\", 11\" x 3\" and 15\" x 3.75\". Printed to order.",
+      "images": [
+        "img/lasthuman/lh-fuck-ai-bumper-1.jpg",
+        "img/lasthuman/lh-fuck-ai-bumper-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "bumper-sticker"
+      ],
+      "pairs": [
+        "lh-fuck-ai-tee",
+        "lh-fuck-ai-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "FUCK AI",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/fuck-ai-bumper-7.5x3.75-black.png",
+          "merch-art/lasthuman/fuck-ai-bumper-11x3-black.png",
+          "merch-art/lasthuman/fuck-ai-bumper-15x3.75-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art. One file per size so each wide format keeps its margins."
+      },
+      "printify": {
+        "product_id": "6b21a9565d99d6d950081c4f",
+        "blueprint_id": 598,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "rectangular bumper sticker, white vinyl, UV printed",
+        "base_cost_max_cents": 577,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 529,
+        "additional_cents": 7,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-FUCKAI-BUMPER-7.5X3.75",
+          "title": "7.5\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a9565d99d6d950081c4f",
+          "printify_variant_id": 71929
+        },
+        {
+          "sku": "LH-FUCKAI-BUMPER-11X3",
+          "title": "11\" x 3\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a9565d99d6d950081c4f",
+          "printify_variant_id": 71930
+        },
+        {
+          "sku": "LH-FUCKAI-BUMPER-15X3.75",
+          "title": "15\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a9565d99d6d950081c4f",
+          "printify_variant_id": 71931
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-fuck-robots-bumper",
+      "title": "FUCK ROBOTS Bumper Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Bumper Stickers",
+      "description": "\"FUCK ROBOTS\" type-only design on a rectangular bumper sticker. White type on black, like the original design. Sizes 7.5\" x 3.75\", 11\" x 3\" and 15\" x 3.75\". Printed to order.",
+      "images": [
+        "img/lasthuman/lh-fuck-robots-bumper-1.jpg",
+        "img/lasthuman/lh-fuck-robots-bumper-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "bumper-sticker"
+      ],
+      "pairs": [
+        "lh-fuck-robots-tee",
+        "lh-fuck-robots-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "FUCK ROBOTS",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/fuck-robots-bumper-7.5x3.75-black.png",
+          "merch-art/lasthuman/fuck-robots-bumper-11x3-black.png",
+          "merch-art/lasthuman/fuck-robots-bumper-15x3.75-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art. One file per size so each wide format keeps its margins."
+      },
+      "printify": {
+        "product_id": "6b21a91785d1fdff2c0325ff",
+        "blueprint_id": 598,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "rectangular bumper sticker, white vinyl, UV printed",
+        "base_cost_max_cents": 577,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 529,
+        "additional_cents": 7,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-FUCKROBOTS-BUMPER-7.5X3.75",
+          "title": "7.5\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a91785d1fdff2c0325ff",
+          "printify_variant_id": 71929
+        },
+        {
+          "sku": "LH-FUCKROBOTS-BUMPER-11X3",
+          "title": "11\" x 3\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a91785d1fdff2c0325ff",
+          "printify_variant_id": 71930
+        },
+        {
+          "sku": "LH-FUCKROBOTS-BUMPER-15X3.75",
+          "title": "15\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a91785d1fdff2c0325ff",
+          "printify_variant_id": 71931
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-ai-hater-club-bumper",
+      "title": "AI HATER CLUB Bumper Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Bumper Stickers",
+      "description": "\"AI HATER CLUB\" type-only design on a rectangular bumper sticker. White type on black, like the original design. Sizes 7.5\" x 3.75\", 11\" x 3\" and 15\" x 3.75\". Printed to order.",
+      "images": [
+        "img/lasthuman/lh-ai-hater-club-bumper-1.jpg",
+        "img/lasthuman/lh-ai-hater-club-bumper-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "bumper-sticker"
+      ],
+      "pairs": [
+        "lh-ai-hater-club-tee",
+        "lh-ai-hater-club-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "AI HATER CLUB",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/ai-hater-club-bumper-7.5x3.75-black.png",
+          "merch-art/lasthuman/ai-hater-club-bumper-11x3-black.png",
+          "merch-art/lasthuman/ai-hater-club-bumper-15x3.75-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art. One file per size so each wide format keeps its margins."
+      },
+      "printify": {
+        "product_id": "6b21a95aa342349d88063aa9",
+        "blueprint_id": 598,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "rectangular bumper sticker, white vinyl, UV printed",
+        "base_cost_max_cents": 577,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 529,
+        "additional_cents": 7,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-AIHATERCLUB-BUMPER-7.5X3.75",
+          "title": "7.5\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a95aa342349d88063aa9",
+          "printify_variant_id": 71929
+        },
+        {
+          "sku": "LH-AIHATERCLUB-BUMPER-11X3",
+          "title": "11\" x 3\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a95aa342349d88063aa9",
+          "printify_variant_id": 71930
+        },
+        {
+          "sku": "LH-AIHATERCLUB-BUMPER-15X3.75",
+          "title": "15\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a95aa342349d88063aa9",
+          "printify_variant_id": 71931
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-only-humans-bumper",
+      "title": "I only work with humans Bumper Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Bumper Stickers",
+      "description": "\"I only work with humans\" type-only design on a rectangular bumper sticker. White type on black, like the original design. Sizes 7.5\" x 3.75\", 11\" x 3\" and 15\" x 3.75\". Printed to order.",
+      "images": [
+        "img/lasthuman/lh-only-humans-bumper-1.jpg",
+        "img/lasthuman/lh-only-humans-bumper-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "bumper-sticker"
+      ],
+      "pairs": [
+        "lh-only-humans-tee",
+        "lh-only-humans-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "I only work with humans",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/only-humans-bumper-7.5x3.75-black.png",
+          "merch-art/lasthuman/only-humans-bumper-11x3-black.png",
+          "merch-art/lasthuman/only-humans-bumper-15x3.75-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art. One file per size so each wide format keeps its margins."
+      },
+      "printify": {
+        "product_id": "6b21a95ea342349d88063aaa",
+        "blueprint_id": 598,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "rectangular bumper sticker, white vinyl, UV printed",
+        "base_cost_max_cents": 577,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 529,
+        "additional_cents": 7,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-ONLYHUMANS-BUMPER-7.5X3.75",
+          "title": "7.5\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a95ea342349d88063aaa",
+          "printify_variant_id": 71929
+        },
+        {
+          "sku": "LH-ONLYHUMANS-BUMPER-11X3",
+          "title": "11\" x 3\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a95ea342349d88063aaa",
+          "printify_variant_id": 71930
+        },
+        {
+          "sku": "LH-ONLYHUMANS-BUMPER-15X3.75",
+          "title": "15\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a95ea342349d88063aaa",
+          "printify_variant_id": 71931
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-real-artist-bumper",
+      "title": "REAL ARTIST Bumper Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Bumper Stickers",
+      "description": "\"REAL ARTIST\" type-only design on a rectangular bumper sticker. White type on black, like the original design. Sizes 7.5\" x 3.75\", 11\" x 3\" and 15\" x 3.75\". Printed to order.",
+      "images": [
+        "img/lasthuman/lh-real-artist-bumper-1.jpg",
+        "img/lasthuman/lh-real-artist-bumper-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "bumper-sticker"
+      ],
+      "pairs": [
+        "lh-real-artist-tee",
+        "lh-real-artist-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "REAL ARTIST",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/real-artist-bumper-7.5x3.75-black.png",
+          "merch-art/lasthuman/real-artist-bumper-11x3-black.png",
+          "merch-art/lasthuman/real-artist-bumper-15x3.75-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art. One file per size so each wide format keeps its margins."
+      },
+      "printify": {
+        "product_id": "6b21a96245e235fab50e351c",
+        "blueprint_id": 598,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "rectangular bumper sticker, white vinyl, UV printed",
+        "base_cost_max_cents": 577,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 529,
+        "additional_cents": 7,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-REALARTIST-BUMPER-7.5X3.75",
+          "title": "7.5\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a96245e235fab50e351c",
+          "printify_variant_id": 71929
+        },
+        {
+          "sku": "LH-REALARTIST-BUMPER-11X3",
+          "title": "11\" x 3\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a96245e235fab50e351c",
+          "printify_variant_id": 71930
+        },
+        {
+          "sku": "LH-REALARTIST-BUMPER-15X3.75",
+          "title": "15\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a96245e235fab50e351c",
+          "printify_variant_id": 71931
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-real-author-bumper",
+      "title": "REAL AUTHOR Bumper Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Bumper Stickers",
+      "description": "\"REAL AUTHOR\" type-only design on a rectangular bumper sticker. White type on black, like the original design. Sizes 7.5\" x 3.75\", 11\" x 3\" and 15\" x 3.75\". Printed to order.",
+      "images": [
+        "img/lasthuman/lh-real-author-bumper-1.jpg",
+        "img/lasthuman/lh-real-author-bumper-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "bumper-sticker"
+      ],
+      "pairs": [
+        "lh-real-author-tee",
+        "lh-real-author-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "REAL AUTHOR",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/real-author-bumper-7.5x3.75-black.png",
+          "merch-art/lasthuman/real-author-bumper-11x3-black.png",
+          "merch-art/lasthuman/real-author-bumper-15x3.75-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art. One file per size so each wide format keeps its margins."
+      },
+      "printify": {
+        "product_id": "6b21a966b49127ffa209df15",
+        "blueprint_id": 598,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "rectangular bumper sticker, white vinyl, UV printed",
+        "base_cost_max_cents": 577,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 529,
+        "additional_cents": 7,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-REALAUTHOR-BUMPER-7.5X3.75",
+          "title": "7.5\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a966b49127ffa209df15",
+          "printify_variant_id": 71929
+        },
+        {
+          "sku": "LH-REALAUTHOR-BUMPER-11X3",
+          "title": "11\" x 3\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a966b49127ffa209df15",
+          "printify_variant_id": 71930
+        },
+        {
+          "sku": "LH-REALAUTHOR-BUMPER-15X3.75",
+          "title": "15\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a966b49127ffa209df15",
+          "printify_variant_id": 71931
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-real-face-bumper",
+      "title": "I know that's not your real face Bumper Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Bumper Stickers",
+      "description": "\"I know that's not your real face\" type-only design on a rectangular bumper sticker. White type on black, like the original design. Sizes 7.5\" x 3.75\", 11\" x 3\" and 15\" x 3.75\". Printed to order.",
+      "images": [
+        "img/lasthuman/lh-real-face-bumper-1.jpg",
+        "img/lasthuman/lh-real-face-bumper-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "bumper-sticker"
+      ],
+      "pairs": [
+        "lh-real-face-tee",
+        "lh-real-face-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "I know that's not your real face",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/real-face-bumper-7.5x3.75-black.png",
+          "merch-art/lasthuman/real-face-bumper-11x3-black.png",
+          "merch-art/lasthuman/real-face-bumper-15x3.75-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art. One file per size so each wide format keeps its margins."
+      },
+      "printify": {
+        "product_id": "6b21a96aa3f443f01b055b1b",
+        "blueprint_id": 598,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "rectangular bumper sticker, white vinyl, UV printed",
+        "base_cost_max_cents": 577,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 529,
+        "additional_cents": 7,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-REALFACE-BUMPER-7.5X3.75",
+          "title": "7.5\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a96aa3f443f01b055b1b",
+          "printify_variant_id": 71929
+        },
+        {
+          "sku": "LH-REALFACE-BUMPER-11X3",
+          "title": "11\" x 3\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a96aa3f443f01b055b1b",
+          "printify_variant_id": 71930
+        },
+        {
+          "sku": "LH-REALFACE-BUMPER-15X3.75",
+          "title": "15\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a96aa3f443f01b055b1b",
+          "printify_variant_id": 71931
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-ten-fingers-bumper",
+      "title": "MY ART HAS TEN FINGERS Bumper Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Bumper Stickers",
+      "description": "\"MY ART HAS TEN FINGERS\" type-only design on a rectangular bumper sticker. White type on black, like the original design. Sizes 7.5\" x 3.75\", 11\" x 3\" and 15\" x 3.75\". Printed to order.",
+      "images": [
+        "img/lasthuman/lh-ten-fingers-bumper-1.jpg",
+        "img/lasthuman/lh-ten-fingers-bumper-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "bumper-sticker"
+      ],
+      "pairs": [
+        "lh-ten-fingers-tee",
+        "lh-ten-fingers-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "MY ART HAS TEN FINGERS",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/ten-fingers-bumper-7.5x3.75-black.png",
+          "merch-art/lasthuman/ten-fingers-bumper-11x3-black.png",
+          "merch-art/lasthuman/ten-fingers-bumper-15x3.75-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art. One file per size so each wide format keeps its margins."
+      },
+      "printify": {
+        "product_id": "6b21a96ea342349d88063abf",
+        "blueprint_id": 598,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "rectangular bumper sticker, white vinyl, UV printed",
+        "base_cost_max_cents": 577,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 529,
+        "additional_cents": 7,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-TENFINGERS-BUMPER-7.5X3.75",
+          "title": "7.5\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a96ea342349d88063abf",
+          "printify_variant_id": 71929
+        },
+        {
+          "sku": "LH-TENFINGERS-BUMPER-11X3",
+          "title": "11\" x 3\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a96ea342349d88063abf",
+          "printify_variant_id": 71930
+        },
+        {
+          "sku": "LH-TENFINGERS-BUMPER-15X3.75",
+          "title": "15\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a96ea342349d88063abf",
+          "printify_variant_id": 71931
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-press-0-bumper",
+      "title": "PRESS 0 FOR A REAL PERSON Bumper Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Bumper Stickers",
+      "description": "\"PRESS 0 FOR A REAL PERSON\" type-only design on a rectangular bumper sticker. White type on black, like the original design. Sizes 7.5\" x 3.75\", 11\" x 3\" and 15\" x 3.75\". Printed to order.",
+      "images": [
+        "img/lasthuman/lh-press-0-bumper-1.jpg",
+        "img/lasthuman/lh-press-0-bumper-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "bumper-sticker"
+      ],
+      "pairs": [
+        "lh-press-0-tee",
+        "lh-press-0-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "PRESS 0 FOR A REAL PERSON",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/press-0-bumper-7.5x3.75-black.png",
+          "merch-art/lasthuman/press-0-bumper-11x3-black.png",
+          "merch-art/lasthuman/press-0-bumper-15x3.75-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art. One file per size so each wide format keeps its margins."
+      },
+      "printify": {
+        "product_id": "6b21a973f45ab3f8cd07eeb6",
+        "blueprint_id": 598,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "rectangular bumper sticker, white vinyl, UV printed",
+        "base_cost_max_cents": 577,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 529,
+        "additional_cents": 7,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-PRESS0-BUMPER-7.5X3.75",
+          "title": "7.5\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a973f45ab3f8cd07eeb6",
+          "printify_variant_id": 71929
+        },
+        {
+          "sku": "LH-PRESS0-BUMPER-11X3",
+          "title": "11\" x 3\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a973f45ab3f8cd07eeb6",
+          "printify_variant_id": 71930
+        },
+        {
+          "sku": "LH-PRESS0-BUMPER-15X3.75",
+          "title": "15\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a973f45ab3f8cd07eeb6",
+          "printify_variant_id": 71931
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-stop-feeding-bumper",
+      "title": "STOP FEEDING THE MACHINE Bumper Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Bumper Stickers",
+      "description": "\"STOP FEEDING THE MACHINE\" type-only design on a rectangular bumper sticker. White type on black, like the original design. Sizes 7.5\" x 3.75\", 11\" x 3\" and 15\" x 3.75\". Printed to order.",
+      "images": [
+        "img/lasthuman/lh-stop-feeding-bumper-1.jpg",
+        "img/lasthuman/lh-stop-feeding-bumper-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "bumper-sticker"
+      ],
+      "pairs": [
+        "lh-stop-feeding-tee",
+        "lh-stop-feeding-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "STOP FEEDING THE MACHINE",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/stop-feeding-bumper-7.5x3.75-black.png",
+          "merch-art/lasthuman/stop-feeding-bumper-11x3-black.png",
+          "merch-art/lasthuman/stop-feeding-bumper-15x3.75-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art. One file per size so each wide format keeps its margins."
+      },
+      "printify": {
+        "product_id": "6b21a97785d1fdff2c032646",
+        "blueprint_id": 598,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "rectangular bumper sticker, white vinyl, UV printed",
+        "base_cost_max_cents": 577,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 529,
+        "additional_cents": 7,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-STOPFEEDING-BUMPER-7.5X3.75",
+          "title": "7.5\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a97785d1fdff2c032646",
+          "printify_variant_id": 71929
+        },
+        {
+          "sku": "LH-STOPFEEDING-BUMPER-11X3",
+          "title": "11\" x 3\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a97785d1fdff2c032646",
+          "printify_variant_id": 71930
+        },
+        {
+          "sku": "LH-STOPFEEDING-BUMPER-15X3.75",
+          "title": "15\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a97785d1fdff2c032646",
+          "printify_variant_id": 71931
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-no-data-center-bumper",
+      "title": "NO DATA CENTER IN MY BACKYARD Bumper Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Bumper Stickers",
+      "description": "\"NO DATA CENTER IN MY BACKYARD\" type-only design on a rectangular bumper sticker. White type on black, like the original design. Sizes 7.5\" x 3.75\", 11\" x 3\" and 15\" x 3.75\". Printed to order.",
+      "images": [
+        "img/lasthuman/lh-no-data-center-bumper-1.jpg",
+        "img/lasthuman/lh-no-data-center-bumper-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "bumper-sticker"
+      ],
+      "pairs": [
+        "lh-no-data-center-tee",
+        "lh-no-data-center-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "NO DATA CENTER IN MY BACKYARD",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/no-data-center-bumper-7.5x3.75-black.png",
+          "merch-art/lasthuman/no-data-center-bumper-11x3-black.png",
+          "merch-art/lasthuman/no-data-center-bumper-15x3.75-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art. One file per size so each wide format keeps its margins."
+      },
+      "printify": {
+        "product_id": "6b21a97c5d99d6d950081c70",
+        "blueprint_id": 598,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "rectangular bumper sticker, white vinyl, UV printed",
+        "base_cost_max_cents": 577,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 529,
+        "additional_cents": 7,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-NODATACENTER-BUMPER-7.5X3.75",
+          "title": "7.5\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a97c5d99d6d950081c70",
+          "printify_variant_id": 71929
+        },
+        {
+          "sku": "LH-NODATACENTER-BUMPER-11X3",
+          "title": "11\" x 3\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a97c5d99d6d950081c70",
+          "printify_variant_id": 71930
+        },
+        {
+          "sku": "LH-NODATACENTER-BUMPER-15X3.75",
+          "title": "15\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a97c5d99d6d950081c70",
+          "printify_variant_id": 71931
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-last-human-today-bumper",
+      "title": "THE LAST HUMAN YOU'LL TALK TO TODAY Bumper Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Bumper Stickers",
+      "description": "\"THE LAST HUMAN YOU'LL TALK TO TODAY\" type-only design on a rectangular bumper sticker. White type on black, like the original design. Sizes 7.5\" x 3.75\", 11\" x 3\" and 15\" x 3.75\". Printed to order.",
+      "images": [
+        "img/lasthuman/lh-last-human-today-bumper-1.jpg",
+        "img/lasthuman/lh-last-human-today-bumper-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "bumper-sticker"
+      ],
+      "pairs": [
+        "lh-last-human-today-tee",
+        "lh-last-human-today-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "THE LAST HUMAN YOU'LL TALK TO TODAY",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/last-human-today-bumper-7.5x3.75-black.png",
+          "merch-art/lasthuman/last-human-today-bumper-11x3-black.png",
+          "merch-art/lasthuman/last-human-today-bumper-15x3.75-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art. One file per size so each wide format keeps its margins."
+      },
+      "printify": {
+        "product_id": "6b21a980cde7dbfedc07ff32",
+        "blueprint_id": 598,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "rectangular bumper sticker, white vinyl, UV printed",
+        "base_cost_max_cents": 577,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 529,
+        "additional_cents": 7,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-LASTHUMANTODAY-BUMPER-7.5X3.75",
+          "title": "7.5\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a980cde7dbfedc07ff32",
+          "printify_variant_id": 71929
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-BUMPER-11X3",
+          "title": "11\" x 3\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a980cde7dbfedc07ff32",
+          "printify_variant_id": 71930
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-BUMPER-15X3.75",
+          "title": "15\" x 3.75\"",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b21a980cde7dbfedc07ff32",
+          "printify_variant_id": 71931
+        }
+      ],
+      "option_label": "Pick one"
     }
   ]
 }

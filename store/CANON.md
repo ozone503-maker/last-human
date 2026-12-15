@@ -62,3 +62,7 @@ Jessie asked for black, white, grey and red. Grey is the darker heather so white
 The 7 earlier "Coming soon" gear slots and their code drawings were removed (Jessie, Dec 15: he never asked for them). The home page now opens with real apparel photos from the live line, set in store/config.json page.featured.
 
 Flag pricing (Jessie, t129u): each flag size is priced on its own, that size Printify base cost x 1.25, rounded up to .99. 18x12 $18.99, 36x24 $24.99, 60x36 $40.99.
+
+## Bumper stickers (Jessie, t130u)
+
+Printify Choice (provider 99) Bumper Stickers, blueprint 598, three sizes: 7.5" x 3.75", 11" x 3", 15" x 3.75". White type on black, same fonts and line breaks as each slogan's store pieces, one art file per size. Price $7.99: most expensive size base cost 577 x 1.25, rounded up to .99. Made only for the 12 approved slogans. The 4 merch lines still pending (NO MASTERS NO ALGORITHMS, 100% human made 0% prompted, DON'T COMPLY WITH THE ROBOTS, Made by my own two hands) have no bumper sticker.

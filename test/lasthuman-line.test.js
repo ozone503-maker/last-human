@@ -31,7 +31,7 @@ test('LASTHUMAN: share image tags on the home, store, cart and confirmation page
 test('LASTHUMAN: new line is live, Printify Choice, priced, with mockup photos', () => {
   const cat = JSON.parse(read('store/catalog.json'));
   const line = cat.products.filter(p => p.id.startsWith('lh-'));
-  assert.equal(line.length, 73);
+  assert.equal(line.length, 85);
   const skus = new Set();
   for (const p of line) {
     assert.ok(!p.coming_soon, p.id);
@@ -117,4 +117,27 @@ test('LASTHUMAN: checkout charges the chosen flag size price', async () => {
   assert.equal(out['LH-AIHATERCLUB-FLAG-60X36'], '4099');
   assert.ok(out.page.includes('<p class="price" id="price">$18.99</p>'));
   assert.ok(out.page.includes('"LH-FUCKAI-FLAG-36X24":2499'));
+});
+
+test('LASTHUMAN: bumper stickers for the 12 approved slogans only, Printify Choice, priced from max base cost (t130u)', () => {
+  const cat = JSON.parse(read('store/catalog.json'));
+  const bumpers = cat.products.filter(p => p.id.startsWith('lh-') && p.id.endsWith('-bumper'));
+  assert.equal(bumpers.length, 12);
+  const approved = ['FUCK AI', 'FUCK ROBOTS', 'AI HATER CLUB', 'I only work with humans', 'REAL ARTIST', 'REAL AUTHOR', "I know that's not your real face", 'MY ART HAS TEN FINGERS', 'PRESS 0 FOR A REAL PERSON', 'STOP FEEDING THE MACHINE', 'NO DATA CENTER IN MY BACKYARD', "THE LAST HUMAN YOU'LL TALK TO TODAY"];
+  assert.deepEqual(bumpers.map(p => p.slogan).sort(), [...approved].sort());
+  for (const b of bumpers) {
+    assert.equal(b.category, 'Bumper Stickers', b.id);
+    assert.match(b.slogan_source, /approved/, b.id);
+    assert.equal(b.printify.print_provider_id, 99, b.id);
+    assert.equal(b.printify.blueprint_id, 598, b.id);
+    assert.deepEqual(b.variants.map(v => v.printify_variant_id), [71929, 71930, 71931], b.id);
+    for (const v of b.variants) assert.equal(v.price_cents, upTo99(b.printify.base_cost_max_cents), v.sku);
+    for (const im of b.images) assert.ok(existsSync(new URL('../public/' + im, import.meta.url)), im);
+    for (const a of b.art.files) assert.ok(existsSync(new URL('../' + a, import.meta.url)), a);
+  }
+  for (const d of ['NO MASTERS NO ALGORITHMS', '100% human made 0% prompted', "DON'T COMPLY WITH THE ROBOTS", 'Made by my own two hands']) {
+    assert.ok(!bumpers.some(p => p.slogan === d), d + ' is still pending approval');
+  }
+  const home = read('public/index.html');
+  assert.ok(home.indexOf("'Stickers & Pins', 'Bumper Stickers'") > 0, 'Bumper Stickers shelf sits right after Stickers & Pins');
 });
