@@ -12,6 +12,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://lasthuman.shop/img/lasthuman/store-share-og-1200x630.jpg">
 <link rel="stylesheet" href="/store.css">
+<script>
+// Open the home page at the top. Without this, phones put you back where you last were
+// (often down by the cart) after a reload, a back tap or reopening the tab.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+if (!location.hash) { addEventListener('pageshow', () => scrollTo(0, 0)); }
+</script>
 </head>
 <body>
 <a class="skip" href="#shop">Skip to the shop</a>
