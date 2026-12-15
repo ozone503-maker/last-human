@@ -2306,6 +2306,1057 @@
       ]
     },
     {
+      "id": "lh-ten-fingers-tee",
+      "title": "MY ART HAS TEN FINGERS Tee",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Tees",
+      "description": "\"MY ART HAS TEN FINGERS\" type-only design on a Bella+Canvas 3001 unisex jersey tee. White ink on black, grey and red; black ink on white. Colors: Black, white, grey (Dark Grey Heather) and red. Sizes S to 2XL. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-ten-fingers-tee-1.jpg",
+        "img/lasthuman/lh-ten-fingers-tee-2.jpg",
+        "img/lasthuman/lh-ten-fingers-tee-3.jpg",
+        "img/lasthuman/lh-ten-fingers-tee-4.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "tee"
+      ],
+      "pairs": [
+        "lh-ten-fingers-hoodie",
+        "lh-ten-fingers-beanie",
+        "lh-ten-fingers-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "MY ART HAS TEN FINGERS",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/ten-fingers-apparel-white.png",
+          "merch-art/lasthuman/ten-fingers-apparel-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dc6259335039cf0bb423",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 unisex jersey tee",
+        "base_cost_max_cents": 1385,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-TENFINGERS-TEE-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18100
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18101
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18102
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18103
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18104
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-GREY-S",
+          "title": "Grey / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18148
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-GREY-M",
+          "title": "Grey / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18149
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-GREY-L",
+          "title": "Grey / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18150
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-GREY-XL",
+          "title": "Grey / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18151
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-GREY-2XL",
+          "title": "Grey / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18152
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-RED-S",
+          "title": "Red / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18444
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-RED-M",
+          "title": "Red / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18445
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-RED-L",
+          "title": "Red / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18446
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-RED-XL",
+          "title": "Red / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18447
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-RED-2XL",
+          "title": "Red / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18448
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-WHITE-S",
+          "title": "White / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18540
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-WHITE-M",
+          "title": "White / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18541
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-WHITE-L",
+          "title": "White / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18542
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-WHITE-XL",
+          "title": "White / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18543
+        },
+        {
+          "sku": "LH-TENFINGERS-TEE-WHITE-2XL",
+          "title": "White / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dc6259335039cf0bb423",
+          "printify_variant_id": 18544
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-press-0-tee",
+      "title": "PRESS 0 FOR A REAL PERSON Tee",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Tees",
+      "description": "\"PRESS 0 FOR A REAL PERSON\" type-only design on a Bella+Canvas 3001 unisex jersey tee. White ink on black, grey and red; black ink on white. Colors: Black, white, grey (Dark Grey Heather) and red. Sizes S to 2XL. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-press-0-tee-1.jpg",
+        "img/lasthuman/lh-press-0-tee-2.jpg",
+        "img/lasthuman/lh-press-0-tee-3.jpg",
+        "img/lasthuman/lh-press-0-tee-4.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "tee"
+      ],
+      "pairs": [
+        "lh-press-0-hoodie",
+        "lh-press-0-beanie",
+        "lh-press-0-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "PRESS 0 FOR A REAL PERSON",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/press-0-apparel-white.png",
+          "merch-art/lasthuman/press-0-apparel-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dcfc0248953545047a6a",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 unisex jersey tee",
+        "base_cost_max_cents": 1385,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-PRESS0-TEE-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18100
+        },
+        {
+          "sku": "LH-PRESS0-TEE-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18101
+        },
+        {
+          "sku": "LH-PRESS0-TEE-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18102
+        },
+        {
+          "sku": "LH-PRESS0-TEE-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18103
+        },
+        {
+          "sku": "LH-PRESS0-TEE-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18104
+        },
+        {
+          "sku": "LH-PRESS0-TEE-GREY-S",
+          "title": "Grey / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18148
+        },
+        {
+          "sku": "LH-PRESS0-TEE-GREY-M",
+          "title": "Grey / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18149
+        },
+        {
+          "sku": "LH-PRESS0-TEE-GREY-L",
+          "title": "Grey / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18150
+        },
+        {
+          "sku": "LH-PRESS0-TEE-GREY-XL",
+          "title": "Grey / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18151
+        },
+        {
+          "sku": "LH-PRESS0-TEE-GREY-2XL",
+          "title": "Grey / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18152
+        },
+        {
+          "sku": "LH-PRESS0-TEE-RED-S",
+          "title": "Red / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18444
+        },
+        {
+          "sku": "LH-PRESS0-TEE-RED-M",
+          "title": "Red / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18445
+        },
+        {
+          "sku": "LH-PRESS0-TEE-RED-L",
+          "title": "Red / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18446
+        },
+        {
+          "sku": "LH-PRESS0-TEE-RED-XL",
+          "title": "Red / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18447
+        },
+        {
+          "sku": "LH-PRESS0-TEE-RED-2XL",
+          "title": "Red / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18448
+        },
+        {
+          "sku": "LH-PRESS0-TEE-WHITE-S",
+          "title": "White / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18540
+        },
+        {
+          "sku": "LH-PRESS0-TEE-WHITE-M",
+          "title": "White / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18541
+        },
+        {
+          "sku": "LH-PRESS0-TEE-WHITE-L",
+          "title": "White / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18542
+        },
+        {
+          "sku": "LH-PRESS0-TEE-WHITE-XL",
+          "title": "White / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18543
+        },
+        {
+          "sku": "LH-PRESS0-TEE-WHITE-2XL",
+          "title": "White / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dcfc0248953545047a6a",
+          "printify_variant_id": 18544
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-stop-feeding-tee",
+      "title": "STOP FEEDING THE MACHINE Tee",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Tees",
+      "description": "\"STOP FEEDING THE MACHINE\" type-only design on a Bella+Canvas 3001 unisex jersey tee. White ink on black, grey and red; black ink on white. Colors: Black, white, grey (Dark Grey Heather) and red. Sizes S to 2XL. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-stop-feeding-tee-1.jpg",
+        "img/lasthuman/lh-stop-feeding-tee-2.jpg",
+        "img/lasthuman/lh-stop-feeding-tee-3.jpg",
+        "img/lasthuman/lh-stop-feeding-tee-4.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "tee"
+      ],
+      "pairs": [
+        "lh-stop-feeding-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "STOP FEEDING THE MACHINE",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/stop-feeding-apparel-white.png",
+          "merch-art/lasthuman/stop-feeding-apparel-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd0159335039cf0bb4d3",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 unisex jersey tee",
+        "base_cost_max_cents": 1385,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-STOPFEEDING-TEE-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18100
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18101
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18102
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18103
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18104
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-GREY-S",
+          "title": "Grey / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18148
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-GREY-M",
+          "title": "Grey / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18149
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-GREY-L",
+          "title": "Grey / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18150
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-GREY-XL",
+          "title": "Grey / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18151
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-GREY-2XL",
+          "title": "Grey / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18152
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-RED-S",
+          "title": "Red / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18444
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-RED-M",
+          "title": "Red / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18445
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-RED-L",
+          "title": "Red / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18446
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-RED-XL",
+          "title": "Red / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18447
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-RED-2XL",
+          "title": "Red / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18448
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-WHITE-S",
+          "title": "White / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18540
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-WHITE-M",
+          "title": "White / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18541
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-WHITE-L",
+          "title": "White / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18542
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-WHITE-XL",
+          "title": "White / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18543
+        },
+        {
+          "sku": "LH-STOPFEEDING-TEE-WHITE-2XL",
+          "title": "White / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0159335039cf0bb4d3",
+          "printify_variant_id": 18544
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-no-data-center-tee",
+      "title": "NO DATA CENTER IN MY BACKYARD Tee",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Tees",
+      "description": "\"NO DATA CENTER IN MY BACKYARD\" type-only design on a Bella+Canvas 3001 unisex jersey tee. White ink on black, grey and red; black ink on white. Colors: Black, white, grey (Dark Grey Heather) and red. Sizes S to 2XL. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-no-data-center-tee-1.jpg",
+        "img/lasthuman/lh-no-data-center-tee-2.jpg",
+        "img/lasthuman/lh-no-data-center-tee-3.jpg",
+        "img/lasthuman/lh-no-data-center-tee-4.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "tee"
+      ],
+      "pairs": [
+        "lh-no-data-center-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "NO DATA CENTER IN MY BACKYARD",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/no-data-center-apparel-white.png",
+          "merch-art/lasthuman/no-data-center-apparel-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd0a45442fff1801c8e7",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 unisex jersey tee",
+        "base_cost_max_cents": 1385,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-NODATACENTER-TEE-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18100
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18101
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18102
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18103
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18104
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-GREY-S",
+          "title": "Grey / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18148
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-GREY-M",
+          "title": "Grey / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18149
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-GREY-L",
+          "title": "Grey / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18150
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-GREY-XL",
+          "title": "Grey / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18151
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-GREY-2XL",
+          "title": "Grey / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18152
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-RED-S",
+          "title": "Red / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18444
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-RED-M",
+          "title": "Red / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18445
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-RED-L",
+          "title": "Red / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18446
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-RED-XL",
+          "title": "Red / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18447
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-RED-2XL",
+          "title": "Red / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18448
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-WHITE-S",
+          "title": "White / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18540
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-WHITE-M",
+          "title": "White / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18541
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-WHITE-L",
+          "title": "White / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18542
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-WHITE-XL",
+          "title": "White / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18543
+        },
+        {
+          "sku": "LH-NODATACENTER-TEE-WHITE-2XL",
+          "title": "White / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd0a45442fff1801c8e7",
+          "printify_variant_id": 18544
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-last-human-today-tee",
+      "title": "THE LAST HUMAN YOU'LL TALK TO TODAY Tee",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Tees",
+      "description": "\"THE LAST HUMAN YOU'LL TALK TO TODAY\" type-only design on a Bella+Canvas 3001 unisex jersey tee. White ink on black, grey and red; black ink on white. Colors: Black, white, grey (Dark Grey Heather) and red. Sizes S to 2XL. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-last-human-today-tee-1.jpg",
+        "img/lasthuman/lh-last-human-today-tee-2.jpg",
+        "img/lasthuman/lh-last-human-today-tee-3.jpg",
+        "img/lasthuman/lh-last-human-today-tee-4.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "tee"
+      ],
+      "pairs": [
+        "lh-last-human-today-hoodie",
+        "lh-last-human-today-sticker",
+        "lh-last-human-today-mug"
+      ],
+      "fulfiller": "printify",
+      "slogan": "THE LAST HUMAN YOU'LL TALK TO TODAY",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/last-human-today-apparel-white.png",
+          "merch-art/lasthuman/last-human-today-apparel-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd10f78814ddfa0d9317",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 unisex jersey tee",
+        "base_cost_max_cents": 1385,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18100
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18101
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18102
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18103
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18104
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-GREY-S",
+          "title": "Grey / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18148
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-GREY-M",
+          "title": "Grey / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18149
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-GREY-L",
+          "title": "Grey / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18150
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-GREY-XL",
+          "title": "Grey / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18151
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-GREY-2XL",
+          "title": "Grey / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18152
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-RED-S",
+          "title": "Red / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18444
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-RED-M",
+          "title": "Red / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18445
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-RED-L",
+          "title": "Red / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18446
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-RED-XL",
+          "title": "Red / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18447
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-RED-2XL",
+          "title": "Red / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18448
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-WHITE-S",
+          "title": "White / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18540
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-WHITE-M",
+          "title": "White / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18541
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-WHITE-L",
+          "title": "White / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18542
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-WHITE-XL",
+          "title": "White / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18543
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-TEE-WHITE-2XL",
+          "title": "White / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20dd10f78814ddfa0d9317",
+          "printify_variant_id": 18544
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
       "id": "lh-fuck-ai-hoodie",
       "title": "FUCK AI Hoodie",
       "brand": "LASTHUMAN",
@@ -3359,6 +4410,639 @@
           "printify_variant_id": 32914
         }
       ]
+    },
+    {
+      "id": "lh-ten-fingers-hoodie",
+      "title": "MY ART HAS TEN FINGERS Hoodie",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Hoodies",
+      "description": "\"MY ART HAS TEN FINGERS\" type-only design on a Gildan 18500 unisex heavy blend hooded sweatshirt. White ink on black, grey and red; black ink on white. Colors: Black, white, grey (Dark Heather) and red. Sizes S to 2XL. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-ten-fingers-hoodie-1.jpg",
+        "img/lasthuman/lh-ten-fingers-hoodie-2.jpg",
+        "img/lasthuman/lh-ten-fingers-hoodie-3.jpg",
+        "img/lasthuman/lh-ten-fingers-hoodie-4.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "hoodie"
+      ],
+      "pairs": [
+        "lh-ten-fingers-tee",
+        "lh-ten-fingers-beanie",
+        "lh-ten-fingers-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "MY ART HAS TEN FINGERS",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/ten-fingers-hoodie-white.png",
+          "merch-art/lasthuman/ten-fingers-hoodie-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd1967ee0815d9067d0f",
+        "blueprint_id": 77,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Gildan 18500 unisex heavy blend hooded sweatshirt",
+        "base_cost_max_cents": 2389,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-TENFINGERS-HOOD-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 32918
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 32919
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 32920
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 32921
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 32922
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-GREY-S",
+          "title": "Grey / S",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 32878
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-GREY-M",
+          "title": "Grey / M",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 32879
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-GREY-L",
+          "title": "Grey / L",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 32880
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-GREY-XL",
+          "title": "Grey / XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 32881
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-GREY-2XL",
+          "title": "Grey / 2XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 32882
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-RED-S",
+          "title": "Red / S",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 33385
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-RED-M",
+          "title": "Red / M",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 33386
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-RED-L",
+          "title": "Red / L",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 33387
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-RED-XL",
+          "title": "Red / XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 33388
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-RED-2XL",
+          "title": "Red / 2XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 33389
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-WHITE-S",
+          "title": "White / S",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 32910
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-WHITE-M",
+          "title": "White / M",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 32911
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-WHITE-L",
+          "title": "White / L",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 32912
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-WHITE-XL",
+          "title": "White / XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 32913
+        },
+        {
+          "sku": "LH-TENFINGERS-HOOD-WHITE-2XL",
+          "title": "White / 2XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1967ee0815d9067d0f",
+          "printify_variant_id": 32914
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-press-0-hoodie",
+      "title": "PRESS 0 FOR A REAL PERSON Hoodie",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Hoodies",
+      "description": "\"PRESS 0 FOR A REAL PERSON\" type-only design on a Gildan 18500 unisex heavy blend hooded sweatshirt. White ink on black, grey and red; black ink on white. Colors: Black, white, grey (Dark Heather) and red. Sizes S to 2XL. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-press-0-hoodie-1.jpg",
+        "img/lasthuman/lh-press-0-hoodie-2.jpg",
+        "img/lasthuman/lh-press-0-hoodie-3.jpg",
+        "img/lasthuman/lh-press-0-hoodie-4.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "hoodie"
+      ],
+      "pairs": [
+        "lh-press-0-tee",
+        "lh-press-0-beanie",
+        "lh-press-0-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "PRESS 0 FOR A REAL PERSON",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/press-0-hoodie-white.png",
+          "merch-art/lasthuman/press-0-hoodie-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd1e45442fff1801c8fb",
+        "blueprint_id": 77,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Gildan 18500 unisex heavy blend hooded sweatshirt",
+        "base_cost_max_cents": 2389,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-PRESS0-HOOD-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 32918
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 32919
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 32920
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 32921
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 32922
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-GREY-S",
+          "title": "Grey / S",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 32878
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-GREY-M",
+          "title": "Grey / M",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 32879
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-GREY-L",
+          "title": "Grey / L",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 32880
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-GREY-XL",
+          "title": "Grey / XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 32881
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-GREY-2XL",
+          "title": "Grey / 2XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 32882
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-RED-S",
+          "title": "Red / S",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 33385
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-RED-M",
+          "title": "Red / M",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 33386
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-RED-L",
+          "title": "Red / L",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 33387
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-RED-XL",
+          "title": "Red / XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 33388
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-RED-2XL",
+          "title": "Red / 2XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 33389
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-WHITE-S",
+          "title": "White / S",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 32910
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-WHITE-M",
+          "title": "White / M",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 32911
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-WHITE-L",
+          "title": "White / L",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 32912
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-WHITE-XL",
+          "title": "White / XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 32913
+        },
+        {
+          "sku": "LH-PRESS0-HOOD-WHITE-2XL",
+          "title": "White / 2XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1e45442fff1801c8fb",
+          "printify_variant_id": 32914
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-last-human-today-hoodie",
+      "title": "THE LAST HUMAN YOU'LL TALK TO TODAY Hoodie",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Hoodies",
+      "description": "\"THE LAST HUMAN YOU'LL TALK TO TODAY\" type-only design on a Gildan 18500 unisex heavy blend hooded sweatshirt. White ink on black, grey and red; black ink on white. Colors: Black, white, grey (Dark Heather) and red. Sizes S to 2XL. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-last-human-today-hoodie-1.jpg",
+        "img/lasthuman/lh-last-human-today-hoodie-2.jpg",
+        "img/lasthuman/lh-last-human-today-hoodie-3.jpg",
+        "img/lasthuman/lh-last-human-today-hoodie-4.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "hoodie"
+      ],
+      "pairs": [
+        "lh-last-human-today-tee",
+        "lh-last-human-today-sticker",
+        "lh-last-human-today-mug"
+      ],
+      "fulfiller": "printify",
+      "slogan": "THE LAST HUMAN YOU'LL TALK TO TODAY",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/last-human-today-hoodie-white.png",
+          "merch-art/lasthuman/last-human-today-hoodie-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd1545442fff1801c8f4",
+        "blueprint_id": 77,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Gildan 18500 unisex heavy blend hooded sweatshirt",
+        "base_cost_max_cents": 2389,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 32918
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 32919
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 32920
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 32921
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 32922
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-GREY-S",
+          "title": "Grey / S",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 32878
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-GREY-M",
+          "title": "Grey / M",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 32879
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-GREY-L",
+          "title": "Grey / L",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 32880
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-GREY-XL",
+          "title": "Grey / XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 32881
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-GREY-2XL",
+          "title": "Grey / 2XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 32882
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-RED-S",
+          "title": "Red / S",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 33385
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-RED-M",
+          "title": "Red / M",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 33386
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-RED-L",
+          "title": "Red / L",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 33387
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-RED-XL",
+          "title": "Red / XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 33388
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-RED-2XL",
+          "title": "Red / 2XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 33389
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-WHITE-S",
+          "title": "White / S",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 32910
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-WHITE-M",
+          "title": "White / M",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 32911
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-WHITE-L",
+          "title": "White / L",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 32912
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-WHITE-XL",
+          "title": "White / XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 32913
+        },
+        {
+          "sku": "LH-LASTHUMANTODAY-HOOD-WHITE-2XL",
+          "title": "White / 2XL",
+          "price_cents": 2999,
+          "active": true,
+          "printify_product_id": "6b20dd1545442fff1801c8f4",
+          "printify_variant_id": 32914
+        }
+      ],
+      "option_label": "Pick one"
     },
     {
       "id": "lh-only-humans-crewneck",
@@ -4519,6 +6203,172 @@
       ]
     },
     {
+      "id": "lh-ten-fingers-beanie",
+      "title": "MY ART HAS TEN FINGERS Beanie",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Beanies & Caps",
+      "description": "\"MY ART HAS TEN FINGERS\" type-only design on a Classic cuffed beanie, embroidered. White ink on black, grey and red; black ink on white. Colors: Black, white, grey (Heather Grey) and red. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-ten-fingers-beanie-1.jpg",
+        "img/lasthuman/lh-ten-fingers-beanie-2.jpg",
+        "img/lasthuman/lh-ten-fingers-beanie-3.jpg",
+        "img/lasthuman/lh-ten-fingers-beanie-4.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "beanie"
+      ],
+      "pairs": [
+        "lh-ten-fingers-tee",
+        "lh-ten-fingers-hoodie",
+        "lh-ten-fingers-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "MY ART HAS TEN FINGERS",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/ten-fingers-hat-white.png",
+          "merch-art/lasthuman/ten-fingers-hat-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd224e86a7abfa0b67a1",
+        "blueprint_id": 1691,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Classic cuffed beanie, embroidered",
+        "base_cost_max_cents": 1526,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 469,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-TENFINGERS-BEANIE-BLACK",
+          "title": "Black / One size",
+          "price_cents": 1999,
+          "active": true,
+          "printify_product_id": "6b20dd224e86a7abfa0b67a1",
+          "printify_variant_id": 116417
+        },
+        {
+          "sku": "LH-TENFINGERS-BEANIE-GREY",
+          "title": "Grey / One size",
+          "price_cents": 1999,
+          "active": true,
+          "printify_product_id": "6b20dd224e86a7abfa0b67a1",
+          "printify_variant_id": 118271
+        },
+        {
+          "sku": "LH-TENFINGERS-BEANIE-RED",
+          "title": "Red / One size",
+          "price_cents": 1999,
+          "active": true,
+          "printify_product_id": "6b20dd224e86a7abfa0b67a1",
+          "printify_variant_id": 116428
+        },
+        {
+          "sku": "LH-TENFINGERS-BEANIE-WHITE",
+          "title": "White / One size",
+          "price_cents": 1999,
+          "active": true,
+          "printify_product_id": "6b20dd224e86a7abfa0b67a1",
+          "printify_variant_id": 116433
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-press-0-beanie",
+      "title": "PRESS 0 FOR A REAL PERSON Beanie",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Beanies & Caps",
+      "description": "\"PRESS 0 FOR A REAL PERSON\" type-only design on a Classic cuffed beanie, embroidered. White ink on black, grey and red; black ink on white. Colors: Black, white, grey (Heather Grey) and red. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-press-0-beanie-1.jpg",
+        "img/lasthuman/lh-press-0-beanie-2.jpg",
+        "img/lasthuman/lh-press-0-beanie-3.jpg",
+        "img/lasthuman/lh-press-0-beanie-4.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "beanie"
+      ],
+      "pairs": [
+        "lh-press-0-tee",
+        "lh-press-0-hoodie",
+        "lh-press-0-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "PRESS 0 FOR A REAL PERSON",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/press-0-hat-white.png",
+          "merch-art/lasthuman/press-0-hat-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd26e284e383090e6d98",
+        "blueprint_id": 1691,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Classic cuffed beanie, embroidered",
+        "base_cost_max_cents": 1526,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 469,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-PRESS0-BEANIE-BLACK",
+          "title": "Black / One size",
+          "price_cents": 1999,
+          "active": true,
+          "printify_product_id": "6b20dd26e284e383090e6d98",
+          "printify_variant_id": 116417
+        },
+        {
+          "sku": "LH-PRESS0-BEANIE-GREY",
+          "title": "Grey / One size",
+          "price_cents": 1999,
+          "active": true,
+          "printify_product_id": "6b20dd26e284e383090e6d98",
+          "printify_variant_id": 118271
+        },
+        {
+          "sku": "LH-PRESS0-BEANIE-RED",
+          "title": "Red / One size",
+          "price_cents": 1999,
+          "active": true,
+          "printify_product_id": "6b20dd26e284e383090e6d98",
+          "printify_variant_id": 116428
+        },
+        {
+          "sku": "LH-PRESS0-BEANIE-WHITE",
+          "title": "White / One size",
+          "price_cents": 1999,
+          "active": true,
+          "printify_product_id": "6b20dd26e284e383090e6d98",
+          "printify_variant_id": 116433
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
       "id": "lh-fuck-robots-sticker",
       "title": "FUCK ROBOTS Sticker",
       "brand": "LASTHUMAN",
@@ -5069,6 +6919,387 @@
       ]
     },
     {
+      "id": "lh-ten-fingers-sticker",
+      "title": "MY ART HAS TEN FINGERS Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Stickers & Pins",
+      "description": "\"MY ART HAS TEN FINGERS\" type-only design on a 4 x 4 inch kiss-cut sticker. White type on black, like the original design. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-ten-fingers-sticker-1.jpg",
+        "img/lasthuman/lh-ten-fingers-sticker-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "sticker"
+      ],
+      "pairs": [
+        "lh-ten-fingers-tee",
+        "lh-ten-fingers-hoodie",
+        "lh-ten-fingers-beanie"
+      ],
+      "fulfiller": "printify",
+      "slogan": "MY ART HAS TEN FINGERS",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/ten-fingers-square-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd29e284e383090e6d9f",
+        "blueprint_id": 400,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "4 x 4 inch kiss-cut sticker",
+        "base_cost_max_cents": 200,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 429,
+        "additional_cents": 9,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-TENFINGERS-STKR",
+          "title": "4\" x 4\"",
+          "price_cents": 299,
+          "active": true,
+          "printify_product_id": "6b20dd29e284e383090e6d9f",
+          "printify_variant_id": 45752
+        }
+      ]
+    },
+    {
+      "id": "lh-ten-fingers-pin",
+      "title": "MY ART HAS TEN FINGERS Pin",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Stickers & Pins",
+      "description": "\"MY ART HAS TEN FINGERS\" type-only design on a 2.25 inch pin button. White type on black, like the original design. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-ten-fingers-pin-1.jpg",
+        "img/lasthuman/lh-ten-fingers-pin-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "pin"
+      ],
+      "pairs": [
+        "lh-ten-fingers-tee",
+        "lh-ten-fingers-hoodie",
+        "lh-ten-fingers-beanie"
+      ],
+      "fulfiller": "printify",
+      "slogan": "MY ART HAS TEN FINGERS",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/ten-fingers-pin-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd39de0f87a937018922",
+        "blueprint_id": 430,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "2.25 inch pin button",
+        "base_cost_max_cents": 242,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 479,
+        "additional_cents": 19,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-TENFINGERS-PIN",
+          "title": "2.25\"",
+          "price_cents": 399,
+          "active": true,
+          "printify_product_id": "6b20dd39de0f87a937018922",
+          "printify_variant_id": 62071
+        }
+      ]
+    },
+    {
+      "id": "lh-press-0-sticker",
+      "title": "PRESS 0 FOR A REAL PERSON Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Stickers & Pins",
+      "description": "\"PRESS 0 FOR A REAL PERSON\" type-only design on a 4 x 4 inch kiss-cut sticker. White type on black, like the original design. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-press-0-sticker-1.jpg",
+        "img/lasthuman/lh-press-0-sticker-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "sticker"
+      ],
+      "pairs": [
+        "lh-press-0-tee",
+        "lh-press-0-hoodie",
+        "lh-press-0-beanie"
+      ],
+      "fulfiller": "printify",
+      "slogan": "PRESS 0 FOR A REAL PERSON",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/press-0-square-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd2c67ee0815d9067d1f",
+        "blueprint_id": 400,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "4 x 4 inch kiss-cut sticker",
+        "base_cost_max_cents": 200,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 429,
+        "additional_cents": 9,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-PRESS0-STKR",
+          "title": "4\" x 4\"",
+          "price_cents": 299,
+          "active": true,
+          "printify_product_id": "6b20dd2c67ee0815d9067d1f",
+          "printify_variant_id": 45752
+        }
+      ]
+    },
+    {
+      "id": "lh-press-0-pin",
+      "title": "PRESS 0 FOR A REAL PERSON Pin",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Stickers & Pins",
+      "description": "\"PRESS 0 FOR A REAL PERSON\" type-only design on a 2.25 inch pin button. White type on black, like the original design. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-press-0-pin-1.jpg",
+        "img/lasthuman/lh-press-0-pin-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "pin"
+      ],
+      "pairs": [
+        "lh-press-0-tee",
+        "lh-press-0-hoodie",
+        "lh-press-0-beanie"
+      ],
+      "fulfiller": "printify",
+      "slogan": "PRESS 0 FOR A REAL PERSON",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/press-0-pin-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd3cde0f87a937018924",
+        "blueprint_id": 430,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "2.25 inch pin button",
+        "base_cost_max_cents": 242,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 479,
+        "additional_cents": 19,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-PRESS0-PIN",
+          "title": "2.25\"",
+          "price_cents": 399,
+          "active": true,
+          "printify_product_id": "6b20dd3cde0f87a937018924",
+          "printify_variant_id": 62071
+        }
+      ]
+    },
+    {
+      "id": "lh-stop-feeding-sticker",
+      "title": "STOP FEEDING THE MACHINE Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Stickers & Pins",
+      "description": "\"STOP FEEDING THE MACHINE\" type-only design on a 4 x 4 inch kiss-cut sticker. White type on black, like the original design. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-stop-feeding-sticker-1.jpg",
+        "img/lasthuman/lh-stop-feeding-sticker-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "sticker"
+      ],
+      "pairs": [
+        "lh-stop-feeding-tee"
+      ],
+      "fulfiller": "printify",
+      "slogan": "STOP FEEDING THE MACHINE",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/stop-feeding-square-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd2f67ee0815d9067d23",
+        "blueprint_id": 400,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "4 x 4 inch kiss-cut sticker",
+        "base_cost_max_cents": 200,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 429,
+        "additional_cents": 9,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-STOPFEEDING-STKR",
+          "title": "4\" x 4\"",
+          "price_cents": 299,
+          "active": true,
+          "printify_product_id": "6b20dd2f67ee0815d9067d23",
+          "printify_variant_id": 45752
+        }
+      ]
+    },
+    {
+      "id": "lh-no-data-center-sticker",
+      "title": "NO DATA CENTER IN MY BACKYARD Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Stickers & Pins",
+      "description": "\"NO DATA CENTER IN MY BACKYARD\" type-only design on a 4 x 4 inch kiss-cut sticker. White type on black, like the original design. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-no-data-center-sticker-1.jpg",
+        "img/lasthuman/lh-no-data-center-sticker-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "sticker"
+      ],
+      "pairs": [
+        "lh-no-data-center-tee"
+      ],
+      "fulfiller": "printify",
+      "slogan": "NO DATA CENTER IN MY BACKYARD",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/no-data-center-square-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd3367ee0815d9067d25",
+        "blueprint_id": 400,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "4 x 4 inch kiss-cut sticker",
+        "base_cost_max_cents": 200,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 429,
+        "additional_cents": 9,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-NODATACENTER-STKR",
+          "title": "4\" x 4\"",
+          "price_cents": 299,
+          "active": true,
+          "printify_product_id": "6b20dd3367ee0815d9067d25",
+          "printify_variant_id": 45752
+        }
+      ]
+    },
+    {
+      "id": "lh-last-human-today-sticker",
+      "title": "THE LAST HUMAN YOU'LL TALK TO TODAY Sticker",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Stickers & Pins",
+      "description": "\"THE LAST HUMAN YOU'LL TALK TO TODAY\" type-only design on a 4 x 4 inch kiss-cut sticker. White type on black, like the original design. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-last-human-today-sticker-1.jpg",
+        "img/lasthuman/lh-last-human-today-sticker-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "sticker"
+      ],
+      "pairs": [
+        "lh-last-human-today-tee",
+        "lh-last-human-today-hoodie",
+        "lh-last-human-today-mug"
+      ],
+      "fulfiller": "printify",
+      "slogan": "THE LAST HUMAN YOU'LL TALK TO TODAY",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/last-human-today-square-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd36de0f87a93701891f",
+        "blueprint_id": 400,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "4 x 4 inch kiss-cut sticker",
+        "base_cost_max_cents": 200,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 429,
+        "additional_cents": 9,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-LASTHUMANTODAY-STKR",
+          "title": "4\" x 4\"",
+          "price_cents": 299,
+          "active": true,
+          "printify_product_id": "6b20dd36de0f87a93701891f",
+          "printify_variant_id": 45752
+        }
+      ]
+    },
+    {
       "id": "lh-fuck-ai-mug",
       "title": "FUCK AI Mug",
       "brand": "LASTHUMAN",
@@ -5398,6 +7629,118 @@
           "active": true,
           "printify_product_id": "6b209c5e6c48b720e10eaa93",
           "printify_variant_id": 101409
+        }
+      ]
+    },
+    {
+      "id": "lh-press-0-mug",
+      "title": "PRESS 0 FOR A REAL PERSON Mug",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Mugs & Totes",
+      "description": "\"PRESS 0 FOR A REAL PERSON\" type-only design on a 11oz white ceramic mug. Black ink on a white mug, printed on both sides. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-press-0-mug-1.jpg",
+        "img/lasthuman/lh-press-0-mug-2.jpg",
+        "img/lasthuman/lh-press-0-mug-3.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "mug"
+      ],
+      "pairs": [
+        "lh-press-0-tee",
+        "lh-press-0-hoodie",
+        "lh-press-0-beanie"
+      ],
+      "fulfiller": "printify",
+      "slogan": "PRESS 0 FOR A REAL PERSON",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/press-0-mug-v3.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd3f45442fff1801c917",
+        "blueprint_id": 478,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "11oz white ceramic mug",
+        "base_cost_max_cents": 503,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 579,
+        "additional_cents": 299,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-PRESS0-MUG",
+          "title": "11oz",
+          "price_cents": 699,
+          "active": true,
+          "printify_product_id": "6b20dd3f45442fff1801c917",
+          "printify_variant_id": 65216
+        }
+      ]
+    },
+    {
+      "id": "lh-last-human-today-mug",
+      "title": "THE LAST HUMAN YOU'LL TALK TO TODAY Mug",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Mugs & Totes",
+      "description": "\"THE LAST HUMAN YOU'LL TALK TO TODAY\" type-only design on a 11oz white ceramic mug. Black ink on a white mug, printed on both sides. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-last-human-today-mug-1.jpg",
+        "img/lasthuman/lh-last-human-today-mug-2.jpg",
+        "img/lasthuman/lh-last-human-today-mug-3.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "mug"
+      ],
+      "pairs": [
+        "lh-last-human-today-tee",
+        "lh-last-human-today-hoodie",
+        "lh-last-human-today-sticker"
+      ],
+      "fulfiller": "printify",
+      "slogan": "THE LAST HUMAN YOU'LL TALK TO TODAY",
+      "slogan_source": "Jessie, his own line, approved (t127u, t128u)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/last-human-today-mug-v3.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd4267ee0815d9067d2c",
+        "blueprint_id": 478,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "11oz white ceramic mug",
+        "base_cost_max_cents": 503,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 579,
+        "additional_cents": 299,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-LASTHUMANTODAY-MUG",
+          "title": "11oz",
+          "price_cents": 699,
+          "active": true,
+          "printify_product_id": "6b20dd4267ee0815d9067d2c",
+          "printify_variant_id": 65216
         }
       ]
     },
@@ -6171,6 +8514,549 @@
           "active": true,
           "printify_product_id": "6b209c6e94e6ce198802edb6",
           "printify_variant_id": 423468
+        }
+      ]
+    },
+    {
+      "id": "lh-fuck-ai-flag",
+      "title": "FUCK AI Flag",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Flags",
+      "description": "\"FUCK AI\" type-only design on a double-sided polyester flag with side tunnel, printed on both sides. White type on black, printed on both sides. Sizes 18\" x 12\", 36\" x 24\" and 60\" x 36\". Printed to order.",
+      "images": [
+        "img/lasthuman/lh-fuck-ai-flag-1.jpg",
+        "img/lasthuman/lh-fuck-ai-flag-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "flag"
+      ],
+      "pairs": [
+        "lh-fuck-ai-mask",
+        "lh-fuck-ai-gaiter"
+      ],
+      "fulfiller": "printify",
+      "slogan": "FUCK AI",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/fuck-ai-flag-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dcd14e86a7abfa0b674c",
+        "blueprint_id": 1652,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "double-sided polyester flag with side tunnel, printed on both sides",
+        "base_cost_max_cents": 3238,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 639,
+        "additional_cents": 199,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-FUCKAI-FLAG-18X12",
+          "title": "18\" x 12\"",
+          "price_cents": 4099,
+          "active": true,
+          "printify_product_id": "6b20dcd14e86a7abfa0b674c",
+          "printify_variant_id": 113938
+        },
+        {
+          "sku": "LH-FUCKAI-FLAG-36X24",
+          "title": "36\" x 24\"",
+          "price_cents": 4099,
+          "active": true,
+          "printify_product_id": "6b20dcd14e86a7abfa0b674c",
+          "printify_variant_id": 113939
+        },
+        {
+          "sku": "LH-FUCKAI-FLAG-60X36",
+          "title": "60\" x 36\"",
+          "price_cents": 4099,
+          "active": true,
+          "printify_product_id": "6b20dcd14e86a7abfa0b674c",
+          "printify_variant_id": 113941
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-fuck-robots-flag",
+      "title": "FUCK ROBOTS Flag",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Flags",
+      "description": "\"FUCK ROBOTS\" type-only design on a double-sided polyester flag with side tunnel, printed on both sides. White type on black, printed on both sides. Sizes 18\" x 12\", 36\" x 24\" and 60\" x 36\". Printed to order.",
+      "images": [
+        "img/lasthuman/lh-fuck-robots-flag-1.jpg",
+        "img/lasthuman/lh-fuck-robots-flag-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "flag"
+      ],
+      "pairs": [
+        "lh-fuck-robots-mask",
+        "lh-fuck-robots-gaiter"
+      ],
+      "fulfiller": "printify",
+      "slogan": "FUCK ROBOTS",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/fuck-robots-flag-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd4567ee0815d9067d33",
+        "blueprint_id": 1652,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "double-sided polyester flag with side tunnel, printed on both sides",
+        "base_cost_max_cents": 3238,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 639,
+        "additional_cents": 199,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-FUCKROBOTS-FLAG-18X12",
+          "title": "18\" x 12\"",
+          "price_cents": 4099,
+          "active": true,
+          "printify_product_id": "6b20dd4567ee0815d9067d33",
+          "printify_variant_id": 113938
+        },
+        {
+          "sku": "LH-FUCKROBOTS-FLAG-36X24",
+          "title": "36\" x 24\"",
+          "price_cents": 4099,
+          "active": true,
+          "printify_product_id": "6b20dd4567ee0815d9067d33",
+          "printify_variant_id": 113939
+        },
+        {
+          "sku": "LH-FUCKROBOTS-FLAG-60X36",
+          "title": "60\" x 36\"",
+          "price_cents": 4099,
+          "active": true,
+          "printify_product_id": "6b20dd4567ee0815d9067d33",
+          "printify_variant_id": 113941
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-ai-hater-club-flag",
+      "title": "AI HATER CLUB Flag",
+      "brand": "LASTHUMAN",
+      "type": "Accessories",
+      "category": "Flags",
+      "description": "\"AI HATER CLUB\" type-only design on a double-sided polyester flag with side tunnel, printed on both sides. White type on black, printed on both sides. Sizes 18\" x 12\", 36\" x 24\" and 60\" x 36\". Printed to order.",
+      "images": [
+        "img/lasthuman/lh-ai-hater-club-flag-1.jpg",
+        "img/lasthuman/lh-ai-hater-club-flag-2.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "flag"
+      ],
+      "pairs": [
+        "lh-ai-hater-club-mask",
+        "lh-ai-hater-club-gaiter"
+      ],
+      "fulfiller": "printify",
+      "slogan": "AI HATER CLUB",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/ai-hater-club-flag-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd4e67ee0815d9067d3c",
+        "blueprint_id": 1652,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "double-sided polyester flag with side tunnel, printed on both sides",
+        "base_cost_max_cents": 3238,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 639,
+        "additional_cents": 199,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-AIHATERCLUB-FLAG-18X12",
+          "title": "18\" x 12\"",
+          "price_cents": 4099,
+          "active": true,
+          "printify_product_id": "6b20dd4e67ee0815d9067d3c",
+          "printify_variant_id": 113938
+        },
+        {
+          "sku": "LH-AIHATERCLUB-FLAG-36X24",
+          "title": "36\" x 24\"",
+          "price_cents": 4099,
+          "active": true,
+          "printify_product_id": "6b20dd4e67ee0815d9067d3c",
+          "printify_variant_id": 113939
+        },
+        {
+          "sku": "LH-AIHATERCLUB-FLAG-60X36",
+          "title": "60\" x 36\"",
+          "price_cents": 4099,
+          "active": true,
+          "printify_product_id": "6b20dd4e67ee0815d9067d3c",
+          "printify_variant_id": 113941
+        }
+      ],
+      "option_label": "Pick one"
+    },
+    {
+      "id": "lh-fuck-ai-mask",
+      "title": "FUCK AI Face Mask",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Masks & Gaiters",
+      "description": "\"FUCK AI\" type-only design on a reusable fabric face mask. White type on black, like the original design. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-fuck-ai-mask-1.jpg",
+        "img/lasthuman/lh-fuck-ai-mask-2.jpg",
+        "img/lasthuman/lh-fuck-ai-mask-3.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "mask"
+      ],
+      "pairs": [
+        "lh-fuck-ai-flag",
+        "lh-fuck-ai-gaiter"
+      ],
+      "fulfiller": "printify",
+      "slogan": "FUCK AI",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/fuck-ai-mask-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dc690248953545047981",
+        "blueprint_id": 495,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "reusable fabric face mask",
+        "base_cost_max_cents": 531,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 479,
+        "additional_cents": 49,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-FUCKAI-MASK",
+          "title": "One size",
+          "price_cents": 699,
+          "active": true,
+          "printify_product_id": "6b20dc690248953545047981",
+          "printify_variant_id": 66236
+        }
+      ]
+    },
+    {
+      "id": "lh-fuck-ai-gaiter",
+      "title": "FUCK AI Neck Gaiter",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Masks & Gaiters",
+      "description": "\"FUCK AI\" type-only design on a winter neck gaiter with drawstring, can be pulled up over the face. White type on black, like the original design. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-fuck-ai-gaiter-1.jpg",
+        "img/lasthuman/lh-fuck-ai-gaiter-2.jpg",
+        "img/lasthuman/lh-fuck-ai-gaiter-3.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "gaiter"
+      ],
+      "pairs": [
+        "lh-fuck-ai-flag",
+        "lh-fuck-ai-mask"
+      ],
+      "fulfiller": "printify",
+      "slogan": "FUCK AI",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/fuck-ai-gaiter-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dc6ce284e383090e6cae",
+        "blueprint_id": 971,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "winter neck gaiter with drawstring, can be pulled up over the face",
+        "base_cost_max_cents": 1311,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 499,
+        "additional_cents": 99,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-FUCKAI-GAITER",
+          "title": "One size",
+          "price_cents": 1699,
+          "active": true,
+          "printify_product_id": "6b20dc6ce284e383090e6cae",
+          "printify_variant_id": 78499
+        }
+      ]
+    },
+    {
+      "id": "lh-fuck-robots-mask",
+      "title": "FUCK ROBOTS Face Mask",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Masks & Gaiters",
+      "description": "\"FUCK ROBOTS\" type-only design on a reusable fabric face mask. White type on black, like the original design. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-fuck-robots-mask-1.jpg",
+        "img/lasthuman/lh-fuck-robots-mask-2.jpg",
+        "img/lasthuman/lh-fuck-robots-mask-3.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "mask"
+      ],
+      "pairs": [
+        "lh-fuck-robots-flag",
+        "lh-fuck-robots-gaiter"
+      ],
+      "fulfiller": "printify",
+      "slogan": "FUCK ROBOTS",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/fuck-robots-mask-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd48590fc3242a01b7c0",
+        "blueprint_id": 495,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "reusable fabric face mask",
+        "base_cost_max_cents": 531,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 479,
+        "additional_cents": 49,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-FUCKROBOTS-MASK",
+          "title": "One size",
+          "price_cents": 699,
+          "active": true,
+          "printify_product_id": "6b20dd48590fc3242a01b7c0",
+          "printify_variant_id": 66236
+        }
+      ]
+    },
+    {
+      "id": "lh-fuck-robots-gaiter",
+      "title": "FUCK ROBOTS Neck Gaiter",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Masks & Gaiters",
+      "description": "\"FUCK ROBOTS\" type-only design on a winter neck gaiter with drawstring, can be pulled up over the face. White type on black, like the original design. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-fuck-robots-gaiter-1.jpg",
+        "img/lasthuman/lh-fuck-robots-gaiter-2.jpg",
+        "img/lasthuman/lh-fuck-robots-gaiter-3.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "gaiter"
+      ],
+      "pairs": [
+        "lh-fuck-robots-flag",
+        "lh-fuck-robots-mask"
+      ],
+      "fulfiller": "printify",
+      "slogan": "FUCK ROBOTS",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/fuck-robots-gaiter-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd4bde0f87a93701893c",
+        "blueprint_id": 971,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "winter neck gaiter with drawstring, can be pulled up over the face",
+        "base_cost_max_cents": 1311,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 499,
+        "additional_cents": 99,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-FUCKROBOTS-GAITER",
+          "title": "One size",
+          "price_cents": 1699,
+          "active": true,
+          "printify_product_id": "6b20dd4bde0f87a93701893c",
+          "printify_variant_id": 78499
+        }
+      ]
+    },
+    {
+      "id": "lh-ai-hater-club-mask",
+      "title": "AI HATER CLUB Face Mask",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Masks & Gaiters",
+      "description": "\"AI HATER CLUB\" type-only design on a reusable fabric face mask. White type on black, like the original design. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-ai-hater-club-mask-1.jpg",
+        "img/lasthuman/lh-ai-hater-club-mask-2.jpg",
+        "img/lasthuman/lh-ai-hater-club-mask-3.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "mask"
+      ],
+      "pairs": [
+        "lh-ai-hater-club-flag",
+        "lh-ai-hater-club-gaiter"
+      ],
+      "fulfiller": "printify",
+      "slogan": "AI HATER CLUB",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/ai-hater-club-mask-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd510248953545047ab2",
+        "blueprint_id": 495,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "reusable fabric face mask",
+        "base_cost_max_cents": 531,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 479,
+        "additional_cents": 49,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-AIHATERCLUB-MASK",
+          "title": "One size",
+          "price_cents": 699,
+          "active": true,
+          "printify_product_id": "6b20dd510248953545047ab2",
+          "printify_variant_id": 66236
+        }
+      ]
+    },
+    {
+      "id": "lh-ai-hater-club-gaiter",
+      "title": "AI HATER CLUB Neck Gaiter",
+      "brand": "LASTHUMAN",
+      "type": "Apparel",
+      "category": "Masks & Gaiters",
+      "description": "\"AI HATER CLUB\" type-only design on a winter neck gaiter with drawstring, can be pulled up over the face. White type on black, like the original design. Printed to order.",
+      "images": [
+        "img/lasthuman/lh-ai-hater-club-gaiter-1.jpg",
+        "img/lasthuman/lh-ai-hater-club-gaiter-2.jpg",
+        "img/lasthuman/lh-ai-hater-club-gaiter-3.jpg"
+      ],
+      "tags": [
+        "lasthuman",
+        "gaiter"
+      ],
+      "pairs": [
+        "lh-ai-hater-club-flag",
+        "lh-ai-hater-club-mask"
+      ],
+      "fulfiller": "printify",
+      "slogan": "AI HATER CLUB",
+      "slogan_source": "Jessie, his own design, approved (t112ua0)",
+      "art": {
+        "files": [
+          "merch-art/lasthuman/ai-hater-club-gaiter-black.png"
+        ],
+        "placement": "front",
+        "note": "Type-only, set in free fonts. No AI art."
+      },
+      "printify": {
+        "product_id": "6b20dd5445442fff1801c925",
+        "blueprint_id": 971,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "winter neck gaiter with drawstring, can be pulled up over the face",
+        "base_cost_max_cents": 1311,
+        "status": "draft, unpublished (Printify API shop; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 499,
+        "additional_cents": 99,
+        "source": "Printify Choice US shipping profile"
+      },
+      "variants": [
+        {
+          "sku": "LH-AIHATERCLUB-GAITER",
+          "title": "One size",
+          "price_cents": 1699,
+          "active": true,
+          "printify_product_id": "6b20dd5445442fff1801c925",
+          "printify_variant_id": 78499
         }
       ]
     },

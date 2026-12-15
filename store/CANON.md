@@ -22,6 +22,18 @@ White type on black, centered, no graphics. Recreated as type-only print files w
 
 Ink: white ink on black, grey and red garments; black ink on white. Stickers, pins, posters and phone cases keep Jessie's white-on-black look. Mugs (white) and totes (natural) use black ink.
 
+## Jessie's 5 new slogans (approved, t127u and t128u)
+
+Jessie sent these lines (t127u) and asked for them on some stuff (t128u). They are his own lines, approved, not pending. Set in Montserrat ExtraBold, type only:
+
+- "MY ART HAS / TEN FINGERS" (tee, hoodie, beanie, sticker, pin)
+- "PRESS 0 FOR / A REAL PERSON" (tee, hoodie, beanie, sticker, pin, mug)
+- "STOP FEEDING / THE MACHINE" (tee, sticker)
+- "NO DATA CENTER / IN MY BACKYARD" (tee, sticker)
+- "THE LAST HUMAN / YOU'LL TALK TO / TODAY" (tee, hoodie, sticker, mug)
+
+Jessie also asked for flags, face masks and ski masks or balaclavas (t128u). Printify Choice has double-sided flags, fabric face masks and winter neck gaiters (pulled up over the face). It has no balaclava or ski mask. Flags, face masks and gaiters use FUCK AI, FUCK ROBOTS (Montserrat Medium) and AI HATER CLUB.
+
 ## Extra slogans by merch (PENDING Jessie's approval)
 
 - "NO MASTERS / NO ALGORITHMS" (tee), pending. Montserrat Medium and larger (t126u); still pending approval.

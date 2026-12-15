@@ -31,7 +31,7 @@ test('LASTHUMAN: share image tags on the home, store, cart and confirmation page
 test('LASTHUMAN: new line is live, Printify Choice, priced, with mockup photos', () => {
   const cat = JSON.parse(read('store/catalog.json'));
   const line = cat.products.filter(p => p.id.startsWith('lh-'));
-  assert.equal(line.length, 45);
+  assert.equal(line.length, 73);
   const skus = new Set();
   for (const p of line) {
     assert.ok(!p.coming_soon, p.id);
@@ -57,4 +57,19 @@ test('LASTHUMAN: new line is live, Printify Choice, priced, with mockup photos',
   const old = cat.products.filter(p => !p.id.startsWith('lh-'));
   assert.equal(old.length, 7);
   assert.ok(old.every(p => p.coming_soon));
+});
+
+test('LASTHUMAN: Jessie\'s 5 new slogans and the flags, masks and gaiters are listed', () => {
+  const cat = JSON.parse(read('store/catalog.json'));
+  const line = cat.products.filter(p => p.id.startsWith('lh-'));
+  for (const d of ['MY ART HAS TEN FINGERS', 'PRESS 0 FOR A REAL PERSON', 'STOP FEEDING THE MACHINE', 'NO DATA CENTER IN MY BACKYARD', "THE LAST HUMAN YOU'LL TALK TO TODAY"]) {
+    const tee = line.find(p => p.slogan === d && p.id.endsWith('-tee'));
+    assert.ok(tee, d);
+    assert.match(tee.slogan_source, /approved/, d);
+  }
+  for (const kind of ['flag', 'mask', 'gaiter']) {
+    assert.equal(line.filter(p => p.id.endsWith('-' + kind)).length, 3, kind);
+  }
+  const shelves = read('public/index.html');
+  assert.ok(shelves.includes("'Flags'") && shelves.includes("'Masks & Gaiters'"));
 });

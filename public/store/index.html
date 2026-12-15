@@ -41,7 +41,7 @@
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const imgSrc = u => /^https?:/.test(u) ? u : '/' + u.replace(/^\//, '');
 // Shelf order. A product's "category" in catalog.json picks its shelf; anything else lands under More gear.
-const SHELVES = ['Tees', 'Hoodies', 'Crewnecks', 'Beanies & Caps', 'Stickers & Pins', 'Mugs & Totes', 'Posters & Phone Cases', 'Sweatsuits', 'Jackets', 'Jerseys', 'Hats'];
+const SHELVES = ['Tees', 'Hoodies', 'Crewnecks', 'Beanies & Caps', 'Stickers & Pins', 'Mugs & Totes', 'Posters & Phone Cases', 'Flags', 'Masks & Gaiters', 'Sweatsuits', 'Jackets', 'Jerseys', 'Hats'];
 
 renderNews(document.getElementById('news'), { count: 12, more: true });
 
