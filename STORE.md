@@ -15,7 +15,7 @@ Plain HTML and CSS on Vercel, Stripe Checkout, Printify print on demand. Built f
 - Point a product at a picture with `"image": "art/your-file.png"` in `store/catalog.json`.
 - Extra clip art on the home page: add `"banner": "art/banner.png"` or `"clipart": ["art/a.png", "art/b.png"]` under `page` in `store/config.json`.
 - Your words on the home page go in `store/config.json` under `page`:
-  - `"words": [...]` are your lines, shown exactly as written in black strips down the home page: the first above the first pair of gear, the second between the gear, the rest just above the news. The shelves are spread down the page in `SHELVES` order: the first two shelves, then three more, then the rest under the news. `/store` is an exact copy of the home page (a test checks this). While `words` is empty the page shows "[Your words here]".
+  - `"words": [...]` are your lines, shown exactly as written in black strips down the home page: the first above the first pair of gear, the second between the gear, the rest just above the news. The shelves are spread down the page in `SHELVES` order: the first two shelves, then the next four (Bumper Stickers sits right after Stickers & Pins and stays hidden until it has products), then the rest under the news. `/store` is an exact copy of the home page (a test checks this). While `words` is empty the page shows "[Your words here]".
   - `"notice"` is an optional bold line under the title (none now).
   - Optional: `"headline"` replaces the LASTHUMAN title, `"news_title"` renames the News heading, `"footer"` replaces the bottom line.
 
